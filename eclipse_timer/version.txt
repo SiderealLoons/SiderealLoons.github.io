@@ -2,4 +2,4 @@
 # Written by the website's build script from releases.py. Change it only when the download changes.
 version: 1.30
 build: 58
-download: https://web.mnstate.edu/cabanela/sidereal_loons/downloads/LoonaticEclipseTimer-1.30-build58.zip
+download: https://siderealloons.com/downloads/LoonaticEclipseTimer-1.30-build58.zip
