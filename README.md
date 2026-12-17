@@ -1,6 +1,6 @@
 # Sidereal Loons
 
-Source for the [Sidereal Loons](https://siderealloons.github.io/) website: small astronomy
+Source for the [Sidereal Loons](https://siderealloons.com/) website: small astronomy
 apps, made by an astronomer.
 
 ## About
@@ -35,7 +35,7 @@ the site.
 
 ## Privacy
 
-The site's [privacy page](https://siderealloons.github.io/privacy.html) lists every network
+The site's [privacy page](https://siderealloons.com/privacy.html) lists every network
 request each app makes, when it happens and what it sends.
 
 ## Why "Sidereal Loons"?
