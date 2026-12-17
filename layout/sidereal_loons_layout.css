@@ -1,0 +1,144 @@
+/*
+  Base layout for the standalone Sidereal Loons site: the skip link, basic tag styling, the top menu bar
+  and the footer. Loaded before sidereal_loons.css, which adds everything specific to app pages. Colors
+  are the site's own: #C8102E (loon-eye red, matches the logo), #1A1A1A (near-black, matches the logo).
+*/
+
+a.skip-link {
+  position: fixed;
+  top: -40px;
+  left: 0;
+  background: #C8102E;
+  color: #fff;
+  padding: 8px 16px;
+  z-index: 10000;
+  text-decoration: none;
+  font-weight: bold;
+  transition: top 0.1s;
+}
+
+a.skip-link:focus {
+  top: 0;
+}
+
+/* ---- Tag based formatting ------------------------------------------------ */
+
+body {
+  color: #777;
+}
+
+h1,
+h2 {
+  text-align: center;
+  color: #C8102E;
+}
+
+h3 {
+  text-align: center;
+}
+
+iframe {
+  border: none;
+}
+
+a:link {
+  color: #C8102E;
+}
+
+a:visited {
+  color: #1A1A1A;
+}
+
+/* ---- Footer --------------------------------------------------------------- */
+
+.footer {
+  border-block: solid;
+  border-block-color: #C8102E;
+  display: block;
+  text-align: center;
+  font-size: small;
+  margin-left: auto;
+  margin-right: auto;
+  width: 60%;
+}
+
+/* ---- Main content area ----------------------------------------------------- */
+
+#top_section {
+  clear: both;
+}
+
+#main {
+  padding: 2em;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* ---- Top menu bar -----------------------------------------------------------
+   A horizontal Pure CSS menu: the Sidereal Loons wordmark on the left, the three
+   apps on the right. With only four links total, it wraps to a centered, stacked
+   list on narrow screens instead of needing a hamburger toggle. */
+
+#menu {
+  background: #1A1A1A;
+}
+
+#menu .pure-menu-horizontal {
+  padding: 0.3em 1em;
+}
+
+#menu .pure-menu,
+#menu .pure-menu ul {
+  border: none;
+  background: transparent;
+}
+
+#menu a {
+  color: #ddd;
+}
+
+#menu .pure-menu-heading {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+  color: #fff;
+  font-weight: bold;
+  font-size: 1.1em;
+  padding: 0.6em 0.8em;
+  text-decoration: none;
+}
+
+#menu .sl-menu-logo {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+#menu .pure-menu-link {
+  padding: 0.6em 0.8em;
+  text-decoration: none;
+}
+
+#menu .pure-menu li a:hover,
+#menu .pure-menu li a:focus,
+#menu .pure-menu-heading:hover,
+#menu .pure-menu-heading:focus {
+  background: #333;
+  color: #fff;
+}
+
+@media (max-width: 42em) {
+  #menu .pure-menu-horizontal {
+    white-space: normal;
+    text-align: center;
+  }
+
+  #menu .pure-menu-heading,
+  #menu .pure-menu-list,
+  #menu .pure-menu-item {
+    display: block;
+  }
+
+  #menu .pure-menu-heading {
+    justify-content: center;
+  }
+}

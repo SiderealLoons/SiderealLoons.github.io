@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sidereal Clock: app for Mac, iPhone and iPad showing local sidereal time, GMST, UTC and Julian Date, checked against Apple, NIST and Cloudflare time servers.">
+  <link rel="stylesheet" href="../layout/pure-min.css">
+  <link rel="stylesheet" href="../layout/sidereal_loons_layout.css">
+  <link rel="stylesheet" href="../sidereal_loons.css">
+  <script src="../sidereal_loons.js"></script>
+  <title>Sidereal Clock | Sidereal Loons</title>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div id="layout">
+    <div id="menu">
+      <div class="pure-menu pure-menu-horizontal">
+        <a href="../index.html" class="pure-menu-heading">
+          <img src="../images/sidereal_loons_logo.svg" alt="" class="sl-menu-logo" width="28" height="28">
+          Sidereal Loons
+        </a>
+        <ul class="pure-menu-list">
+          <li class="pure-menu-item"><a href="../clear_sky_monitor/index.html" class="pure-menu-link">Clear Sky Monitor</a></li>
+          <li class="pure-menu-item"><a href="../eclipse_timer/index.html" class="pure-menu-link">Loonatic Eclipse Timer</a></li>
+          <li class="pure-menu-item sl-current"><a href="../sidereal_clock/index.html" class="pure-menu-link" aria-current="page">Sidereal Clock</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div id="main" class="sl-main" tabindex="-1">
+      <div class="sl-header">
+        <img class="sl-icon" src="../images/sidereal_clock_icon.png" alt="" width="128" height="128">
+        <h1>Sidereal Clock</h1>
+        <h3>Sidereal time on a clock you can trust</h3>
+      </div>
+      <p class="sl-platforms">Coming to the App Store for Mac (macOS 14 or later), iPhone and iPad (iOS and
+      iPadOS 17 or later). You can also download the Mac version below.</p>
+
+      <div class="sl-download" id="download">
+        <p><a class="sl-button" href="../downloads/SiderealClock-1.21-build49.zip">Download Sidereal Clock 1.21 for Mac</a></p>
+        <p class="sl-meta">Version 1.21 (build 49) &middot; ZIP file, 1.5 MB &middot;
+        macOS 14 Sonoma or later &middot; Universal (Apple silicon and Intel)</p>
+        <p class="sl-meta">SHA-256: <code>dfa7635dd36224806cbbb46f07d185e47fb26fd40d286e6594b8534ed9f8b7e0</code></p>
+        <p class="sl-meta">Safari may unzip the download for you; if not, double-click it. Then drag the app into your Applications folder.</p>
+      </div>
+
+      <ul class="sl-promise" aria-label="Sidereal Clock promises">
+        <li>No ads</li><li>No tracking</li>
+      </ul>
+
+      <img class="sl-shot" src="screenshots/sc_main.png" alt="Sidereal Clock window for Moorhead showing local time labelled CST, UTC, mean local sidereal time and Julian Date, with a green clock-verified dot" width="700" height="251" style="width:640px" loading="lazy">
+
+      <p>Local sidereal time, UTC, local time and Julian Date at a glance, for use at the telescope.</p>
+
+      <h2>Features</h2>
+
+      <div class="sl-feature sl-text-only">
+        <div>
+          <h3>A Clock That Is Checked</h3>
+          <p>Sidereal Clock compares your device's clock with time servers from Apple, NIST and Cloudflare,
+          and corrects the display if it is off. A dot beside local time shows the result.</p>
+        </div>
+      </div>
+
+      <div class="sl-feature sl-text-only">
+        <div>
+          <h3>Your Observing Sites</h3>
+          <p>Use your device's location, or add sites by latitude and longitude or by name. Recent sites
+          are kept, and one can be the default.</p>
+          <p>Your saved places are stored on your device, and I never receive them. If you allow location
+          access, your device's coordinates are sent to Apple to name the place. Place names you search for
+          go to Apple too.</p>
+        </div>
+      </div>
+
+      <div class="sl-feature sl-text-only">
+        <div>
+          <h3>Mean or Apparent</h3>
+          <p>Show mean or apparent sidereal time, with the Julian Date to five decimal places. Copy your
+          location and the current times as text.</p>
+        </div>
+      </div>
+
+      <div class="sl-feature sl-text-only">
+        <div>
+          <h3>Night Vision on iPhone and iPad</h3>
+          <p>Nightvision Protection shows everything in red on black, and you can keep the screen on.</p>
+        </div>
+      </div>
+
+      <details class="sl-faq">
+        <summary>How It Works</summary>
+        <p>As an academic astronomer and computer scientist, I obsess over how things work, so here are the
+        details.</p>
+        <p>Greenwich mean sidereal time uses the IAU expression in Meeus, <em>Astronomical Algorithms</em>,
+        chapter 12, and local sidereal time adds your east longitude. Apparent sidereal time adds the equation
+        of the equinoxes from the short nutation series in chapter 22 (never more than about 1.1&nbsp;s).</p>
+        <p>Against the U.S. Naval Observatory's values at 21 instants from 1999 to 2040, mean local sidereal
+        time agrees to within 7&nbsp;ms, and the equation of the equinoxes and apparent local sidereal time
+        to within 11&nbsp;ms.</p>
+        <p>The clock is checked at launch, every 15 minutes, when the Mac wakes and when you return to the app
+        on iPhone or iPad. A green dot means your device is within 50&nbsp;ms. A red dot means it is off by
+        more, and the displayed times are corrected. A hollow dot means the check could not be made to
+        50&nbsp;ms, and your device's time is shown as it is. With more than one server, one that is wrong is
+        outvoted.</p>
+      </details>
+
+      <h2 id="screenshots">Screenshots</h2>
+      <div class="sl-gallery" role="region" aria-roledescription="carousel" aria-label="Sidereal Clock screenshots">
+        <div class="sl-gallery-filter" role="group" aria-label="Show screenshots for">
+          <button type="button" data-platform="mac" aria-pressed="false">Mac</button>
+          <button type="button" data-platform="ipad" aria-pressed="false">iPad</button>
+          <button type="button" data-platform="iphone" aria-pressed="false">iPhone</button>
+        </div>
+        <div class="sl-gallery-viewport">
+          <figure class="sl-slide" data-platform="mac">
+            <button type="button" class="sl-zoom" data-full="screenshots/sc_main.png" aria-label="View full size: Sidereal Clock window for Moorhead showing local time labelled CST, UTC, mean local sidereal time and Julian Date, with a green clock-verified dot">
+              <img src="screenshots/sc_main.png" alt="Sidereal Clock window for Moorhead showing local time labelled CST, UTC, mean local sidereal time and Julian Date, with a green clock-verified dot" width="700" height="251" loading="lazy">
+            </button>
+            <figcaption><b>Mac</b>: the clock, checked against the time servers (green dot)</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="mac">
+            <button type="button" class="sl-zoom" data-full="screenshots/sc_settings.png" aria-label="View full size: Sidereal Clock Settings: apparent sidereal time, time server check with a choice of Apple, NIST and Cloudflare servers, digit animation, Respect Reduce Motion">
+              <img src="screenshots/sc_settings.png" alt="Sidereal Clock Settings: apparent sidereal time, time server check with a choice of Apple, NIST and Cloudflare servers, digit animation, Respect Reduce Motion" width="420" height="700" loading="lazy">
+            </button>
+            <figcaption><b>Mac</b>: Settings, with the choice of time servers</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="iphone">
+            <button type="button" class="sl-zoom" data-full="screenshots/sc_iphone_main.png" aria-label="View full size: Sidereal Clock on iPhone for Moorhead: local time, mean local sidereal time, UTC and Julian Date in one column">
+              <img src="screenshots/sc_iphone_main.png" alt="Sidereal Clock on iPhone for Moorhead: local time, mean local sidereal time, UTC and Julian Date in one column" width="322" height="700" loading="lazy">
+            </button>
+            <figcaption><b>iPhone</b>: the readouts in one column</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="iphone">
+            <button type="button" class="sl-zoom" data-full="screenshots/sc_iphone_red.png" aria-label="View full size: Sidereal Clock on iPhone in Nightvision Protection mode: the same readouts in red on black">
+              <img src="screenshots/sc_iphone_red.png" alt="Sidereal Clock on iPhone in Nightvision Protection mode: the same readouts in red on black" width="322" height="700" loading="lazy">
+            </button>
+            <figcaption><b>iPhone</b>: Nightvision Protection, red on black to protect night vision</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="ipad">
+            <button type="button" class="sl-zoom" data-full="screenshots/sc_ipad_landscape.png" aria-label="View full size: Sidereal Clock on iPad in landscape for Moorhead, with the four readouts in a two by two grid">
+              <img src="screenshots/sc_ipad_landscape.png" alt="Sidereal Clock on iPad in landscape for Moorhead, with the four readouts in a two by two grid" width="700" height="482" loading="lazy">
+            </button>
+            <figcaption><b>iPad</b>: landscape, the readouts in a grid</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="ipad">
+            <button type="button" class="sl-zoom" data-full="screenshots/sc_ipad_portrait.png" aria-label="View full size: Sidereal Clock on iPad in portrait for Moorhead, with the four readouts in one column">
+              <img src="screenshots/sc_ipad_portrait.png" alt="Sidereal Clock on iPad in portrait for Moorhead, with the four readouts in one column" width="482" height="700" loading="lazy">
+            </button>
+            <figcaption><b>iPad</b>: portrait, the readouts in one column</figcaption>
+          </figure>
+          <button type="button" class="sl-nav sl-nav-prev" aria-label="Previous screenshot">&laquo;</button>
+          <button type="button" class="sl-nav sl-nav-next" aria-label="Next screenshot">&raquo;</button>
+        </div>
+        <p class="sl-gallery-status" aria-live="polite"></p>
+      </div>
+
+      <h2 id="background">Privacy and Network Use</h2>
+      <p>No ads, analytics or tracking, and nothing is sent to me. The
+      <a href="../privacy.html#sidereal_clock">privacy policy</a> lists every network request Sidereal Clock
+      makes: where it goes, when, and what it sends.</p>
+
+
+      <h2 id="support">Support and FAQ</h2>
+      <p>Questions, bug reports or feature requests: <em><script src="../layout/juan-email.js"></script><noscript>[Sorry, a JavaScript-enabled browser is required to see this address]</noscript></em>. Please include the app version
+      (in the About window on the Mac, or at the bottom of Help on iPhone and iPad).</p>
+      <details class="sl-faq">
+        <summary>Which Longitude Convention Does It Use?</summary>
+        <p>East is positive, so Moorhead, Minnesota is at &minus;96.76&deg;. In degrees, minutes and seconds
+        you choose E or W.</p>
+      </details>
+      <details class="sl-faq">
+        <summary>Can I Use It Without Sharing My Location?</summary>
+        <p>Yes. Deny location access when asked, and add your sites by hand.</p>
+      </details>
+      <details class="sl-faq">
+        <summary>Can I Turn Off the Time Check?</summary>
+        <p>Yes, in Settings, where you can also choose which servers it asks. NIST's servers are all in
+        the United States.</p>
+      </details>
+      <details class="sl-faq">
+        <summary>Is There a Warranty?</summary>
+        <p>No. This is an academic's part-time project, provided without warranty of any kind.
+        I am not responsible for any loss or damage from its use.</p>
+      </details>
+
+      <h2 id="versions">Version History</h2>
+      <dl class="sl-versions">
+        <dt>1.21 (build 49), 14 December 2026</dt>
+        <dd><ul>
+          <li>The clock keeps running while a menu is open on the Mac or while you scroll.</li>
+          <li>iPhone and iPad: Help follows your text size setting.</li>
+          <li>iOS 17: buttons take the right color in Light and Dark.</li>
+        </ul></dd>
+      </dl>
+      <details class="sl-faq">
+        <summary>Earlier Versions</summary>
+      <dl class="sl-versions">
+        <dt>1.20 (build 47), 13 December 2026</dt>
+        <dd><ul>
+          <li>Final tweaks before submission to App Store including adding links to existing privacy policy.</li>
+        </ul></dd>
+        <dt>1.13 (build 43), 12 December 2026</dt>
+        <dd><ul>
+          <li>Adds Cloudflare (time.cloudflare.com) as a third time server, and Settings now lets you choose which servers the clock is checked against</li>
+          <li>macOS version changes: Added 'Check Clock Now' menu item and clock is also checked when Mac wakes (if it was set to check on app launch).</li>
+          <li>Added 'Copy Times' to copy your location and the current times as text (Edit menu or right-click on a Mac, long press on iPhone and iPad).</li>
+          <li>Shows the date beside local time and UTC, which can fall on different days</li>
+          <li>Help now explains the dot beside local time, which shows whether your device's clock is right</li>
+        </ul></dd>
+        <dt>1.12 (build 35), 5 December 2026</dt>
+        <dd><ul>
+          <li>A short splash screen with the Sidereal Loons logo greets you the first time you open a new version</li>
+          <li>If you've asked your device to reduce motion, the digits now change without rolling (you can still turn the roll back on in Settings, and the clock will check that you mean it)</li>
+          <li>On the Mac, the location buttons and the light or dark choice are now in the menu bar too, and the Settings gear has left the toolbar</li>
+          <li>On iPhone and iPad, Cancel and Save have moved to the top of the location screen</li>
+        </ul></dd>
+        <dt>1.11 (build 34), 29 November 2026</dt>
+        <dd><ul>
+          <li>Visual refresh so not as harsh in light mode</li>
+          <li>Fixed the Light and Dark appearance choices on iPhone and iPad</li>
+          <li>Fixed the app icon to comply with modern macOS expectations</li>
+        </ul></dd>
+        <dt>1.1 (build 31), 29 November 2026</dt>
+        <dd><ul>
+          <li>Adds support for iPhone and iPad (iOS and iPadOS)</li>
+          <li>A Nightvision Protection mode on iPhone and iPad, showing everything in red on black</li>
+          <li>A more avian icon: the swan, Cygnus, now flies behind the clock hands</li>
+          <li>The local time label names the time zone, for example LOCAL TIME (CST)</li>
+          <li>Place names are no longer autocorrected as you type</li>
+          <li>Futureproofing location lookup</li>
+        </ul></dd>
+        <dt>1.01, 22 November 2026</dt>
+        <dd><ul><li>New Help menu item explaining the toolbar buttons</li></ul></dd>
+        <dt>1.0, 22 November 2026</dt>
+        <dd><ul><li>First public release</li></ul></dd>
+      </dl>
+      </details>
+
+      <div class="footer">
+        &copy; 2026 Juan Cabanela for Sidereal Loons<br /><br />
+        <em><script src="../layout/juan-email.js"></script><noscript>[Sorry, a JavaScript-enabled browser is required to see this address]</noscript></em><br /><br />
+        This site is built using <a href="https://purecss.io">Pure v3.0.0</a>.
+      </div>
+    </div>
+  </div>
+</body>
+</html>

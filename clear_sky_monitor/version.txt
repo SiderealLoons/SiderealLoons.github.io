@@ -1,0 +1,5 @@
+# Latest published version of Clear Sky Monitor, read by its Help > Check for Updates.
+# Written by the website's build script from releases.py. Change it only when the download changes.
+version: 2.10
+build: 31
+download: https://web.mnstate.edu/cabanela/sidereal_loons/downloads/ClearSkyMonitor-2.10-build31.zip

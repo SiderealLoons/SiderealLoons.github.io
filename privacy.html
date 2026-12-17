@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Privacy policy for the Sidereal Loons apps: Clear Sky Monitor, Loonatic Eclipse Timer and Sidereal Clock.">
+  <link rel="stylesheet" href="layout/pure-min.css">
+  <link rel="stylesheet" href="layout/sidereal_loons_layout.css">
+  <link rel="stylesheet" href="sidereal_loons.css">
+  <script src="sidereal_loons.js"></script>
+  <title>Sidereal Loons Privacy Policy</title>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div id="layout">
+    <div id="menu">
+      <div class="pure-menu pure-menu-horizontal">
+        <a href="index.html" class="pure-menu-heading">
+          <img src="images/sidereal_loons_logo.svg" alt="" class="sl-menu-logo" width="28" height="28">
+          Sidereal Loons
+        </a>
+        <ul class="pure-menu-list">
+          <li class="pure-menu-item"><a href="clear_sky_monitor/index.html" class="pure-menu-link">Clear Sky Monitor</a></li>
+          <li class="pure-menu-item"><a href="eclipse_timer/index.html" class="pure-menu-link">Loonatic Eclipse Timer</a></li>
+          <li class="pure-menu-item"><a href="sidereal_clock/index.html" class="pure-menu-link">Sidereal Clock</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div id="main" class="sl-main" tabindex="-1">
+      <div class="sl-header">
+        <h1>Sidereal Loons Privacy Policy</h1>
+      </div>
+
+      <p><strong>Short version:</strong> I collect no personal data. The apps have no accounts, ads, analytics,
+      crash reporting or tracking. Some features send information to other services, listed below, so the App Store
+      lists location (and for two apps search history) as collected. It is not linked to you or used to track
+      you.</p>
+
+      <h2 id="links">What Reaches Me</h2>
+      <p><strong>The apps send me nothing.</strong> They never check for updates on their own, because every copy
+      would then contact my web page on a schedule, leaving a record of your IP address and when you used the
+      app.</p>
+      <p id="updates">In copies downloaded from this site, nothing happens until you choose <em>Check for
+      Updates&hellip;</em> in the Help menu. It asks for one small file with the current version number and sends
+      nothing about you or the app, and the app installs nothing. App Store copies have no such item, since the
+      store updates them.</p>
+      <p>Links to this website, and to the people and sites an app credits, open in your browser only when you
+      click them. This website is hosted on GitHub Pages, which like any web host sees your IP address and may
+      keep access logs. I don&rsquo;t run any analytics or logging of my own, so your visits and update checks
+      are safe from my eyes, if not GitHub&rsquo;s.</p>
+
+      <h2>What Other Services Receive</h2>
+      <h3 id="clear_sky_monitor">Clear Sky Monitor</h3>
+      <div class="sl-table-wrap">
+        <table class="pure-table pure-table-horizontal sl-net">
+          <thead><tr><th scope="col">Who Receives It</th><th scope="col">What Is Sent</th><th scope="col">When</th></tr></thead>
+          <tbody>
+            <tr><td>cleardarksky.com</td><td>Which chart you chose, which shows roughly the area you are interested in</td><td><span class="sl-tag sl-tag-auto">Automatic</span><br>When a window or widget needs a chart, then every 24 hours, or 12 if you choose.<br><span class="sl-tag sl-tag-ask">Only when you ask</span><br>Reload, or Try Again on a widget.</td></tr>
+            <tr><td>Apple (Location Services)</td><td>Nothing from the app: your position is used once, on your Mac, to find the nearest chart, and is not stored</td><td><span class="sl-tag sl-tag-ask">Only when you ask</span><br>When you press <em>Use My Location</em>.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>The <em>Details</em> link opens the chart&rsquo;s page on cleardarksky.com in your browser.</p>
+      <h3 id="eclipse_timer">Loonatic Eclipse Timer</h3>
+      <div class="sl-table-wrap">
+        <table class="pure-table pure-table-horizontal sl-net">
+          <thead><tr><th scope="col">Who Receives It</th><th scope="col">What Is Sent</th><th scope="col">When</th></tr></thead>
+          <tbody>
+            <tr><td>Apple</td><td>The observing site&rsquo;s coordinates, to find its time zone</td><td><span class="sl-tag sl-tag-auto">Automatic</span><br>At launch and when the site changes.</td></tr>
+            <tr><td>Apple</td><td>Your device&rsquo;s coordinates, to name the place</td><td><span class="sl-tag sl-tag-ask">Only when you ask</span><br>The location arrow.<br><span class="sl-tag sl-tag-auto">Automatic</span><br>At launch, if you made Current Location your default.</td></tr>
+            <tr><td>Apple</td><td>The place name you typed, to find its coordinates</td><td><span class="sl-tag sl-tag-ask">Only when you ask</span><br><em>Find by name</em>.</td></tr>
+            <tr><td><a href="https://open-elevation.com/">Open-Elevation</a>, a free community service</td><td>Coordinates, to find the elevation</td><td><span class="sl-tag sl-tag-ask">Only when you ask</span><br>After <em>Find by name</em>, and after the location arrow if the device reports no altitude (most Macs).<br><span class="sl-tag sl-tag-auto">Automatic</span><br>At launch, if Current Location is your default and the device reports no altitude.</td></tr>
+            <tr><td>Time servers (Apple, NIST, Cloudflare)</td><td>A request for the time, to check your device&rsquo;s clock</td><td><span class="sl-tag sl-tag-auto">Automatic</span><br>At launch, on returning to the app and when the Mac wakes. You can turn this off in Settings.<br><span class="sl-tag sl-tag-ask">Only when you ask</span><br><em>Check Now</em>, or <em>Check Clock Now</em> on the Mac.</td></tr>
+            <tr><td>NASA (eclipse.gsfc.nasa.gov)</td><td>A request for an eclipse map, with nothing about you</td><td><span class="sl-tag sl-tag-ask">Only when you ask</span><br>When you open a map.<br><span class="sl-tag sl-tag-auto">Automatic</span><br>Only if you turn on <em>Download Maps in Advance</em>: when the app opens, when you turn it on and when you choose an eclipse.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>The <em>Interactive Google Map</em>, <em>Eclipsophile Weather</em> and <em>Wikipedia Article</em> buttons open Xavier Jubier&rsquo;s site, Jay Anderson&rsquo;s Eclipsophile and Wikipedia in your browser. Those pages are reached only when you choose a button, and the app loads and keeps none of them.</p>
+      <h3 id="sidereal_clock">Sidereal Clock</h3>
+      <div class="sl-table-wrap">
+        <table class="pure-table pure-table-horizontal sl-net">
+          <thead><tr><th scope="col">Who Receives It</th><th scope="col">What Is Sent</th><th scope="col">When</th></tr></thead>
+          <tbody>
+            <tr><td>Apple</td><td>Your device&rsquo;s coordinates, to name the place</td><td><span class="sl-tag sl-tag-auto">Automatic</span><br>If you allowed location access: at launch and after moving about 1&nbsp;km. To stop it, turn off location access for the app.<br><span class="sl-tag sl-tag-ask">Only when you ask</span><br>The location arrow.</td></tr>
+            <tr><td>Apple</td><td>The place name you typed, to find its coordinates</td><td><span class="sl-tag sl-tag-ask">Only when you ask</span><br><em>Find by name</em>.</td></tr>
+            <tr><td>Time servers (Apple, NIST, Cloudflare)</td><td>A request for the time, to check your device&rsquo;s clock</td><td><span class="sl-tag sl-tag-auto">Automatic</span><br>At launch, every 15 minutes (more often if no server answers), on returning to the app and when the Mac wakes. You can turn this off in Settings.<br><span class="sl-tag sl-tag-ask">Only when you ask</span><br><em>Check Now</em>, or <em>Check Clock Now</em> on the Mac.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Your device&rsquo;s position comes from Apple&rsquo;s Location Services (on a Mac, usually from nearby
+      Wi-Fi networks). The time servers are time.apple.com, time.nist.gov and time.cloudflare.com (NTP, UDP port
+      123). Any service an app contacts sees your IP address, and each has its own privacy policy:
+      <a href="https://www.apple.com/legal/privacy/">Apple</a>,
+      <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>,
+      <a href="https://www.nist.gov/privacy-policy">NIST</a>,
+      <a href="https://www.nasa.gov/privacy/">NASA</a>,
+      <a href="https://open-elevation.com/privacy.html">Open-Elevation</a> and
+      <a href="https://www.cleardarksky.com/csk/admin.html#Privacy">Clear Sky Chart</a>. None of these requests
+      carries an identifier for you or your device.</p>
+
+      <h2>Data Stored on Your Device</h2>
+      <p>Your settings and saved places are kept in the app&rsquo;s own storage on your device. They are not synced
+      to iCloud or any server, and I cannot see them. On iPhone and iPad they are removed when you delete the app.
+      On a Mac, deleting the app can leave them behind in your Library folder.</p>
+      <p>To stop sharing your location, turn off location access for the app in System Settings (Settings on iPhone
+      and iPad). You can still choose or type a place. I hold nothing about you, so there is nothing for me to
+      delete.</p>
+      <h3>Clear Sky Monitor</h3>
+      <p><em>Effective 8 December 2026.</em> Clear Sky Monitor stores the site each window shows, your Recents, your default site and your settings, shared between the app and its widget through an app group on your Mac.</p>
+      <h3>Loonatic Eclipse Timer</h3>
+      <p><em>Effective 9 December 2026.</em> Loonatic Eclipse Timer stores your selected eclipse, your observing location and Recents, your settings (language, spoken warnings, appearance, the time check), the result of the last time check and any eclipse maps you have viewed.</p>
+      <h3>Sidereal Clock</h3>
+      <p><em>Effective 9 December 2026.</em> Sidereal Clock stores your saved places (Recents), your default location and your settings.</p>
+
+      <h2>Who Is Responsible</h2>
+      <p>Juan Cabanela, for Sidereal Loons, a personal project. Questions go to <em><script src="layout/juan-email.js"></script><noscript>[Sorry, a JavaScript-enabled browser is required to see this address]</noscript></em>.</p>
+
+      <h2>Changes</h2>
+      <p>A new version of this policy will be posted at this address, with a new effective date for the affected
+      app.</p>
+
+      <div class="footer">
+        &copy; 2026 Juan Cabanela for Sidereal Loons<br /><br />
+        <em><script src="layout/juan-email.js"></script><noscript>[Sorry, a JavaScript-enabled browser is required to see this address]</noscript></em><br /><br />
+        This site is built using <a href="https://purecss.io">Pure v3.0.0</a>.
+      </div>
+    </div>
+  </div>
+</body>
+</html>

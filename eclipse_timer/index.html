@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Loonatic Eclipse Timer: countdowns to solar eclipse contact times for your exact location, for Mac, iPhone and iPad.">
+  <link rel="stylesheet" href="../layout/pure-min.css">
+  <link rel="stylesheet" href="../layout/sidereal_loons_layout.css">
+  <link rel="stylesheet" href="../sidereal_loons.css">
+  <script src="../sidereal_loons.js"></script>
+  <title>Loonatic Eclipse Timer | Sidereal Loons</title>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div id="layout">
+    <div id="menu">
+      <div class="pure-menu pure-menu-horizontal">
+        <a href="../index.html" class="pure-menu-heading">
+          <img src="../images/sidereal_loons_logo.svg" alt="" class="sl-menu-logo" width="28" height="28">
+          Sidereal Loons
+        </a>
+        <ul class="pure-menu-list">
+          <li class="pure-menu-item"><a href="../clear_sky_monitor/index.html" class="pure-menu-link">Clear Sky Monitor</a></li>
+          <li class="pure-menu-item sl-current"><a href="../eclipse_timer/index.html" class="pure-menu-link" aria-current="page">Loonatic Eclipse Timer</a></li>
+          <li class="pure-menu-item"><a href="../sidereal_clock/index.html" class="pure-menu-link">Sidereal Clock</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div id="main" class="sl-main" tabindex="-1">
+      <div class="sl-header">
+        <img class="sl-icon" src="../images/eclipse_timer_icon.png" alt="" width="128" height="128">
+        <h1>Loonatic Eclipse Timer</h1>
+        <h3>Countdowns to every contact of a solar eclipse, for exactly where you are standing</h3>
+      </div>
+      <p class="sl-platforms">Coming to the App Store for Mac (macOS 14 or later), iPhone and iPad (iOS and
+      iPadOS 17 or later). You can also download the Mac version below.</p>
+
+      <div class="sl-download" id="download">
+        <p><a class="sl-button" href="../downloads/LoonaticEclipseTimer-1.30-build58.zip">Download Loonatic Eclipse Timer 1.30 for Mac</a></p>
+        <p class="sl-meta">Version 1.30 (build 58) &middot; ZIP file, 3.9 MB &middot;
+        macOS 14 Sonoma or later &middot; Universal (Apple silicon and Intel)</p>
+        <p class="sl-meta">SHA-256: <code>3bf9c26d892e7c194aa4ff7b2dcb2fa1da84694c78e8135857a1586af832efb1</code></p>
+        <p class="sl-meta">Safari may unzip the download for you; if not, double-click it. Then drag the app into your Applications folder.</p>
+      </div>
+
+      <ul class="sl-promise" aria-label="Loonatic Eclipse Timer promises">
+        <li>No ads</li><li>No tracking</li>
+      </ul>
+
+      <img class="sl-shot" src="screenshots/et_mac_main.png" alt="Loonatic Eclipse Timer on the Mac, counting down to the total solar eclipse of 2 August 2027 from Cadiz, Spain: the Moon and Sun drawn to scale, totality 2m 53.8s, and the contact times in CEST" width="560" height="800" style="width:520px" loading="lazy">
+      <p class="sl-caption">The total solar eclipse of 2 August 2027, as seen from C&aacute;diz, Spain.</p>
+
+      <h2>Features</h2>
+
+      <div class="sl-feature sl-text-only">
+        <div>
+          <h3>Timed for Your Site</h3>
+          <p>Every contact and maximum eclipse for your latitude, longitude and elevation, in the site's own
+          time zone, with durations, magnitude and a to-scale picture of the Moon against the Sun. Copy the
+          contact times as text.</p>
+          <p><strong>Never look at the Sun without proper eye protection. Looking without it is safe only
+          during totality</strong>, so the timers count down to when it is safe and to when you need to get
+          ready to put your protection back on. Check that totality has begun before you take it off, since
+          predicted times can be off by a few seconds. During a partial or annular eclipse, keep it on the
+          whole time.</p>
+        </div>
+      </div>
+
+      <div class="sl-feature sl-text-only">
+        <div>
+          <h3>Watch the Sky, Not the Screen</h3>
+          <p>Spoken countdowns in English or Spanish lead up to totality or annularity and warn you before it
+          ends. A practice run replays a real eclipse so you can try them beforehand.</p>
+        </div>
+      </div>
+
+      <div class="sl-feature sl-text-only">
+        <div>
+          <h3>Alerts on iPhone and iPad</h3>
+          <p>Alerts when the partial eclipse begins, and 2 hours, 1 hour, and 15, 10, 5 and 1 minute before
+          totality or annularity, even with the app closed. For the spoken countdown, open the app at the 10 or
+          5 minute alert and leave it in front.</p>
+        </div>
+      </div>
+
+      <div class="sl-feature sl-text-only">
+        <div>
+          <h3>Ready for Remote Sites</h3>
+          <p>Once the eclipse and place are set, the countdown needs no network. Type coordinates, search by
+          name or use your device's location.</p>
+          <p>Your saved places are stored on your device, and I never receive them. Your observing site's
+          coordinates are sent to Apple to find its time zone. Place names you search for go to Apple too, and
+          Open-Elevation may be asked for the elevation of a place you look up.</p>
+        </div>
+      </div>
+
+      <div class="sl-feature sl-text-only">
+        <div>
+          <h3>Every Eclipse from 2020 to 2050</h3>
+          <p>All 68 total, annular, hybrid and partial solar eclipses, with their Saros series, NASA's path
+          maps and a link to Xavier Jubier's interactive map. Maps can be saved ahead of time.</p>
+        </div>
+      </div>
+
+      <div class="sl-feature sl-text-only">
+        <div>
+          <h3>iPhone Duo Aware</h3>
+          <p>Unfolded, the countdown fills the inner screen beside the eclipse and place.</p>
+        </div>
+      </div>
+
+      <h2 id="simulation">The Simulation and the Sky</h2>
+      <p>The eclipse simulation draws each eclipse as it should look from your site. It works out where the Sun
+      will be in your sky, which sets the direction the Moon arrives from, where the diamond ring appears and how
+      much the air reddens the view. The Sun was 64&deg; high for the first comparison below and only about
+      8&deg; high for the other two. The location of the diamond ring and the colors match my photographs: white with the Sun high,
+      golden with it low. The corona is an illustration, and the simulation does not predict prominences or
+      clouds.</p>
+
+      <div class="sl-gallery" role="region" aria-roledescription="carousel" aria-label="Loonatic Eclipse Timer simulation comparisons">
+        <div class="sl-gallery-viewport">
+          <figure class="sl-slide" data-platform="photo">
+            <button type="button" class="sl-zoom" data-full="screenshots/et_sim_vs_photo_2024_totality_ends.png" aria-label="View full size: Simulation beside a photograph at the end of totality in 2024: both show a white corona and a diamond ring at the lower right.">
+              <img src="screenshots/et_sim_vs_photo_2024_totality_ends.png" alt="Simulation beside a photograph at the end of totality in 2024: both show a white corona and a diamond ring at the lower right." width="1227" height="800" loading="lazy">
+            </button>
+            <figcaption>Simulation (left) and my photograph (right) as totality ends, Greenville, Texas, 8 April 2024.</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="photo">
+            <button type="button" class="sl-zoom" data-full="screenshots/et_sim_vs_photo_2026_totality_begins.png" aria-label="View full size: Simulation beside a photograph at the start of totality in 2026: both are golden, with a diamond ring at the upper left.">
+              <img src="screenshots/et_sim_vs_photo_2026_totality_begins.png" alt="Simulation beside a photograph at the start of totality in 2026: both are golden, with a diamond ring at the upper left." width="1227" height="800" loading="lazy">
+            </button>
+            <figcaption>Simulation (left) and my photograph (right) as totality begins, Lodoso, Spain, 12 August 2026.</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="photo">
+            <button type="button" class="sl-zoom" data-full="screenshots/et_sim_vs_photo_2026_totality_ends.png" aria-label="View full size: Simulation beside a photograph at the end of totality in 2026: both are golden, with a diamond ring at the right.">
+              <img src="screenshots/et_sim_vs_photo_2026_totality_ends.png" alt="Simulation beside a photograph at the end of totality in 2026: both are golden, with a diamond ring at the right." width="1227" height="800" loading="lazy">
+            </button>
+            <figcaption>Simulation (left) and my photograph (right) as totality ends, Lodoso, Spain, 12 August 2026.</figcaption>
+          </figure>
+          <button type="button" class="sl-nav sl-nav-prev" aria-label="Previous comparison">&laquo;</button>
+          <button type="button" class="sl-nav sl-nav-next" aria-label="Next comparison">&raquo;</button>
+        </div>
+        <p class="sl-gallery-status" aria-live="polite"></p>
+      </div>
+
+      <h2 id="accuracy">How Accurate Are the Times?</h2>
+      <p>I timed the contacts myself at the total eclipse of 12 August 2026 in Lodoso, Spain, and the app was
+      within one second. In general, expect about &plusmn;5 seconds, and better for eclipses in the near
+      future.</p>
+      <details class="sl-faq">
+        <summary>How It Works</summary>
+        <p>As an academic astronomer and computer scientist, I obsess over how things work, so here are the
+        details.</p>
+        <p>Contact times are computed on your device from NASA's published Besselian elements, using the method
+        in Meeus, <em>Astronomical Algorithms</em>. Against NASA/GSFC's own predictions for four sites (Pucon,
+        2020; Albuquerque, 2023; Exmouth, 2023; Carbondale, 2024), the worst difference was 4.9 seconds.</p>
+        <p>Most of the error comes from two things. &Delta;T, how far the Earth will have rotated, cannot be
+        predicted exactly. The app uses IERS data as of summer 2026 and extrapolates beyond it, so treat times
+        for the 2040s as very good estimates. The Moon's limb is treated as a circle, and its mountains and
+        valleys can shift a contact by about a second, mostly near the edge of the path.</p>
+        <p>On iOS and iPadOS 26 or later, most alerts are alarms, if you allow them. Otherwise they are
+        notifications, which can arrive a few seconds late and are silent in Silent Mode.</p>
+      </details>
+
+      <h2 id="screenshots">Screenshots</h2>
+      <div class="sl-gallery" role="region" aria-roledescription="carousel" aria-label="Loonatic Eclipse Timer screenshots">
+        <div class="sl-gallery-filter" role="group" aria-label="Show screenshots for">
+          <button type="button" data-platform="mac" aria-pressed="false">Mac</button>
+          <button type="button" data-platform="ipad" aria-pressed="false">iPad</button>
+          <button type="button" data-platform="iphone" aria-pressed="false">iPhone</button>
+        </div>
+        <div class="sl-gallery-viewport">
+          <figure class="sl-slide" data-platform="mac">
+            <button type="button" class="sl-zoom" data-full="screenshots/et_mac_main.png" aria-label="View full size: Loonatic Eclipse Timer on the Mac, counting down to the total solar eclipse of 2 August 2027 from Cadiz, Spain: the Moon and Sun drawn to scale, totality 2m 53.8s, and the contact times in CEST">
+              <img src="screenshots/et_mac_main.png" alt="Loonatic Eclipse Timer on the Mac, counting down to the total solar eclipse of 2 August 2027 from Cadiz, Spain: the Moon and Sun drawn to scale, totality 2m 53.8s, and the contact times in CEST" width="560" height="800" loading="lazy">
+            </button>
+            <figcaption><b>Mac</b>: countdown to the 2 August 2027 total eclipse from C&aacute;diz, Spain</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="mac">
+            <button type="button" class="sl-zoom" data-full="screenshots/et_mac_wide.png" aria-label="View full size: Loonatic Eclipse Timer in a wide Mac window: the eclipse, place and Sun and Moon picture on the left, and the countdown to the 2 August 2027 total solar eclipse from Cadiz, Spain in a column of its own on the right">
+              <img src="screenshots/et_mac_wide.png" alt="Loonatic Eclipse Timer in a wide Mac window: the eclipse, place and Sun and Moon picture on the left, and the countdown to the 2 August 2027 total solar eclipse from Cadiz, Spain in a column of its own on the right" width="700" height="600" loading="lazy">
+            </button>
+            <figcaption><b>Mac</b>: a wide window, with the countdown in a column of its own</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="iphone">
+            <button type="button" class="sl-zoom" data-full="screenshots/et_iphone_main.png" aria-label="View full size: Loonatic Eclipse Timer on iPhone, counting down to the 2 August 2027 total solar eclipse from Cadiz, Spain">
+              <img src="screenshots/et_iphone_main.png" alt="Loonatic Eclipse Timer on iPhone, counting down to the 2 August 2027 total solar eclipse from Cadiz, Spain" width="322" height="700" loading="lazy">
+            </button>
+            <figcaption><b>iPhone</b>: the countdown for C&aacute;diz, Spain</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="iphone">
+            <button type="button" class="sl-zoom" data-full="screenshots/et_iphone_live.png" aria-label="View full size: Loonatic Eclipse Timer on iPhone during the partial phase of the 12 August 2026 total solar eclipse from Lodoso, Spain: the summary picture, marked Live, shows the thin crescent Sun at that moment">
+              <img src="screenshots/et_iphone_live.png" alt="Loonatic Eclipse Timer on iPhone during the partial phase of the 12 August 2026 total solar eclipse from Lodoso, Spain: the summary picture, marked Live, shows the thin crescent Sun at that moment" width="322" height="700" loading="lazy">
+            </button>
+            <figcaption><b>iPhone</b>: during the eclipse, the picture shows the sky live (Lodoso, Spain)</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="iphone">
+            <button type="button" class="sl-zoom" data-full="screenshots/et_iphone_live_totality.png" aria-label="View full size: Loonatic Eclipse Timer on iPhone during totality on 12 August 2026 from Lodoso, Spain: the Live picture shows the corona around the Moon">
+              <img src="screenshots/et_iphone_live_totality.png" alt="Loonatic Eclipse Timer on iPhone during totality on 12 August 2026 from Lodoso, Spain: the Live picture shows the corona around the Moon" width="322" height="700" loading="lazy">
+            </button>
+            <figcaption><b>iPhone</b>: the Live picture during totality</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="iphone">
+            <button type="button" class="sl-zoom" data-full="screenshots/et_iphone_animation_partial.png" aria-label="View full size: Eclipse Simulation on iPhone: the 12 August 2026 eclipse from Lodoso, Spain at 8:14 PM, with 73.4% of the Sun's diameter covered">
+              <img src="screenshots/et_iphone_animation_partial.png" alt="Eclipse Simulation on iPhone: the 12 August 2026 eclipse from Lodoso, Spain at 8:14 PM, with 73.4% of the Sun's diameter covered" width="322" height="700" loading="lazy">
+            </button>
+            <figcaption><b>iPhone</b>: the eclipse simulation, partial phase</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="iphone">
+            <button type="button" class="sl-zoom" data-full="screenshots/et_iphone_animation_ring.png" aria-label="View full size: Eclipse Simulation on iPhone: the diamond ring two seconds before totality, 12 August 2026 from Lodoso, Spain">
+              <img src="screenshots/et_iphone_animation_ring.png" alt="Eclipse Simulation on iPhone: the diamond ring two seconds before totality, 12 August 2026 from Lodoso, Spain" width="322" height="700" loading="lazy">
+            </button>
+            <figcaption><b>iPhone</b>: the eclipse simulation, the diamond ring</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="iphone">
+            <button type="button" class="sl-zoom" data-full="screenshots/et_iphone_animation_totality.png" aria-label="View full size: Eclipse Simulation on iPhone: totality on 12 August 2026 from Lodoso, Spain, with the corona around the Moon">
+              <img src="screenshots/et_iphone_animation_totality.png" alt="Eclipse Simulation on iPhone: totality on 12 August 2026 from Lodoso, Spain, with the corona around the Moon" width="322" height="700" loading="lazy">
+            </button>
+            <figcaption><b>iPhone</b>: the eclipse simulation, totality</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="iphone">
+            <button type="button" class="sl-zoom" data-full="screenshots/et_iphone_duo.png" aria-label="View full size: Loonatic Eclipse Timer on an unfolded iPhone Duo: the eclipse and place on the left, and the countdown to the 2 August 2027 total solar eclipse from Cadiz, Spain filling the right">
+              <img src="screenshots/et_iphone_duo.png" alt="Loonatic Eclipse Timer on an unfolded iPhone Duo: the eclipse and place on the left, and the countdown to the 2 August 2027 total solar eclipse from Cadiz, Spain filling the right" width="700" height="492" loading="lazy">
+            </button>
+            <figcaption><b>iPhone Duo</b>: unfolded, the countdown for C&aacute;diz, Spain fills the right side</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="iphone">
+            <button type="button" class="sl-zoom" data-full="screenshots/et_iphone_duo_animation.png" aria-label="View full size: Eclipse Simulation on an unfolded iPhone Duo, beside the main page: the diamond ring two seconds before totality, 12 August 2026 from Lodoso, Spain">
+              <img src="screenshots/et_iphone_duo_animation.png" alt="Eclipse Simulation on an unfolded iPhone Duo, beside the main page: the diamond ring two seconds before totality, 12 August 2026 from Lodoso, Spain" width="700" height="492" loading="lazy">
+            </button>
+            <figcaption><b>iPhone Duo</b>: the eclipse simulation beside the page, the diamond ring</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="iphone">
+            <button type="button" class="sl-zoom" data-full="screenshots/et_iphone_help.png" aria-label="View full size: Loonatic Eclipse Timer Help on iPhone, listing what each toolbar button does, with the About block below">
+              <img src="screenshots/et_iphone_help.png" alt="Loonatic Eclipse Timer Help on iPhone, listing what each toolbar button does, with the About block below" width="322" height="700" loading="lazy">
+            </button>
+            <figcaption><b>iPhone</b>: Help, what the toolbar buttons do, with About below</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="ipad">
+            <button type="button" class="sl-zoom" data-full="screenshots/et_ipad_landscape.png" aria-label="View full size: Loonatic Eclipse Timer on iPad in landscape, counting down to the 2 August 2027 total solar eclipse from Cadiz, Spain">
+              <img src="screenshots/et_ipad_landscape.png" alt="Loonatic Eclipse Timer on iPad in landscape, counting down to the 2 August 2027 total solar eclipse from Cadiz, Spain" width="700" height="482" loading="lazy">
+            </button>
+            <figcaption><b>iPad</b>: the countdown for C&aacute;diz, Spain (landscape)</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="ipad">
+            <button type="button" class="sl-zoom" data-full="screenshots/et_ipad_animation.png" aria-label="View full size: Eclipse Simulation on iPad in landscape, beside the main page: the 12 August 2026 eclipse from Lodoso, Spain at 8:14 PM, with 73.4% of the Sun's diameter covered">
+              <img src="screenshots/et_ipad_animation.png" alt="Eclipse Simulation on iPad in landscape, beside the main page: the 12 August 2026 eclipse from Lodoso, Spain at 8:14 PM, with 73.4% of the Sun's diameter covered" width="700" height="482" loading="lazy">
+            </button>
+            <figcaption><b>iPad</b>: the eclipse simulation beside the page, partial phase</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="mac">
+            <button type="button" class="sl-zoom" data-full="screenshots/et_mac_ortho.png" aria-label="View full size: Loonatic Eclipse Timer map window showing NASA's orthographic map of the 2 August 2027 total solar eclipse path">
+              <img src="screenshots/et_mac_ortho.png" alt="Loonatic Eclipse Timer map window showing NASA's orthographic map of the 2 August 2027 total solar eclipse path" width="476" height="616" loading="lazy">
+            </button>
+            <figcaption><b>Mac</b>: NASA's orthographic map of the eclipse path, in its own window</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="ipad">
+            <button type="button" class="sl-zoom" data-full="screenshots/et_ipad_portrait.png" aria-label="View full size: Loonatic Eclipse Timer on iPad in portrait, counting down to the 2 August 2027 total solar eclipse from Cadiz, Spain">
+              <img src="screenshots/et_ipad_portrait.png" alt="Loonatic Eclipse Timer on iPad in portrait, counting down to the 2 August 2027 total solar eclipse from Cadiz, Spain" width="482" height="700" loading="lazy">
+            </button>
+            <figcaption><b>iPad</b>: the countdown for C&aacute;diz, Spain (portrait)</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="iphone">
+            <button type="button" class="sl-zoom" data-full="screenshots/et_iphone_ortho.png" aria-label="View full size: Loonatic Eclipse Timer on iPhone showing NASA's orthographic map of the 2 August 2027 eclipse path">
+              <img src="screenshots/et_iphone_ortho.png" alt="Loonatic Eclipse Timer on iPhone showing NASA's orthographic map of the 2 August 2027 eclipse path" width="322" height="700" loading="lazy">
+            </button>
+            <figcaption><b>iPhone</b>: NASA's orthographic map of the eclipse path</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="ipad">
+            <button type="button" class="sl-zoom" data-full="screenshots/et_ipad_ortho.png" aria-label="View full size: Loonatic Eclipse Timer on iPad showing NASA's orthographic map of the 2 August 2027 eclipse path">
+              <img src="screenshots/et_ipad_ortho.png" alt="Loonatic Eclipse Timer on iPad showing NASA's orthographic map of the 2 August 2027 eclipse path" width="700" height="482" loading="lazy">
+            </button>
+            <figcaption><b>iPad</b>: NASA's orthographic map of the eclipse path</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="mac">
+            <button type="button" class="sl-zoom" data-full="screenshots/et_mac_location.png" aria-label="View full size: Loonatic Eclipse Timer Observing Location sheet with Find by name, decimal or DMS coordinates and elevation for Cadiz">
+              <img src="screenshots/et_mac_location.png" alt="Loonatic Eclipse Timer Observing Location sheet with Find by name, decimal or DMS coordinates and elevation for Cadiz" width="440" height="435" loading="lazy">
+            </button>
+            <figcaption><b>Mac</b>: setting the observing location</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="iphone">
+            <button type="button" class="sl-zoom" data-full="screenshots/et_iphone_settings.png" aria-label="View full size: Loonatic Eclipse Timer Settings on iPhone: language, Visual and Spoken Warnings, Vibration Warnings, Alerts, timers for events below the horizon, and the clock check against Apple, NIST and Cloudflare time servers">
+              <img src="screenshots/et_iphone_settings.png" alt="Loonatic Eclipse Timer Settings on iPhone: language, Visual and Spoken Warnings, Vibration Warnings, Alerts, timers for events below the horizon, and the clock check against Apple, NIST and Cloudflare time servers" width="322" height="700" loading="lazy">
+            </button>
+            <figcaption><b>iPhone</b>: Settings, with warnings, alerts and the time server check</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="mac">
+            <button type="button" class="sl-zoom" data-full="screenshots/et_mac_settings.png" aria-label="View full size: Loonatic Eclipse Timer Settings: language (Automatic, English, Espanol), spoken warnings, timers for events below the horizon, the clock check against Apple, NIST and Cloudflare time servers, map image cache with Download Maps in Advance, and the practice run">
+              <img src="screenshots/et_mac_settings.png" alt="Loonatic Eclipse Timer Settings: language (Automatic, English, Espanol), spoken warnings, timers for events below the horizon, the clock check against Apple, NIST and Cloudflare time servers, map image cache with Download Maps in Advance, and the practice run" width="716" height="707" loading="lazy">
+            </button>
+            <figcaption><b>Mac</b>: Settings, with spoken warnings, the time server check, map downloads and the practice run</figcaption>
+          </figure>
+          <button type="button" class="sl-nav sl-nav-prev" aria-label="Previous screenshot">&laquo;</button>
+          <button type="button" class="sl-nav sl-nav-next" aria-label="Next screenshot">&raquo;</button>
+        </div>
+        <p class="sl-gallery-status" aria-live="polite"></p>
+      </div>
+
+      <h2 id="background">Privacy and Network Use</h2>
+      <p>No ads, analytics or tracking, and nothing is sent to me. The
+      <a href="../privacy.html#eclipse_timer">privacy policy</a> lists every network request Loonatic Eclipse Timer
+      makes: where it goes, when, and what it sends.</p>
+
+
+      <h2 id="support">Support and FAQ</h2>
+      <p>Questions, bug reports or feature requests: <em><script src="../layout/juan-email.js"></script><noscript>[Sorry, a JavaScript-enabled browser is required to see this address]</noscript></em>. Please include the app version
+      (in the About window on the Mac, or at the bottom of Help on iPhone and iPad) and, for a
+      bug, the eclipse and location you had selected. Screenshots help a lot.</p>
+
+      <details class="sl-faq">
+        <summary>Why Does It Need My Location?</summary>
+        <p>A few kilometers can change the contact times by seconds, and near the edge of the path, whether you
+        see totality at all.</p>
+      </details>
+      <details class="sl-faq">
+        <summary>Does It Work Offline?</summary>
+        <p>Yes, once the eclipse and location are set. If you set a new location while offline, check the time
+        zone shown, which is then estimated from the longitude.</p>
+      </details>
+      <details class="sl-faq">
+        <summary>Why Is It Called &ldquo;Loonatic&rdquo;?</summary>
+        <p>&ldquo;Loonatic&rdquo; is a pun on &ldquo;lunatic&rdquo; (from the Latin <em>luna</em>, the Moon): fitting
+        for people who travel to stand in the Moon's shadow.</p>
+      </details>
+      <details class="sl-faq">
+        <summary>Is There a Warranty?</summary>
+        <p>No. This is an academic's part-time project, provided without warranty of any kind.
+        I am not responsible for any loss or damage from its use.</p>
+      </details>
+
+      <h2 id="versions">Version History</h2>
+      <dl class="sl-versions">
+        <dt>1.30 (build 58), 15 December 2026</dt>
+        <dd><ul>
+          <li>Added eclipse simulation and verified accuracy of diamond ring predictions against April 2024 and August 2026 total eclipse images I took.</li>
+          <li>Updates greatest eclipse image to include sky location and more realistic appearing corona and atmospheric reddening.</li>
+          <li>The eclipse selection menu shows how much of each eclipse can be seen from your location.</li>
+          <li>Help explains the eclipse simulation and the Live view.</li>
+          <li>Added links to Eclipsophile and Wikipedia pages when available.</li>
+          <li>In Spanish, numbers use a decimal comma.</li>
+          <li>A practice run replays the 12 August 2026 total eclipse from Praia da Barda, Spain, to try the countdowns, warnings and alerts.</li>
+          <li>iPhone: vibrations count down to the start and end of totality or annularity.</li>
+          <li>iPhone and iPad: text follows your text size setting, and on iPhone the timers come before the maps.</li>
+          <li>iPhone and iPad: countdowns keep counting while you scroll.</li>
+        </ul></dd>
+      </dl>
+      <details class="sl-faq">
+        <summary>Earlier Versions</summary>
+      <dl class="sl-versions">
+        <dt>1.20 (build 46), 13 December 2026</dt>
+        <dd><ul>
+          <li>Final tweaks before submission to App Store including
+            <ul>
+              <li>Adding links to existing privacy policy.</li>
+              <li>Revamping the pre-eclipse notifications to be more robust.</li>
+            </ul>
+          </li>
+        </ul></dd>
+        <dt>1.13 (build 45), 9 December 2026</dt>
+        <dd><ul>
+          <li>Added checking of time servers to ensure accuracy of clock for countdown</li>
+          <li>macOS version changes: Added 'Check Clock Now' menu item and clock is also checked when Mac wakes (if it was set to check on app launch).</li>
+          <li>Added 'Copy Contact Times' to copy an eclipse's contact times for your location as text (Edit menu or right-click on a Mac, long press on iPhone and iPad).</li>
+        </ul></dd>
+        <dt>1.12 (build 40), 5 December 2026</dt>
+        <dd><ul>
+          <li>A short splash screen with the Sidereal Loons logo greets you the first time you open a new version</li>
+          <li>On iPhone and iPad, the countdown timers now grow to make the most of the width they have</li>
+          <li>In a small Mac window, all the timers now stay on screen</li>
+          <li>On the Mac, if you close the window, you can bring it back with File &gt; New Window</li>
+          <li>On the Mac, the location buttons and the light or dark choice are now in the menu bar too, and the Settings gear has left the toolbar (Settings lives in the app menu, where Mac users expect it)</li>
+          <li>Spoken warnings can now be heard even with your iPhone in silent mode</li>
+          <li>On iPhone and iPad, Done, Cancel and Save have moved to the top of the Settings and location screens</li>
+          <li>On iPad, the back button over a map has moved to the upper left, where you'd look for it</li>
+        </ul></dd>
+        <dt>1.11 (build 36), 29 November 2026</dt>
+        <dd><ul>
+          <li>Visual refresh so not as harsh in light mode</li>
+          <li>Fixed the app icon to comply with modern macOS expectations</li>
+          <li>Added more data sources to the acknowledgements</li>
+        </ul></dd>
+        <dt>1.1 (build 32), 28 November 2026</dt>
+        <dd><ul>
+          <li>Renamed from Eclipse Timer to Loonatic Eclipse Timer</li>
+          <li>Redesign to include Moon and Sun drawn to scale, oriented as seen from the location</li>
+          <li>Clearer display of the maximum eclipse properties and duration</li>
+          <li>New Help window explaining the toolbar buttons (Help menu on the Mac, info button on iPhone and iPad)</li>
+          <li>Fixed a rare edge case for eclipses just below the horizon</li>
+          <li>In a wide Mac window, the countdown moves to a column of its own and grows to fit</li>
+          <li>On iPad and an unfolded iPhone Duo, the countdown fills the right side of the screen</li>
+          <li>A back button closes a map shown beside the countdown on iPad</li>
+          <li>Place names are no longer autocorrected as you type</li>
+          <li>VoiceOver says where the Moon is against the Sun in the picture</li>
+          <li>Futureproofing location lookup</li>
+        </ul></dd>
+        <dt>1.0 (build 23), 22 November 2026</dt>
+        <dd><ul><li>First public release for the Mac</li></ul></dd>
+      </dl>
+      </details>
+
+      <div class="footer">
+        &copy; 2026 Juan Cabanela for Sidereal Loons<br /><br />
+        <em><script src="../layout/juan-email.js"></script><noscript>[Sorry, a JavaScript-enabled browser is required to see this address]</noscript></em><br /><br />
+        This site is built using <a href="https://purecss.io">Pure v3.0.0</a>.
+      </div>
+    </div>
+  </div>
+</body>
+</html>
