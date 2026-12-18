@@ -3,3 +3,4 @@
 version: 2.10
 build: 32
 download: https://siderealloons.com/downloads/ClearSkyMonitor-2.10-build32.dmg
+sha256: 2d2adfd3e1bc7c40f28e73a0a26ba8ccf022406838c52b58ea3fb92b93bfacca

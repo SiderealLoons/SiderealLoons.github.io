@@ -3,3 +3,4 @@
 version: 1.31
 build: 65
 download: https://siderealloons.com/downloads/LoonaticEclipseTimer-1.31-build65.dmg
+sha256: 7dcc3ab0472cf1e5cc2d73432ef00d4001e089b448e74933ea57c8e2a00fb4f1
