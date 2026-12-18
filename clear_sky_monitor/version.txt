@@ -2,4 +2,4 @@
 # Written by the website's build script from releases.py. Change it only when the download changes.
 version: 2.10
 build: 32
-download: https://siderealloons.com/downloads/ClearSkyMonitor-2.10-build32.zip
+download: https://siderealloons.com/downloads/ClearSkyMonitor-2.10-build32.dmg

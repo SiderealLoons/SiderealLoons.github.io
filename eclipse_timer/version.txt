@@ -2,4 +2,4 @@
 # Written by the website's build script from releases.py. Change it only when the download changes.
 version: 1.31
 build: 65
-download: https://siderealloons.com/downloads/LoonaticEclipseTimer-1.31-build65.zip
+download: https://siderealloons.com/downloads/LoonaticEclipseTimer-1.31-build65.dmg

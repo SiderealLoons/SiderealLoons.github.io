@@ -524,3 +524,124 @@ dl.sl-versions dd {
   line-height: 1;
   cursor: pointer;
 }
+
+/* ---- Dark mode (owner, 2026-12-17) ------------------------------------------------------------------------
+   Follows the visitor's system setting. Only text, page background, borders and the light tints change: the menu bar
+   (already near-black), the red buttons and tags, the logo, the app icons and the screenshots stay as they are.
+   The red used for text and outlines is lightened so it reads on a dark page. */
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: light dark;
+  }
+
+  html,
+  body {
+    background: #1b1b1d;
+  }
+
+  body {
+    color: #b4b4b4;
+  }
+
+  h1,
+  h2,
+  .sl-card h3,
+  .sl-card h3 a:link,
+  .sl-card h3 a:visited,
+  a:link,
+  ul.sl-promise li,
+  a.sl-button-secondary,
+  a.sl-button-secondary:link,
+  a.sl-button-secondary:visited,
+  .sl-tag-ask,
+  .sl-gallery-filter button {
+    color: #ff6b80;
+  }
+
+  a:visited {
+    color: #d8a6ae;
+  }
+
+  .sl-header h3,
+  table.sl-net {
+    color: #b0b0b0;
+  }
+
+  .sl-feature h3,
+  details.sl-faq summary,
+  dl.sl-versions dt {
+    color: #e2e2e2;
+  }
+
+  .sl-soon,
+  .sl-slide figcaption,
+  .sl-gallery-status {
+    color: #a0a0a0;
+  }
+
+  .sl-card,
+  .sl-download {
+    border-color: #3a3a3d;
+    border-top-color: #C8102E;
+    border-left-color: #C8102E;
+  }
+
+  .sl-card {
+    border-left-color: #3a3a3d;
+  }
+
+  .sl-download {
+    border-top-color: #3a3a3d;
+  }
+
+  .sl-soon {
+    border-color: #5a5a5e;
+  }
+
+  details.sl-faq,
+  table.sl-net tr {
+    border-bottom-color: #3a3a3d;
+  }
+
+  .sl-note {
+    background: #2a1d20;
+  }
+
+  a.sl-button-secondary:hover,
+  a.sl-button-secondary:focus {
+    background: #3a1d24;
+  }
+
+  .sl-gallery-filter button {
+    background: #1b1b1d;
+    border-color: #ff6b80;
+  }
+
+  .sl-gallery-filter button[aria-pressed="true"] {
+    background: #C8102E;
+    color: #fff;
+  }
+
+  /* Pure's table: a light header band and light cell borders. */
+  .pure-table thead {
+    background-color: #2c2c2f;
+    color: #e2e2e2;
+  }
+
+  .pure-table,
+  .pure-table td,
+  .pure-table th {
+    border-color: #3a3a3d;
+  }
+
+  .pure-table-odd td,
+  .pure-table-striped tr:nth-child(2n-1) td {
+    background-color: #232326;
+  }
+
+  /* A 1px white outline that follows the rounded shape of each app icon (the PNGs have an empty margin, so a CSS border
+     would sit away from the artwork), to set the icons off from the dark page. */
+  .sl-icon {
+    filter: drop-shadow(1px 0 0 #fff) drop-shadow(-1px 0 0 #fff) drop-shadow(0 1px 0 #fff) drop-shadow(0 -1px 0 #fff);
+  }
+}
