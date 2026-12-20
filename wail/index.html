@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Wail: a silent exam timer for teachers, with a countdown students can see.">
+  <link rel="stylesheet" href="../layout/pure-min.css">
+  <link rel="stylesheet" href="../layout/sidereal_loons_layout.css">
+  <link rel="stylesheet" href="../sidereal_loons.css">
+  <script src="../sidereal_loons.js"></script>
+  <title>Wail | Sidereal Loons</title>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div id="layout">
+    <div id="menu">
+      <div class="pure-menu pure-menu-horizontal">
+        <a href="../index.html" class="pure-menu-heading">
+          <img src="../images/sidereal_loons_logo.svg" alt="" class="sl-menu-logo" width="28" height="28">
+          Sidereal Loons
+        </a>
+        <ul class="pure-menu-list">
+          <li class="pure-menu-item"><a href="../clear_sky_monitor/index.html" class="pure-menu-link">Clear Sky Monitor</a></li>
+          <li class="pure-menu-item"><a href="../eclipse_timer/index.html" class="pure-menu-link">Loonatic Eclipse Timer</a></li>
+          <li class="pure-menu-item"><a href="../sidereal_clock/index.html" class="pure-menu-link">Sidereal Clock</a></li>
+          <li class="pure-menu-item sl-current"><a href="../wail/index.html" class="pure-menu-link" aria-current="page">Wail</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div id="main" class="sl-main" tabindex="-1">
+      <div class="sl-header">
+        <img class="sl-icon" src="../images/wail_icon.png" alt="" width="128" height="128">
+        <h1>Wail</h1>
+        <h3>A silent exam timer for teachers</h3>
+      </div>
+      <p class="sl-platforms">For Mac (macOS 14 or later). The iPhone and iPad version is not yet available.</p>
+
+      <div class="sl-download" id="download">
+        <p><a class="sl-button" href="../downloads/Wail-1.00-build17.dmg">Download Wail 1.00 for Mac</a></p>
+        <p class="sl-meta">Version 1.00 (build 17) &middot; Disk image (DMG), 1.6 MB &middot;
+        macOS 14 Sonoma or later &middot; Universal (Apple silicon and Intel)</p>
+        <p class="sl-meta">SHA-256: <code>ba8e539b9e57d559c2cce59c598a00613d1341847b1137e9de5ad4bcea371a5b</code></p>
+        <p class="sl-meta">Open the image and drag the app onto Applications. Then drag the disk image to the Trash to eject it; the app stays in Applications.</p>
+      </div>
+
+      <ul class="sl-promise" aria-label="Wail promises">
+        <li>No ads</li><li>No tracking</li>
+      </ul>
+
+      <img class="sl-shot" src="screenshots/wail_mac_students.png" alt="Full-screen countdown showing 20 minutes left and the time the exam ends" width="700" height="394" style="width:640px" loading="lazy">
+
+      <p>Many of us are giving tests in person again. I wrote Wail to keep track of the time
+      during my own exams, and I am sharing it in case other educators find it useful.</p>
+
+      <h2>Features</h2>
+
+      <div class="sl-feature sl-text-only">
+        <div>
+          <h3>What it Does</h3>
+          <p>On a Mac:</p>
+          <ul>
+            <li>The main display shows a countdown, an orange border appears at 90, 75, 60, 45 and 30 minutes left,
+            and the whole screen flashes red at 20, 10 and 5 minutes and at time up (when the exam ends). Longer exams
+            also get a border every 15 minutes before 90 minutes.</li>
+            <li>These notifications do not take over the keyboard, so it allows you to work on the Mac and type without
+            interruption even if the notification temporarily flashes your screen.</li>
+            <li>If a secondary display is connected as an extended display, it shows a timer that turns orange for the
+            last 10 minutes and red for the last one.</li>
+          </ul>
+          <p><strong>USAGE NOTE</strong>: You need to set your displays to extend, not mirror, or students will see your
+          warnings.</p>
+          <p>On an iPhone or iPad:</p>
+          <ul>
+            <li>The same general behavior as a single screen Mac except since we can't rely on the app staying in the
+            foreground, we use silent alarms (iOS 26 or later) and haptics (vibrations) to warn you even when the device
+            is locked.</li>
+            <li>Live Activity support allows you to see the countdown on your lock screen and in the Dynamic Island (if
+            you have that).</li>
+            <li><strong>USAGE NOTE</strong>: An Apple Watch may still sound, so silence it and test first.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="sl-feature sl-text-only">
+        <div>
+          <h3>Quiet Warnings</h3>
+          <p>Your screen flashes as time runs down, without a sound. You can keep typing while it does.</p>
+        </div>
+      </div>
+
+      <div class="sl-feature sl-text-only">
+        <div>
+          <h3>A Countdown for the Room, If You Want One</h3>
+          <p>A projector or second display shows your students the minutes left and when the exam ends. It never
+          flashes.</p>
+        </div>
+      </div>
+
+      <h2 id="screenshots">Screenshots</h2>
+      <div class="sl-gallery" role="region" aria-roledescription="carousel" aria-label="Wail screenshots">
+        <div class="sl-gallery-filter" role="group" aria-label="Show screenshots for">
+          <button type="button" data-platform="mac" aria-pressed="false">Mac</button>
+          <button type="button" data-platform="ipad" aria-pressed="false">iPad</button>
+          <button type="button" data-platform="duo" aria-pressed="false">iPhone Duo</button>
+          <button type="button" data-platform="iphone" aria-pressed="false">iPhone</button>
+        </div>
+        <div class="sl-gallery-viewport">
+          <figure class="sl-slide" data-platform="mac">
+            <button type="button" class="sl-zoom" data-full="screenshots/wail_mac_students.png" aria-label="View full size: Full-screen countdown showing 20 minutes left and the time the exam ends">
+              <img src="screenshots/wail_mac_students.png" alt="Full-screen countdown showing 20 minutes left and the time the exam ends" width="700" height="394" loading="lazy">
+            </button>
+            <figcaption><b>Mac</b>: what students see on a projector</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="mac">
+            <button type="button" class="sl-zoom" data-full="screenshots/wail_mac_setup.png" aria-label="View full size: Wail window with the end time, four length buttons and the screen to flash">
+              <img src="screenshots/wail_mac_setup.png" alt="Wail window with the end time, four length buttons and the screen to flash" width="320" height="363" loading="lazy">
+            </button>
+            <figcaption><b>Mac</b>: choose how long the exam runs</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="mac">
+            <button type="button" class="sl-zoom" data-full="screenshots/wail_mac_running.png" aria-label="View full size: Wail window counting down, with the next alert listed">
+              <img src="screenshots/wail_mac_running.png" alt="Wail window counting down, with the next alert listed" width="320" height="489" loading="lazy">
+            </button>
+            <figcaption><b>Mac</b>: your window during the exam</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="mac">
+            <button type="button" class="sl-zoom" data-full="screenshots/wail_mac_border.png" aria-label="View full size: Orange border around an otherwise clear screen, labelled 45 minutes left">
+              <img src="screenshots/wail_mac_border.png" alt="Orange border around an otherwise clear screen, labelled 45 minutes left" width="700" height="394" loading="lazy">
+            </button>
+            <figcaption><b>Mac</b>: an early alert, a border around your screen</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="mac">
+            <button type="button" class="sl-zoom" data-full="screenshots/wail_mac_full.png" aria-label="View full size: Red screen reading 10 minutes left">
+              <img src="screenshots/wail_mac_full.png" alt="Red screen reading 10 minutes left" width="700" height="394" loading="lazy">
+            </button>
+            <figcaption><b>Mac</b>: a late alert, the whole screen</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="ipad">
+            <button type="button" class="sl-zoom" data-full="screenshots/wail_ipad_running.png" aria-label="View full size: Wail on iPad in landscape showing 75 minutes left and when the exam ends">
+              <img src="screenshots/wail_ipad_running.png" alt="Wail on iPad in landscape showing 75 minutes left and when the exam ends" width="700" height="482" loading="lazy">
+            </button>
+            <figcaption><b>iPad</b>: during the exam</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="duo">
+            <button type="button" class="sl-zoom" data-full="screenshots/wail_duo_running.png" aria-label="View full size: Wail on the open iPhone Duo with the countdown beside its controls">
+              <img src="screenshots/wail_duo_running.png" alt="Wail on the open iPhone Duo with the countdown beside its controls" width="700" height="481" loading="lazy">
+            </button>
+            <figcaption><b>iPhone Duo</b>: the open screen</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="iphone">
+            <button type="button" class="sl-zoom" data-full="screenshots/wail_iphone_setup.png" aria-label="View full size: Wail on iPhone with the end time and four length buttons">
+              <img src="screenshots/wail_iphone_setup.png" alt="Wail on iPhone with the end time and four length buttons" width="322" height="700" loading="lazy">
+            </button>
+            <figcaption><b>iPhone</b>: set the exam length</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="iphone">
+            <button type="button" class="sl-zoom" data-full="screenshots/wail_iphone_running.png" aria-label="View full size: Wail on iPhone showing 75 minutes left">
+              <img src="screenshots/wail_iphone_running.png" alt="Wail on iPhone showing 75 minutes left" width="322" height="700" loading="lazy">
+            </button>
+            <figcaption><b>iPhone</b>: during the exam</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="iphone">
+            <button type="button" class="sl-zoom" data-full="screenshots/wail_iphone_island.png" aria-label="View full size: Top of an iPhone screen with a loon and the time left in the Dynamic Island">
+              <img src="screenshots/wail_iphone_island.png" alt="Top of an iPhone screen with a loon and the time left in the Dynamic Island" width="603" height="201" loading="lazy">
+            </button>
+            <figcaption><b>iPhone</b>: the time left in the Dynamic Island</figcaption>
+          </figure>
+          <button type="button" class="sl-nav sl-nav-prev" aria-label="Previous screenshot">&laquo;</button>
+          <button type="button" class="sl-nav sl-nav-next" aria-label="Next screenshot">&raquo;</button>
+        </div>
+        <p class="sl-gallery-status" aria-live="polite"></p>
+      </div>
+
+      <h2 id="background">Privacy and Network Use</h2>
+      <p>No ads, analytics or tracking. Wail connects to this website only when you choose
+      <em>Check for Updates&hellip;</em> or download an update. See the
+      <a href="../privacy.html#wail">privacy policy</a>.</p>
+
+
+      <h2 id="support">Support and FAQ</h2>
+      <p>Questions, bug reports or feature requests: <em><script src="../layout/juan-email.js"></script><noscript>[Sorry, a JavaScript-enabled browser is required to see this address]</noscript></em>. Please include the app version
+      (in the About window).</p>
+      <details class="sl-faq">
+        <summary>Can I Try It Without Waiting Through an Exam?</summary>
+        <p>Yes. Help &gt; Try a Fast Demo runs a 46-minute exam in about 90 seconds.</p>
+      </details>
+      <details class="sl-faq">
+        <summary>Why &ldquo;Wail&rdquo;?</summary>
+        <p>The wail is one of the loon's calls. This one is silent.</p>
+      </details>
+      <details class="sl-faq">
+        <summary>Is There a Warranty?</summary>
+        <p>No. This is an academic's part-time project, provided without warranty of any kind.
+        I am not responsible for any loss or damage from its use.</p>
+      </details>
+
+      <h2 id="versions">Version History</h2>
+      <dl class="sl-versions">
+        <dt>1.00 (build 17), 20 December 2026</dt>
+        <dd><ul>
+          <li>Added Check for Updates to the Help menu. It can download a new version to your Downloads folder.</li>
+        </ul></dd>
+        <dt>1.00 (build 16), 19 December 2026</dt>
+        <dd><ul><li>First public release</li></ul></dd>
+      </dl>
+
+      <div class="footer">
+        &copy; 2026 Juan Cabanela for Sidereal Loons<br /><br />
+        <em><script src="../layout/juan-email.js"></script><noscript>[Sorry, a JavaScript-enabled browser is required to see this address]</noscript></em><br /><br />
+        This site is built using <a href="https://purecss.io">Pure v3.0.0</a>.
+      </div>
+    </div>
+  </div>
+</body>
+</html>
