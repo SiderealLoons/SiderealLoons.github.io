@@ -133,11 +133,24 @@ a.sl-button-secondary:focus {
 
 /* ---- App cards (landing page) ----------------------------------------- */
 
+/* Four apps: one row of four, two rows of two, or a single column, never three and one. */
 .sl-cards {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 1.2em;
   margin: 1.5em 0;
+}
+
+@media (max-width: 52em) {
+  .sl-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 32em) {
+  .sl-cards {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
 
 .sl-card {
@@ -173,6 +186,11 @@ a.sl-button-secondary:focus {
 .sl-card .sl-card-platforms {
   font-size: 0.85em;
   color: #999;
+}
+
+/* A narrow button breaks after "Download", never inside the size. */
+.sl-nowrap {
+  white-space: nowrap;
 }
 
 .sl-card .sl-card-actions {
