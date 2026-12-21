@@ -157,8 +157,9 @@
         <summary>How It Works</summary>
         <p>As an academic astronomer and computer scientist, I obsess over how things work, so here are the
         details.</p>
-        <p>Contact times are computed on your device from NASA's published Besselian elements, using the method
-        in Meeus, <em>Astronomical Algorithms</em>. Against NASA/GSFC's own predictions for four sites (Pucon,
+        <p>Contact times are computed on your device from NASA's published Besselian elements, using the standard
+        method. The code follows public-domain examples by
+        <a href="https://www.celestialprogramming.com">Greg Miller</a>. Against NASA/GSFC's own predictions for four sites (Pucon,
         2020; Albuquerque, 2023; Exmouth, 2023; Carbondale, 2024), the worst difference was 4.9 seconds.</p>
         <p>Most of the error comes from two things. &Delta;T, how far the Earth will have rotated, cannot be
         predicted exactly. The app uses IERS data as of summer 2026 and extrapolates beyond it, so treat times
