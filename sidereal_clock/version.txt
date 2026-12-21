@@ -1,6 +1,6 @@
 # Latest published version of Sidereal Clock, read by its Help > Check for Updates.
 # Written by the website's build script from releases.py. Change it only when the download changes.
 version: 1.22
-build: 53
-download: https://siderealloons.com/downloads/SiderealClock-1.22-build53.dmg
-sha256: f6af743dae9a179a536b8864ebea545992e30ca3f937283b233b81283e6e6ace
+build: 54
+download: https://siderealloons.com/downloads/SiderealClock-1.22-build54.dmg
+sha256: 1df81fc3d2228efed5c186c17bdf519f8ca13d44dc837fb4b09ffa7301a3d8f2
