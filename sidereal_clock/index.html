@@ -53,45 +53,50 @@
         <li>No ads</li><li>No tracking</li>
       </ul>
 
-      <img class="sl-shot" src="screenshots/sc_main.png" alt="Sidereal Clock window for Moorhead showing local time labelled CST, UTC, mean local sidereal time and Julian Date, with a green clock-verified dot" width="700" height="251" style="width:640px" loading="lazy">
+      <img class="sl-shot" src="screenshots/sc_main.png" alt="Sidereal Clock window for Moorhead, with "Clock verified, checked just now" and a green dot under the app's name, then local time labelled CST, mean local sidereal time, UTC and Julian Date in a grid" width="700" height="294" style="width:640px" loading="lazy">
 
-      <p>Local sidereal time, UTC, local time and Julian Date at a glance, for use at the telescope.</p>
+      <p class="sl-lead">Sidereal Clock shows the four times an observer needs: local sidereal time, UTC, local
+      time and the Julian Date. I keep it open when working at the observatory.</p>
 
-      <h2>Features</h2>
+      <ol class="sl-trip">
+        <li><a href="#site">Set your site</a></li>
+        <li><a href="#time">Trust the time</a></li>
+        <li><a href="#clocks">Use each clock</a></li>
+      </ol>
 
-      <div class="sl-feature sl-text-only">
-        <div>
-          <h3>A Clock That Is Checked</h3>
-          <p>Sidereal Clock compares your device's clock with time servers from Apple, NIST and Cloudflare,
-          and corrects the display if it is off. A dot beside local time shows the result.</p>
-        </div>
-      </div>
+      <h2 id="site">1. Set Your Site</h2>
+      <p>Local sidereal time depends on your longitude, so the clock needs to know where you are. Use your
+      device's location, or add sites by latitude and longitude or by name. Recent sites are kept, and one can
+      be the default.</p>
+      <p>Your saved places are stored on your device, and I never receive them. If you allow location access,
+      your device's coordinates are sent to Apple to name the place. Place names you search for go to Apple
+      too.</p>
 
-      <div class="sl-feature sl-text-only">
-        <div>
-          <h3>Your Observing Sites</h3>
-          <p>Use your device's location, or add sites by latitude and longitude or by name. Recent sites
-          are kept, and one can be the default.</p>
-          <p>Your saved places are stored on your device, and I never receive them. If you allow location
-          access, your device's coordinates are sent to Apple to name the place. Place names you search for
-          go to Apple too.</p>
-        </div>
-      </div>
+      <h2 id="time">2. Trust the Time</h2>
+      <p>A clock that is a few seconds off points a telescope a little off and spoils a timing. Sidereal Clock
+      compares your device's clock with time servers from Apple, NIST and Cloudflare, and corrects the display
+      if it is off. The line under the app's name shows the result, such as "Clock verified", with a green
+      dot.</p>
 
-      <div class="sl-feature sl-text-only">
-        <div>
-          <h3>Mean or Apparent</h3>
-          <p>Show mean or apparent sidereal time, with the Julian Date to five decimal places. Copy your
-          location and the current times as text.</p>
-        </div>
-      </div>
+      <h2 id="clocks">3. Use Each Clock</h2>
+      <p>You can put the four clocks in any order, in Settings.</p>
 
-      <div class="sl-feature sl-text-only">
-        <div>
-          <h3>Night Vision on iPhone and iPad</h3>
-          <p>Nightvision Protection shows everything in red on black, and you can keep the screen on.</p>
-        </div>
-      </div>
+      <img class="sl-shot" src="screenshots/sc_settings_order.png" alt="Sidereal Clock Settings, Display tab: Clock Order lists local time, sidereal time, UTC and Julian date, each with a handle to drag it to a new place, above the digit animation switches" width="440" height="572" loading="lazy">
+      <p><strong>Local sidereal time.</strong> The right ascension now crossing your meridian. An object is
+      highest in the sky, with the least air to look through, when the local sidereal time equals its right
+      ascension. Subtract an object's right ascension from it to get its hour angle, for setting circles on an
+      equatorial mount. Choose mean or apparent sidereal time; they never differ by more than about a
+      second.</p>
+      <p><strong>UTC.</strong> The time used in ephemerides, event predictions and observing logs, such as
+      occultation timings and meteor counts. The date is shown beside it, because UTC can already be
+      tomorrow.</p>
+      <p><strong>Local time.</strong> For planning the night around twilight and the rest of your day. The
+      label names your time zone.</p>
+      <p><strong>Julian Date.</strong> A running count of days, used for variable star observations and light
+      curves, with no months or time zones to convert. It is shown to five decimal places, a little under a
+      second.</p>
+      <p>On iPhone and iPad, Nightvision Protection shows everything in red on black, and you can keep the
+      screen on. To log your times, copy your location and all four times as text.</p>
 
       <details class="sl-faq">
         <summary>How It Works</summary>
@@ -119,16 +124,22 @@
         </div>
         <div class="sl-gallery-viewport">
           <figure class="sl-slide" data-platform="mac">
-            <button type="button" class="sl-zoom" data-full="screenshots/sc_main.png" aria-label="View full size: Sidereal Clock window for Moorhead showing local time labelled CST, UTC, mean local sidereal time and Julian Date, with a green clock-verified dot">
-              <img src="screenshots/sc_main.png" alt="Sidereal Clock window for Moorhead showing local time labelled CST, UTC, mean local sidereal time and Julian Date, with a green clock-verified dot" width="700" height="251" loading="lazy">
+            <button type="button" class="sl-zoom" data-full="screenshots/sc_main.png" aria-label="View full size: Sidereal Clock window for Moorhead, with "Clock verified, checked just now" and a green dot under the app's name, then local time labelled CST, mean local sidereal time, UTC and Julian Date in a grid">
+              <img src="screenshots/sc_main.png" alt="Sidereal Clock window for Moorhead, with "Clock verified, checked just now" and a green dot under the app's name, then local time labelled CST, mean local sidereal time, UTC and Julian Date in a grid" width="700" height="294" loading="lazy">
             </button>
-            <figcaption><b>Mac</b>: the clock, checked against the time servers (green dot)</figcaption>
+            <figcaption><b>Mac</b>: the clock, checked against the time servers</figcaption>
           </figure>
           <figure class="sl-slide" data-platform="mac">
-            <button type="button" class="sl-zoom" data-full="screenshots/sc_settings.png" aria-label="View full size: Sidereal Clock Settings: apparent sidereal time, time server check with a choice of Apple, NIST and Cloudflare servers, digit animation, Respect Reduce Motion">
-              <img src="screenshots/sc_settings.png" alt="Sidereal Clock Settings: apparent sidereal time, time server check with a choice of Apple, NIST and Cloudflare servers, digit animation, Respect Reduce Motion" width="420" height="700" loading="lazy">
+            <button type="button" class="sl-zoom" data-full="screenshots/sc_settings.png" aria-label="View full size: Sidereal Clock Settings, General tab: the apparent sidereal time switch, and the time server check with a choice of Apple, NIST and Cloudflare servers">
+              <img src="screenshots/sc_settings.png" alt="Sidereal Clock Settings, General tab: the apparent sidereal time switch, and the time server check with a choice of Apple, NIST and Cloudflare servers" width="440" height="565" loading="lazy">
             </button>
             <figcaption><b>Mac</b>: Settings, with the choice of time servers</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="mac">
+            <button type="button" class="sl-zoom" data-full="screenshots/sc_settings_order.png" aria-label="View full size: Sidereal Clock Settings, Display tab: Clock Order lists local time, sidereal time, UTC and Julian date, each with a handle to drag it to a new place, above the digit animation switches">
+              <img src="screenshots/sc_settings_order.png" alt="Sidereal Clock Settings, Display tab: Clock Order lists local time, sidereal time, UTC and Julian date, each with a handle to drag it to a new place, above the digit animation switches" width="440" height="572" loading="lazy">
+            </button>
+            <figcaption><b>Mac</b>: Settings, where you drag the clocks into the order you want</figcaption>
           </figure>
           <figure class="sl-slide" data-platform="iphone">
             <button type="button" class="sl-zoom" data-full="screenshots/sc_iphone_main.png" aria-label="View full size: Sidereal Clock on iPhone for Moorhead: local time, mean local sidereal time, UTC and Julian Date in one column">
@@ -186,8 +197,7 @@
       </details>
       <details class="sl-faq">
         <summary>Can I Turn Off the Time Check?</summary>
-        <p>Yes, in Settings, where you can also choose which servers it asks. NIST's servers are all in
-        the United States.</p>
+        <p>Yes, in Settings, where you can also choose which servers it asks.</p>
       </details>
       <details class="sl-faq">
         <summary>Is There a Warranty?</summary>
