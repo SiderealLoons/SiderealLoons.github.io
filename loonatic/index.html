@@ -87,7 +87,7 @@
           <p>The simulation draws the eclipse as it should look from the place you chose: how high the Sun is,
           which side the Moon comes from, where the diamond ring appears and how the light reddens near the
           horizon. The corona is an illustration, and the simulation does not predict prominences or clouds.</p>
-          <p>I checked it against my own photographs.</p>
+          <p>You can visually verify the accuracy in the images below comparing the app&rsquo;s results to photographed reality.</p>
         </div>
         <div><img class="sl-shot" src="screenshots/loonatic_iphone_animation_ring.png" alt="Eclipse Simulation on iPhone: the diamond ring two seconds before totality, 12 August 2026 from Lodoso, Spain" width="322" height="700" style="width:230px" loading="lazy"></div>
       </div>
@@ -181,23 +181,25 @@
       when, and what it sends.</p>
 
       <h2 id="accuracy">How Accurate Are the Times?</h2>
-      <p>I timed the contacts myself at the total eclipse of 12 August 2026 in Lodoso, Spain, and the app was
-      within one second. In general, expect them to be within 5 seconds through 2035, 10 seconds through 2050,
-      30 seconds through 2075 and 1 minute through 2100.</p>
+      <p>I timed the contacts myself at the total eclipse of 12 August 2026 in Lodoso, Spain, and they came
+      within one second of the app's predictions. I also ran the app's calculation for two earlier eclipses whose
+      contacts observers timed at the very edge of the path: Cape Range, Australia in 2023 and Stephenville, Texas
+      in 2024. There its predicted times were 4 to 33 seconds off. At the edge, the mountains and valleys on the
+      Moon's limb decide when totality begins and ends, and the app treats the Moon as a circle. Well inside the
+      path, they matter much less. In general, expect the times near the center line to be within 5 seconds
+      through 2035, 10 seconds through 2050, 30 seconds through 2075 and 1 minute through 2100.</p>
       <details class="sl-faq">
-        <summary>How It Works</summary>
+        <summary>The Details on Timing Accuracy</summary>
         <p>As an academic astronomer and computer scientist, I obsess over how things work, so here are the
         details.</p>
         <p>Contact times are computed on your device from NASA's published Besselian elements, using the standard
         method. The code follows public-domain examples by
-        <a href="https://www.celestialprogramming.com">Greg Miller</a>. Against NASA/GSFC's own predictions for four sites (Pucon,
-        2020; Albuquerque, 2023; Exmouth, 2023; Carbondale, 2024), the worst difference was 4.9 seconds.</p>
+        <a href="https://www.celestialprogramming.com">Greg Miller</a>. The observed times at Cape Range and Stephenville are
+        from Quaglia, Irwin and Pessi, in the <cite>Journal for Occultation Astronomy</cite> (2023 and 2024).</p>
         <p>Most of the error comes from two things. &Delta;T, how far the Earth will have rotated, cannot be
         predicted exactly. The app uses IERS data as of summer 2026 and follows long-term predictions beyond it,
-        so later eclipses are less certain. The Moon's limb is treated as a circle, and its mountains and
-        valleys can shift a contact by about a second, mostly near the edge of the path.</p>
-        <p>On iOS and iPadOS 26 or later, most alerts are alarms, if you allow them. Otherwise they are
-        notifications, which can arrive a few seconds late and are silent in Silent Mode.</p>
+        so later eclipses are less certain. The Moon's limb is treated as a circle. Its mountains and
+        valleys can shift a contact by a second or so well inside the path, and by much more at its very edge.</p>
       </details>
 
       <h2 id="screenshots">Screenshots</h2>
@@ -442,7 +444,6 @@
       <dl class="sl-versions">
         <dt>1.40 (build 96), 29 December 2026</dt>
         <dd><ul>
-          <li>New name: Loonatic Eclipse Planner.</li>
           <li>A track map of each eclipse on Apple's maps, with the center line, lines of equal duration and the share of the Sun covered. Click or tap a place to see its eclipse.</li>
           <li>Historical cloud cover on the map and the main page, for eclipses through 2031.</li>
           <li>From 4 days before, a cloud forecast on the track map. Current Clouds plays the last 6 hours of satellite pictures.</li>
