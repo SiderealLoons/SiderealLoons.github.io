@@ -23,8 +23,8 @@ Every app promises:
 
 - **Clear Sky Monitor** — Your Clear Sky Chart, on your desktop. Tonight's forecast in a
   window or widget, for about 6,200 observing sites. macOS 14 or later.
-- **Loonatic Eclipse Timer** — Countdowns to every contact of a solar eclipse, from 2020 to
-  2050, with spoken countdowns in English or Spanish, and alerts before totality on iPhone and
+- **Loonatic Eclipse Planner** — Countdowns to every contact of a solar eclipse, from 2020 to
+  2100, with spoken countdowns in English or Spanish, and alerts before totality on iPhone and
   iPad. macOS 14 or later, with iPhone and iPad coming soon.
 - **Sidereal Clock** — Sidereal time on a clock you can trust. Local sidereal time, UTC and
   Julian Date, with your device's clock checked against time servers. macOS 14 or later, with

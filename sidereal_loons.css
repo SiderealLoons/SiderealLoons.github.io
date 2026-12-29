@@ -663,3 +663,13 @@ dl.sl-versions dd {
     filter: drop-shadow(1px 0 0 #fff) drop-shadow(-1px 0 0 #fff) drop-shadow(0 1px 0 #fff) drop-shadow(0 -1px 0 #fff);
   }
 }
+
+/* Loonatic's trip-style page. */
+.sl-lead { text-align: center; font-size: 1.15em; max-width: 640px; margin: 1em auto; }
+.sl-trip { display: flex; flex-wrap: wrap; gap: .5em; list-style: none; counter-reset: trip; padding: 0; margin: 2em 0; justify-content: center; }
+.sl-trip li { counter-increment: trip; flex: 1 1 9em; border-top: 4px solid #C8102E; padding: .6em .3em; text-align: center; }
+.sl-trip li::before { content: counter(trip); display: block; font-weight: bold; font-size: 1.4em; color: #C8102E; }
+.sl-pair { display: flex; flex-wrap: wrap; gap: 1em 2em; justify-content: center; align-items: center; }
+.sl-pair > div { max-width: 100%; }
+.sl-pair .sl-caption { max-width: 270px; margin-left: auto; margin-right: auto; }
+.sl-ready li { margin: .6em 0; }
