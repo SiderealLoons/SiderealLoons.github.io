@@ -1,6 +1,6 @@
 # Latest published version of Loonatic Eclipse Planner, read by its Help > Check for Updates.
 # Written by the website's build script from releases.py. Change it only when the download changes.
-version: 1.41
-build: 97
-download: https://siderealloons.com/downloads/Loonatic-1.41-build97.dmg
-sha256: bd25a259dac2b7699e32c317ecae637a32b23297cb17f7c64a3c8c69e33297c3
+version: 1.42
+build: 98
+download: https://siderealloons.com/downloads/Loonatic-1.42-build98.dmg
+sha256: d9fca34f67fa6dcd4b7ce35fa1e193285109f5dfcc9f58b8a060255de4d78f6b
