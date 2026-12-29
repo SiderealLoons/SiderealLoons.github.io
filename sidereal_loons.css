@@ -673,3 +673,7 @@ dl.sl-versions dd {
 .sl-pair > div { max-width: 100%; }
 .sl-pair .sl-caption { max-width: 270px; margin-left: auto; margin-right: auto; }
 .sl-ready li { margin: .6em 0; }
+/* Wail: a picture on each side of the text; on narrow screens they stack. */
+.sl-trio { display: flex; flex-wrap: wrap; gap: 1em 2em; justify-content: center; align-items: center; margin: 1em 0; }
+.sl-trio > div { flex: 0 1 260px; text-align: center; }
+.sl-trio > .sl-trio-text { flex: 1 1 220px; text-align: left; }

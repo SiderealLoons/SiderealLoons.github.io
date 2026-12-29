@@ -38,6 +38,10 @@
         <h1>Wail</h1>
         <h3>A silent exam timer for teachers</h3>
       </div>
+      <p class="sl-lead">Your screen makes sure you notice the time. Your students&rsquo; screen just tells them how
+      much is left.</p>
+      <img class="sl-shot" src="screenshots/wail_mac_students.png" alt="Full-screen countdown showing 49 minutes left and that the exam ends at 10:50 AM" width="700" height="394" style="width:640px" loading="lazy">
+      <p class="sl-caption">What your students see on a projector or second display.</p>
       <p class="sl-platforms">For Mac (macOS 14 or later). The iPhone and iPad version is not yet available.</p>
 
       <div class="sl-download" id="download">
@@ -52,54 +56,101 @@
         <li>No ads</li><li>No tracking</li>
       </ul>
 
-      <img class="sl-shot" src="screenshots/wail_mac_students.png" alt="Full-screen countdown showing 20 minutes left and the time the exam ends" width="700" height="394" style="width:640px" loading="lazy">
-
-      <p>Many of us are giving tests in person again. I wrote Wail to keep track of the time
+      <p class="sl-lead">Many of us are giving tests in person again. I wrote Wail to keep track of the time
       during my own exams, and I am sharing it in case other educators find it useful.</p>
 
-      <h2>Features</h2>
+      <ol class="sl-trip">
+        <li><a href="#start">As the exam starts</a></li>
+        <li><a href="#during">During the exam</a></li>
+        <li><a href="#nomac">No Mac handy?</a></li>
+        <li><a href="#end">Time&rsquo;s up</a></li>
+      </ol>
 
-      <div class="sl-feature sl-text-only">
-        <div>
-          <h3>What it Does</h3>
-          <p>On a Mac:</p>
-          <ul>
-            <li>The main display shows a countdown, an orange border appears at 90, 75, 60, 45 and 30 minutes left,
-            and the whole screen flashes red at 20, 10 and 5 minutes and at time up (when the exam ends). Longer exams
-            also get a border every 15 minutes before 90 minutes.</li>
-            <li>These notifications do not take over the keyboard, so it allows you to work on the Mac and type without
-            interruption even if the notification temporarily flashes your screen.</li>
-            <li>If a secondary display is connected as an extended display, it shows a timer that turns orange for the
-            last 10 minutes and red for the last one.</li>
-          </ul>
-          <p><strong>USAGE NOTE</strong>: You need to set your displays to extend, not mirror, or students will see your
-          warnings.</p>
-          <p>On an iPhone or iPad:</p>
-          <ul>
-            <li>The same general behavior as a single screen Mac except since we can't rely on the app staying in the
-            foreground, we use silent alarms (iOS 26 or later) and haptics (vibrations) to warn you even when the device
-            is locked.</li>
-            <li>Live Activity support allows you to see the countdown on your lock screen and in the Dynamic Island (if
-            you have that).</li>
-            <li><strong>USAGE NOTE</strong>: An Apple Watch may still sound, so silence it and test first.</li>
-          </ul>
+      <h2 id="start">1. As the Exam Starts</h2>
+      <div class="sl-trio">
+        <div><img class="sl-shot" src="screenshots/wail_mac_setup.png" alt="Wail window before Start, with the exam set to end at 10:50 AM, four length buttons and the screen to flash" width="320" height="363" style="width:260px" loading="lazy">
+      <p class="sl-caption">Before Start: the exam is set to end at 10:50 AM.</p></div>
+        <div class="sl-trio-text">
+          <p>Pick 50, 75, 90 or 120 minutes, type another length, or set the time the exam ends, then press
+          Start. Your window then shows when the exam ends and when the next alert comes.</p>
+          <p>Before your first exam, Help &gt; Try a Fast Demo runs a 46-minute exam in about 90 seconds, so you
+          can see every warning.</p>
         </div>
+        <div><img class="sl-shot" src="screenshots/wail_mac_start.png" alt="Wail window showing 48 minutes left, ending at 10:50 AM, with the next alert in 3 minutes" width="320" height="489" style="width:260px" loading="lazy">
+      <p class="sl-caption">Just after Start, at 10:02 AM.</p></div>
+      </div>
+      <div class="sl-note">
+        <p><strong>Set your displays to extend, not mirror.</strong> A mirrored display shows your students the
+        flashes meant for you.</p>
+      </div>
+
+      <h2 id="during">2. During the Exam: Your Screen and Theirs</h2>
+      <p>At the same moment, Wail shows two different things. Your screen makes sure you notice the time. Your
+      students&rsquo; screen only shows how much is left.</p>
+      <h3>45 Minutes Left</h3>
+      <div class="sl-pair">
+        <div><img class="sl-shot" src="screenshots/wail_mac_you_45.png" alt="Orange border labelled 45 minutes left around a screen with lecture notes open in Pages" width="700" height="394" style="width:400px" loading="lazy">
+      <p class="sl-caption"><b>Your screen:</b> an orange border with the minutes left.</p></div>
+        <div><img class="sl-shot" src="screenshots/wail_mac_students_45.png" alt="Countdown reading 45 minutes left on a pale orange background, ending at 10:50 AM" width="700" height="394" style="width:400px" loading="lazy">
+      <p class="sl-caption"><b>Your students&rsquo; screen:</b> the background fades slowly to pale orange for a few seconds, then back to white.</p></div>
+      </div>
+      <h3>10 Minutes Left</h3>
+      <div class="sl-pair">
+        <div><img class="sl-shot" src="screenshots/wail_mac_you_10.png" alt="Red flash reading 10 minutes left over lecture notes open in Pages" width="700" height="394" style="width:400px" loading="lazy">
+      <p class="sl-caption"><b>Your screen:</b> the whole screen gently flashes red.</p></div>
+        <div><img class="sl-shot" src="screenshots/wail_mac_students_10.png" alt="Countdown reading 10 minutes left on a pale orange background, ending at 10:50 AM" width="700" height="394" style="width:400px" loading="lazy">
+      <p class="sl-caption"><b>Your students&rsquo; screen:</b> the background fades slowly to pale orange and stays that way. At 1 minute it fades to pale red.</p></div>
+      </div>
+      <h3>Time Is Up</h3>
+      <div class="sl-pair">
+        <div><img class="sl-shot" src="screenshots/wail_mac_you_time.png" alt="Red flash reading Time over lecture notes open in Pages" width="700" height="394" style="width:400px" loading="lazy">
+      <p class="sl-caption"><b>Your screen:</b> a gentle red flash reading &ldquo;Time&rdquo;.</p></div>
+        <div><img class="sl-shot" src="screenshots/wail_mac_students_time.png" alt="Pale red screen reading Time is up" width="700" height="394" style="width:400px" loading="lazy">
+      <p class="sl-caption"><b>Your students&rsquo; screen:</b> &ldquo;Time is up&rdquo;, until you press Clear.</p></div>
       </div>
 
       <div class="sl-feature sl-text-only">
         <div>
-          <h3>Quiet Warnings</h3>
-          <p>Your screen flashes as time runs down, without a sound. You can keep typing while it does.</p>
+          <h3>Your Students&rsquo; Screen Never Flashes</h3>
+          <p>Every change on it is a slow, two-second fade between soft colors. It never flashes, never moves
+          suddenly and makes no sound. It is designed to be informative without being distracting, so students can
+          pace themselves and keep their attention on the exam.</p>
+        </div>
+      </div>
+      <div class="sl-feature sl-text-only">
+        <div>
+          <h3>Your Alerts Never Get in Your Way</h3>
+          <p>Your alerts are hard to miss, and completely silent: an orange border at 90, 75, 60, 45 and 30 minutes
+          left, and the whole screen gently flashes red at 20, 10 and 5 minutes and when time is up. Longer exams
+          also get a border every 15 minutes before that.</p>
+          <p>The flashes are gentle. Each alert is two slow pulses that fade in and out, about a second and a half
+          each, far slower than the rapid flashing (three or more flashes a second) that accessibility guidelines
+          warn can trigger seizures.</p>
+          <p>They never take the keyboard or the mouse. You can keep typing, grading or answering email right
+          through them, and nothing you type is lost. Apart from the flash, they do not touch your work.</p>
+          <p>While an exam runs, Wail keeps your Mac and its display awake. If you use VoiceOver, it can also
+          announce each warning (in Settings, off by default).</p>
         </div>
       </div>
 
-      <div class="sl-feature sl-text-only">
-        <div>
-          <h3>A Countdown for the Room, If You Want One</h3>
-          <p>A projector or second display shows your students the minutes left and when the exam ends. It never
-          flashes.</p>
-        </div>
+      <h2 id="nomac">3. No Mac Handy?</h2>
+      <p>In a room without a Mac or a projector, the iPhone and iPad version is still a useful, quiet countdown
+      for you. It is only your side of Wail, with no student screen. It gives you the same warnings as silent
+      alarms (iOS 26 or later) and vibrations, even when the device is locked, and shows the time left on the Lock
+      Screen and in the Dynamic Island. It is not available yet.</p>
+      <div class="sl-pair">
+        <div><img class="sl-shot" src="screenshots/wail_iphone_running.png" alt="Wail on iPhone at 10:02 AM, showing 48 minutes left, ending at 10:50 AM, next alert at 45 minutes left" width="322" height="700" style="width:230px" loading="lazy"></div>
+        <div><img class="sl-shot" src="screenshots/wail_iphone_island.png" alt="Top of an iPhone Home Screen with a loon and 47:41 left in the Dynamic Island" width="603" height="201" style="width:380px" loading="lazy"></div>
       </div>
+      <div class="sl-note">
+        <p><strong>An Apple Watch may still make a sound.</strong> Silence it, and try a fast demo before using
+        Wail in an exam setting.</p>
+      </div>
+
+      <h2 id="end">4. Time&rsquo;s Up</h2>
+      <p>&ldquo;Time is up&rdquo; stays on your students&rsquo; screen until you press Clear. Closing Wail&rsquo;s
+      window does not stop an exam, and if you quit and reopen Wail before the end, it offers to pick up where it
+      left off.</p>
 
       <h2 id="screenshots">Screenshots</h2>
       <div class="sl-gallery" role="region" aria-roledescription="carousel" aria-label="Wail screenshots">
@@ -110,68 +161,68 @@
         </div>
         <div class="sl-gallery-viewport">
           <figure class="sl-slide" data-platform="mac">
-            <button type="button" class="sl-zoom" data-full="screenshots/wail_mac_students.png" aria-label="View full size: Full-screen countdown showing 20 minutes left and the time the exam ends">
-              <img src="screenshots/wail_mac_students.png" alt="Full-screen countdown showing 20 minutes left and the time the exam ends" width="700" height="394" loading="lazy">
+            <button type="button" class="sl-zoom" data-full="screenshots/wail_mac_students.png" aria-label="View full size: Full-screen countdown showing 49 minutes left and that the exam ends at 10:50 AM">
+              <img src="screenshots/wail_mac_students.png" alt="Full-screen countdown showing 49 minutes left and that the exam ends at 10:50 AM" width="700" height="394" loading="lazy">
             </button>
             <figcaption><b>Mac</b>: what students see on a projector</figcaption>
           </figure>
           <figure class="sl-slide" data-platform="mac">
-            <button type="button" class="sl-zoom" data-full="screenshots/wail_mac_setup.png" aria-label="View full size: Wail window with the end time, four length buttons and the screen to flash">
-              <img src="screenshots/wail_mac_setup.png" alt="Wail window with the end time, four length buttons and the screen to flash" width="320" height="363" loading="lazy">
+            <button type="button" class="sl-zoom" data-full="screenshots/wail_mac_setup.png" aria-label="View full size: Wail window before Start, with the exam set to end at 10:50 AM, four length buttons and the screen to flash">
+              <img src="screenshots/wail_mac_setup.png" alt="Wail window before Start, with the exam set to end at 10:50 AM, four length buttons and the screen to flash" width="320" height="363" loading="lazy">
             </button>
-            <figcaption><b>Mac</b>: choose how long the exam runs</figcaption>
+            <figcaption><b>Mac</b>: set the exam to end at 10:50 AM</figcaption>
           </figure>
           <figure class="sl-slide" data-platform="mac">
-            <button type="button" class="sl-zoom" data-full="screenshots/wail_mac_running.png" aria-label="View full size: Wail window counting down, with the next alert listed">
-              <img src="screenshots/wail_mac_running.png" alt="Wail window counting down, with the next alert listed" width="320" height="489" loading="lazy">
+            <button type="button" class="sl-zoom" data-full="screenshots/wail_mac_start.png" aria-label="View full size: Wail window showing 48 minutes left, ending at 10:50 AM, with the next alert in 3 minutes">
+              <img src="screenshots/wail_mac_start.png" alt="Wail window showing 48 minutes left, ending at 10:50 AM, with the next alert in 3 minutes" width="320" height="489" loading="lazy">
             </button>
-            <figcaption><b>Mac</b>: your window during the exam</figcaption>
+            <figcaption><b>Mac</b>: your window as the exam starts</figcaption>
           </figure>
           <figure class="sl-slide" data-platform="mac">
-            <button type="button" class="sl-zoom" data-full="screenshots/wail_mac_border.png" aria-label="View full size: Orange border around an otherwise clear screen, labelled 45 minutes left">
-              <img src="screenshots/wail_mac_border.png" alt="Orange border around an otherwise clear screen, labelled 45 minutes left" width="700" height="394" loading="lazy">
+            <button type="button" class="sl-zoom" data-full="screenshots/wail_mac_you_45.png" aria-label="View full size: Orange border labelled 45 minutes left around a screen with lecture notes open in Pages">
+              <img src="screenshots/wail_mac_you_45.png" alt="Orange border labelled 45 minutes left around a screen with lecture notes open in Pages" width="700" height="394" loading="lazy">
             </button>
-            <figcaption><b>Mac</b>: an early alert, a border around your screen</figcaption>
+            <figcaption><b>Mac</b>: your screen at 45 minutes left</figcaption>
           </figure>
           <figure class="sl-slide" data-platform="mac">
-            <button type="button" class="sl-zoom" data-full="screenshots/wail_mac_full.png" aria-label="View full size: Red screen reading 10 minutes left">
-              <img src="screenshots/wail_mac_full.png" alt="Red screen reading 10 minutes left" width="700" height="394" loading="lazy">
+            <button type="button" class="sl-zoom" data-full="screenshots/wail_mac_you_10.png" aria-label="View full size: Red flash reading 10 minutes left over lecture notes open in Pages">
+              <img src="screenshots/wail_mac_you_10.png" alt="Red flash reading 10 minutes left over lecture notes open in Pages" width="700" height="394" loading="lazy">
             </button>
-            <figcaption><b>Mac</b>: a late alert, the whole screen</figcaption>
+            <figcaption><b>Mac</b>: your screen at 10 minutes left</figcaption>
           </figure>
           <figure class="sl-slide" data-platform="ipad">
-            <button type="button" class="sl-zoom" data-full="screenshots/wail_ipad_setup.png" aria-label="View full size: Wail on iPad in portrait with the end time, four length buttons and the Start button">
-              <img src="screenshots/wail_ipad_setup.png" alt="Wail on iPad in portrait with the end time, four length buttons and the Start button" width="482" height="700" loading="lazy">
+            <button type="button" class="sl-zoom" data-full="screenshots/wail_ipad_setup.png" aria-label="View full size: Wail on iPad in portrait at 10:00 AM, with the exam set to end at 10:50 AM, four length buttons and the Start button">
+              <img src="screenshots/wail_ipad_setup.png" alt="Wail on iPad in portrait at 10:00 AM, with the exam set to end at 10:50 AM, four length buttons and the Start button" width="482" height="700" loading="lazy">
             </button>
             <figcaption><b>iPad</b>: set the exam length, in portrait</figcaption>
           </figure>
           <figure class="sl-slide" data-platform="ipad">
-            <button type="button" class="sl-zoom" data-full="screenshots/wail_ipad_running.png" aria-label="View full size: Wail on iPad in landscape showing 75 minutes left and when the exam ends">
-              <img src="screenshots/wail_ipad_running.png" alt="Wail on iPad in landscape showing 75 minutes left and when the exam ends" width="700" height="482" loading="lazy">
+            <button type="button" class="sl-zoom" data-full="screenshots/wail_ipad_running.png" aria-label="View full size: Wail on iPad in landscape at 10:02 AM, showing 48 minutes left and that the exam ends at 10:50 AM">
+              <img src="screenshots/wail_ipad_running.png" alt="Wail on iPad in landscape at 10:02 AM, showing 48 minutes left and that the exam ends at 10:50 AM" width="700" height="482" loading="lazy">
             </button>
             <figcaption><b>iPad</b>: during the exam</figcaption>
           </figure>
           <figure class="sl-slide" data-platform="iphone">
-            <button type="button" class="sl-zoom" data-full="screenshots/wail_iphone_setup.png" aria-label="View full size: Wail on iPhone with the end time and four length buttons">
-              <img src="screenshots/wail_iphone_setup.png" alt="Wail on iPhone with the end time and four length buttons" width="322" height="700" loading="lazy">
+            <button type="button" class="sl-zoom" data-full="screenshots/wail_iphone_setup.png" aria-label="View full size: Wail on iPhone at 10:00 AM, with the exam set to end at 10:50 AM and four length buttons">
+              <img src="screenshots/wail_iphone_setup.png" alt="Wail on iPhone at 10:00 AM, with the exam set to end at 10:50 AM and four length buttons" width="322" height="700" loading="lazy">
             </button>
             <figcaption><b>iPhone</b>: set the exam length</figcaption>
           </figure>
           <figure class="sl-slide" data-platform="iphone">
-            <button type="button" class="sl-zoom" data-full="screenshots/wail_iphone_running.png" aria-label="View full size: Wail on iPhone showing 75 minutes left">
-              <img src="screenshots/wail_iphone_running.png" alt="Wail on iPhone showing 75 minutes left" width="322" height="700" loading="lazy">
+            <button type="button" class="sl-zoom" data-full="screenshots/wail_iphone_running.png" aria-label="View full size: Wail on iPhone at 10:02 AM, showing 48 minutes left, ending at 10:50 AM, next alert at 45 minutes left">
+              <img src="screenshots/wail_iphone_running.png" alt="Wail on iPhone at 10:02 AM, showing 48 minutes left, ending at 10:50 AM, next alert at 45 minutes left" width="322" height="700" loading="lazy">
             </button>
             <figcaption><b>iPhone</b>: during the exam</figcaption>
           </figure>
           <figure class="sl-slide" data-platform="iphone">
-            <button type="button" class="sl-zoom" data-full="screenshots/wail_duo_running.png" aria-label="View full size: Wail on the open iPhone Duo with the countdown ring on the left and the end time and controls beside it">
-              <img src="screenshots/wail_duo_running.png" alt="Wail on the open iPhone Duo with the countdown ring on the left and the end time and controls beside it" width="700" height="492" loading="lazy">
+            <button type="button" class="sl-zoom" data-full="screenshots/wail_duo_running.png" aria-label="View full size: Wail on the open iPhone Duo showing 46 minutes left, with the end time, 10:50 AM, and the controls beside it">
+              <img src="screenshots/wail_duo_running.png" alt="Wail on the open iPhone Duo showing 46 minutes left, with the end time, 10:50 AM, and the controls beside it" width="700" height="492" loading="lazy">
             </button>
             <figcaption><b>iPhone Duo</b>: the open screen</figcaption>
           </figure>
           <figure class="sl-slide" data-platform="iphone">
-            <button type="button" class="sl-zoom" data-full="screenshots/wail_iphone_island.png" aria-label="View full size: Top of an iPhone screen with a loon and the time left in the Dynamic Island">
-              <img src="screenshots/wail_iphone_island.png" alt="Top of an iPhone screen with a loon and the time left in the Dynamic Island" width="603" height="201" loading="lazy">
+            <button type="button" class="sl-zoom" data-full="screenshots/wail_iphone_island.png" aria-label="View full size: Top of an iPhone Home Screen with a loon and 47:41 left in the Dynamic Island">
+              <img src="screenshots/wail_iphone_island.png" alt="Top of an iPhone Home Screen with a loon and 47:41 left in the Dynamic Island" width="603" height="201" loading="lazy">
             </button>
             <figcaption><b>iPhone</b>: the time left in the Dynamic Island</figcaption>
           </figure>
@@ -190,10 +241,6 @@
       <h2 id="support">Support and FAQ</h2>
       <p>Questions, bug reports or feature requests: <em><script src="../layout/juan-email.js"></script><noscript>[Sorry, a JavaScript-enabled browser is required to see this address]</noscript></em>. Please include the app version
       (in the About window).</p>
-      <details class="sl-faq">
-        <summary>Can I Try It Without Waiting Through an Exam?</summary>
-        <p>Yes. Help &gt; Try a Fast Demo runs a 46-minute exam in about 90 seconds.</p>
-      </details>
       <details class="sl-faq">
         <summary>Why &ldquo;Wail&rdquo;?</summary>
         <p>The wail is one of the loon's calls. This one is silent.</p>
