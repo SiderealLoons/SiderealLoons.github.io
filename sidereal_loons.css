@@ -60,6 +60,9 @@
   background: transparent;
 }
 
+/* The decoy inside the no-JavaScript email address (build.py, NO_JS_EMAIL): never shown, never copied. */
+.sl-decoy { display: none; }
+
 /* ---- Page header ---------------------------------------------------- */
 
 .sl-header {
