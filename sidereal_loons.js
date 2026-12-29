@@ -8,6 +8,11 @@
 (function () {
   'use strict';
   document.documentElement.classList.add('sl-js');
+  // The few words the script adds itself, in the page's language.
+  var spanish = document.documentElement.lang === 'es';
+  var words = spanish
+    ? { dialog: 'Captura a tamaño completo', close: 'Cerrar la imagen a tamaño completo', of: ' de ' }
+    : { dialog: 'Full-size screenshot', close: 'Close full-size image', of: ' of ' };
 
   function setupLightbox() {
     var box = document.createElement('div');
@@ -15,8 +20,9 @@
     box.hidden = true;
     box.setAttribute('role', 'dialog');
     box.setAttribute('aria-modal', 'true');
-    box.setAttribute('aria-label', 'Full-size screenshot');
-    box.innerHTML = '<button type="button" class="sl-lightbox-close" aria-label="Close full-size image">&times;</button><img alt="">';
+    box.setAttribute('aria-label', words.dialog);
+    box.innerHTML = '<button type="button" class="sl-lightbox-close">&times;</button><img alt="">';
+    box.querySelector('button').setAttribute('aria-label', words.close);
     document.body.appendChild(box);
     var img = box.querySelector('img');
     var closeButton = box.querySelector('button');
@@ -53,7 +59,7 @@
       if (!visible.length) { return; }
       index = (i + visible.length) % visible.length;
       visible[index].classList.add('active');
-      if (status) { status.textContent = (index + 1) + ' of ' + visible.length; }
+      if (status) { status.textContent = (index + 1) + words.of + visible.length; }
     }
 
     function filter(platform) {

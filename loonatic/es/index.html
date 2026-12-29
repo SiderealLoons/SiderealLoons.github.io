@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Loonatic Eclipse Planner: elige desde dónde ver un eclipse solar, consulta las nubes y sigue la cuenta atrás hasta la totalidad, para Mac, iPhone y iPad.">
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../../favicon.ico" sizes="48x48">
+  <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+  <link rel="stylesheet" href="../../layout/pure-min.css">
+  <link rel="stylesheet" href="../../layout/sidereal_loons_layout.css">
+  <link rel="stylesheet" href="../../sidereal_loons.css">
+  <script src="../../sidereal_loons.js"></script>
+  <title>Loonatic Eclipse Planner en español | Sidereal Loons</title>
+  <link rel="alternate" hreflang="en" href="https://siderealloons.com/loonatic/">
+  <link rel="alternate" hreflang="es" href="https://siderealloons.com/loonatic/es/">
+  <link rel="alternate" hreflang="x-default" href="https://siderealloons.com/loonatic/">
+</head>
+<body>
+  <a class="skip-link" href="#main">Ir al contenido principal</a>
+  <div id="layout">
+    <div id="menu">
+      <div class="pure-menu pure-menu-horizontal">
+        <a href="../../index.html" class="pure-menu-heading">
+          <img src="../../images/sidereal_loons_logo.svg" alt="" class="sl-menu-logo" width="28" height="28">
+          Sidereal Loons
+        </a>
+        <ul class="pure-menu-list">
+          <li class="pure-menu-item"><a href="../../clear_sky_monitor/index.html" class="pure-menu-link">Clear Sky Monitor</a></li>
+          <li class="pure-menu-item sl-current sl-menu-langs"><a href="../../loonatic/index.html" class="pure-menu-link sl-menu-name">Loonatic Eclipse Planner</a><span class="sl-menu-switch">(<a href="../../loonatic/index.html" lang="en" hreflang="en" aria-label="Loonatic Eclipse Planner, English">EN</a> / <a href="../../loonatic/es/index.html" lang="es" hreflang="es" aria-label="Loonatic Eclipse Planner, espa&ntilde;ol" aria-current="page">ES</a>)</span></li>
+          <li class="pure-menu-item"><a href="../../sidereal_clock/index.html" class="pure-menu-link">Sidereal Clock</a></li>
+          <li class="pure-menu-item"><a href="../../wail/index.html" class="pure-menu-link">Wail</a></li>
+          <li class="pure-menu-item"><a href="../../privacy.html" class="pure-menu-link">Pol&iacute;tica de privacidad</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div id="main" class="sl-main" tabindex="-1">
+      <div class="sl-header">
+        <img class="sl-icon" src="../../images/loonatic_icon.png" alt="" width="128" height="128">
+        <h1>Loonatic Eclipse Planner</h1>
+        <h3>Planifica tu viaje al eclipse y sigue la cuenta atrás hasta la totalidad</h3>
+      </div>
+      <p class="sl-lead">Encuentra un lugar en la franja, mira qué nubosidad suele haber, consulta el pronóstico y deja
+      que Loonatic te anuncie los momentos importantes.</p>
+      <img class="sl-shot" src="screenshots/loonatic_mac_track.png" alt="El mapa de la trayectoria en el Mac: el recorrido del eclipse total del 2 de agosto de 2027 por España y Marruecos sobre un mapa de satélite, con la línea central, las líneas de igual duración de 1 a 5 minutos, las líneas del 90% y el 95% del Sol cubierto, la nubosidad histórica sombreada en gris y la leyenda" width="820" height="557" style="width:820px" loading="lazy">
+      <p class="sl-caption">El eclipse total de Sol del 2 de agosto de 2027, con las líneas de igual duración y la nubosidad histórica.</p>
+      <p class="sl-platforms">Llegará al App Store para Mac (macOS 14 o posterior), iPhone y iPad (iOS y
+      iPadOS 17 o posterior). También puedes descargar la versión para Mac aquí abajo.</p>
+
+      <div class="sl-download" id="download">
+        <p><a class="sl-button" href="../../downloads/Loonatic-1.40-build96.dmg">Descargar Loonatic Eclipse Planner 1.40 para Mac</a></p>
+        <p class="sl-meta">Versi&oacute;n 1.40 (compilaci&oacute;n 96) &middot; Imagen de disco (DMG), 14,7 MB &middot;
+        macOS 14 Sonoma o posterior &middot; Universal (Apple silicon e Intel)</p>
+        <p class="sl-meta">SHA-256: <code>59ad073c3c3162170056f2b3505d60cc45ce97a11e73f38a276131f5bdf362d5</code></p>
+        <p class="sl-meta">Abre la imagen y arrastra la app a Aplicaciones. Despu&eacute;s arrastra la imagen de disco a la Papelera para expulsarla; la app se queda en Aplicaciones.</p>
+      </div>
+
+      <ul class="sl-promise" aria-label="Lo que promete Loonatic Eclipse Planner">
+        <li>Sin cuenta</li><li>Sin anuncios</li><li>Sin rastreo</li>
+      </ul>
+
+      <p class="sl-lead"><strong>Diseñada por un astrofísico al que le importa la precisión.</strong> En el eclipse
+      total del 12 de agosto de 2026 en España lo cronometré yo mismo, y la app acertó con menos de un segundo de
+      diferencia. <a href="#accuracy">¿Qué precisión tienen las horas?</a></p>
+
+      <ol class="sl-trip">
+        <li><a href="#where">Elige adónde ir</a></li>
+        <li><a href="#see">Mira lo que verás</a></li>
+        <li><a href="#ready">Prepárate</a></li>
+        <li><a href="#weather">Vigila el tiempo</a></li>
+        <li><a href="#day">El día del eclipse</a></li>
+      </ol>
+
+      <h2 id="where">1. Elige adónde ir</h2>
+      <p>El mapa de la trayectoria muestra desde dónde se ve cada eclipse solar de 2020 a 2100. Toca cualquier lugar
+      para saber cuánto dura allí la totalidad, a qué altura estará el Sol y qué nubosidad suele haber.</p>
+      <div class="sl-pair">
+        <div><img class="sl-shot" src="screenshots/loonatic_iphone_track_tarifa.png" alt="El mapa de la trayectoria en el iPhone con Tarifa elegida: 4m 38,8s de totalidad, el Sol a 38 grados de altura hacia el este, 25% de nubosidad histórica, con Usar esta ubicación, Añadir a la comparación y Cómo llegar" width="322" height="700" style="width:270px" loading="lazy">
+      <p class="sl-caption">Tarifa, España: 4 min 39 s de totalidad, el Sol a 38&deg; de altura, 25&nbsp;% de nubosidad histórica</p></div>
+        <div><img class="sl-shot" src="screenshots/loonatic_iphone_track_luxor.png" alt="El mapa de la trayectoria en el iPhone con Lúxor, Egipto, elegida: 6m 20,4s de totalidad, el Sol a 82 grados de altura hacia el sur, 0% de nubosidad histórica" width="322" height="700" style="width:270px" loading="lazy">
+      <p class="sl-caption">Lúxor, Egipto: 6 min 20 s de totalidad, el Sol a 82&deg; de altura, 0&nbsp;% de nubosidad histórica</p></div>
+      </div>
+      <p>La nubosidad histórica es una media de datos de satélite de años anteriores, para los eclipses hasta 2031.</p>
+
+      <h2 id="see">2. Mira lo que verás</h2>
+      <div class="sl-feature">
+        <div>
+          <h3>Tu eclipse, desde tu sitio</h3>
+          <p>La simulación dibuja el eclipse tal como debería verse desde el lugar que elijas: a qué altura está el
+          Sol, por qué lado llega la Luna, dónde aparece el anillo de diamante y cómo se enrojece la luz cerca del
+          horizonte. La corona es una ilustración, y la simulación no predice las protuberancias ni las nubes.</p>
+          <p>Puedes comprobar su precisión en las imágenes de abajo, que comparan lo que muestra la app con lo que
+          fotografié.</p>
+        </div>
+        <div><img class="sl-shot" src="screenshots/loonatic_iphone_animation_ring.png" alt="Simulación del eclipse en el iPhone: el anillo de diamante dos segundos antes de la totalidad, el 12 de agosto de 2026 desde Lodoso" width="322" height="700" style="width:230px" loading="lazy"></div>
+      </div>
+
+      <div class="sl-gallery" role="region" aria-roledescription="carousel" aria-label="Loonatic Eclipse Planner comparaciones con fotografías">
+        <div class="sl-gallery-viewport">
+          <figure class="sl-slide" data-platform="photo">
+            <button type="button" class="sl-zoom" data-full="screenshots/loonatic_sim_vs_photo_2024_totality_ends.png" aria-label="Ver a tama&ntilde;o completo: La simulación junto a una fotografía al final de la totalidad en 2024: las dos muestran una corona blanca y un anillo de diamante abajo a la derecha.">
+              <img src="screenshots/loonatic_sim_vs_photo_2024_totality_ends.png" alt="La simulación junto a una fotografía al final de la totalidad en 2024: las dos muestran una corona blanca y un anillo de diamante abajo a la derecha." width="1227" height="800" loading="lazy">
+            </button>
+            <figcaption>La simulación (izquierda) y mi fotografía (derecha) al terminar la totalidad, Greenville, Texas, 8 de abril de 2024.</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="photo">
+            <button type="button" class="sl-zoom" data-full="screenshots/loonatic_sim_vs_photo_2026_totality_begins.png" aria-label="Ver a tama&ntilde;o completo: La simulación junto a una fotografía al empezar la totalidad en 2026: las dos son doradas, con un anillo de diamante arriba a la izquierda.">
+              <img src="screenshots/loonatic_sim_vs_photo_2026_totality_begins.png" alt="La simulación junto a una fotografía al empezar la totalidad en 2026: las dos son doradas, con un anillo de diamante arriba a la izquierda." width="1227" height="800" loading="lazy">
+            </button>
+            <figcaption>La simulación (izquierda) y mi fotografía (derecha) al empezar la totalidad, Lodoso, España, 12 de agosto de 2026.</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="photo">
+            <button type="button" class="sl-zoom" data-full="screenshots/loonatic_sim_vs_photo_2026_totality_ends.png" aria-label="Ver a tama&ntilde;o completo: La simulación junto a una fotografía al final de la totalidad en 2026: las dos son doradas, con un anillo de diamante a la derecha.">
+              <img src="screenshots/loonatic_sim_vs_photo_2026_totality_ends.png" alt="La simulación junto a una fotografía al final de la totalidad en 2026: las dos son doradas, con un anillo de diamante a la derecha." width="1227" height="800" loading="lazy">
+            </button>
+            <figcaption>La simulación (izquierda) y mi fotografía (derecha) al terminar la totalidad, Lodoso, España, 12 de agosto de 2026.</figcaption>
+          </figure>
+          <button type="button" class="sl-nav sl-nav-prev" aria-label="Comparación anterior">&laquo;</button>
+          <button type="button" class="sl-nav sl-nav-next" aria-label="Comparación siguiente">&raquo;</button>
+        </div>
+        <p class="sl-gallery-status" aria-live="polite"></p>
+      </div>
+
+      <h2 id="ready">3. Prepárate</h2>
+      <ul class="sl-ready">
+        <li><strong>Apúntalo en el calendario.</strong> Añade la totalidad o el eclipse entero, con las horas de tu
+        lugar.</li>
+        <li><strong>Consulta cómo llegar</strong> al sitio que hayas elegido.</li>
+        <li><strong>Practica.</strong> Una simulación reproduce el eclipse de 2026, para que oigas los avisos antes de
+        que cuenten de verdad.</li>
+        <li><strong>Sin cobertura.</strong> Con el eclipse y el lugar elegidos, la cuenta atrás no necesita red. Lleva
+        integrado un mapa de toda la Tierra.</li>
+      </ul>
+
+      <h2 id="weather">4. Vigila el tiempo</h2>
+      <div class="sl-feature">
+        <div>
+          <h3>Cuatro días antes</h3>
+          <p>El mapa de la trayectoria puede mostrar un pronóstico de nubosidad para la hora del eclipse, para que
+          veas si merece la pena moverte. Como cualquier pronóstico, puede fallar, sobre todo en los trópicos.</p>
+        </div>
+        <div><img class="sl-shot" src="screenshots/loonatic_iphone_track_forecast.png" alt="El mapa de la trayectoria en el iPhone con un pronóstico de nubosidad hecho 3 días antes del eclipse: la nubosidad prevista sobre España y Marruecos, sombreada en gris, con Tarifa elegida" width="322" height="700" style="width:300px" loading="lazy"></div>
+      </div>
+
+      <div class="sl-feature sl-flip">
+        <div>
+          <h3>Las últimas horas</h3>
+          <p>Nubes actuales reproduce las imágenes de satélite de las últimas 6 horas alrededor de tu lugar.</p>
+        </div>
+        <div><img class="sl-shot" src="screenshots/loonatic_iphone_current_clouds.png" alt="Nubes actuales en el iPhone: una imagen infrarroja de satélite de EUMETSAT con las nubes sobre España y Marruecos, la franja de totalidad, Tarifa marcada y un control para reproducir las últimas 6 horas" width="322" height="700" style="width:300px" loading="lazy"></div>
+      </div>
+
+
+      <h2 id="day">5. El día del eclipse</h2>
+      <div class="sl-feature">
+        <div>
+          <h3>Mira al cielo, no a la pantalla</h3>
+          <p>Una cuenta atrás hablada, en español o en inglés, anuncia la llegada de la totalidad o la anularidad
+          y te avisa antes de que termine.</p>
+          <p>En el iPhone y el iPad, las alertas empiezan 2 horas antes, aunque la app esté cerrada. Para la cuenta
+          atrás hablada, abre la app con la alerta de los 10 o los 5 minutos y déjala en primer plano.</p>
+        </div>
+        <div><img class="sl-shot" src="screenshots/loonatic_iphone_main.png" alt="Loonatic Eclipse Planner en el iPhone, con la cuenta atrás del eclipse total del 2 de agosto de 2027 desde Cádiz" width="322" height="700" style="width:230px" loading="lazy"></div>
+      </div>
+
+      <div class="sl-feature sl-flip">
+        <div>
+          <h3>En la pantalla bloqueada</h3>
+          <p>Una actividad en directo muestra la cuenta atrás en la pantalla bloqueada y en la Dynamic Island.</p>
+        </div>
+        <div><img class="sl-shot" src="screenshots/loonatic_iphone_live_activity.png" alt="La actividad en directo de Loonatic Eclipse Planner en la pantalla bloqueada de un iPhone: Totalidad en 1:15, con un dibujo de la corona alrededor de la Luna, la línea Dura 1m 43,5s, la totalidad empieza a las 20:28:18 CEST, y el lugar, Lodoso" width="603" height="270" style="width:380px" loading="lazy"></div>
+      </div>
+
+      <div class="sl-note">
+        <p><strong>No mires nunca al Sol sin una protección ocular adecuada. Solo es seguro mirarlo sin ella durante
+        la totalidad.</strong> Los temporizadores cuentan hasta el momento en que es seguro y hasta el momento en que
+        debes prepararte para volver a ponerte la protección. Comprueba que la totalidad ha empezado antes de
+        quitártela, porque las horas previstas pueden desviarse unos segundos. En un eclipse parcial o anular, no te
+        la quites en ningún momento.</p>
+      </div>
+
+      <h2 id="background">Tus planes son tuyos</h2>
+      <p>Sin cuenta, sin anuncios, sin rastreo. Los lugares que guardas se quedan en tu dispositivo, y yo nunca los
+      recibo. La <a href="../../privacy.html#loonatic" hreflang="en">política de privacidad</a> (en inglés) enumera todas
+      las conexiones que hace Loonatic: adónde van, cuándo y qué envían.</p>
+
+      <h2 id="accuracy">¿Qué precisión tienen las horas?</h2>
+      <p>Cronometré yo mismo los contactos del eclipse total del 12 de agosto de 2026 en Lodoso (España), y
+      coincidieron con las predicciones de la app con menos de un segundo de diferencia. También calculé con la app
+      dos eclipses anteriores cuyos contactos cronometraron observadores en el mismo borde de la franja: Cape Range
+      (Australia) en 2023 y Stephenville (Texas) en 2024. Allí las horas previstas se desviaron de 4 a 33 segundos.
+      En el borde, las montañas y los valles del limbo lunar deciden cuándo empieza y termina la totalidad, y la app
+      trata la Luna como un círculo. Bien dentro de la franja influyen mucho menos. En general, cerca de la línea
+      central, cuenta con un margen de 5 segundos hasta 2035, 10 segundos hasta 2050, 30 segundos hasta 2075 y
+      1 minuto hasta 2100.</p>
+      <details class="sl-faq">
+        <summary>Los detalles de la precisión</summary>
+        <p>Como astrónomo e informático de universidad, me obsesiona saber cómo funcionan las cosas, así que aquí
+        van los detalles.</p>
+        <p>Las horas de los contactos se calculan en tu dispositivo a partir de los elementos besselianos publicados
+        por la NASA, con el método habitual. El código sigue ejemplos de dominio público de
+        <a href="https://www.celestialprogramming.com">Greg Miller</a>. Las horas observadas en Cape Range y
+        Stephenville son de Quaglia, Irwin y Pessi, en el <cite>Journal for Occultation Astronomy</cite> (2023 y
+        2024).</p>
+        <p>Casi todo el error viene de dos cosas. &Delta;T, cuánto habrá girado la Tierra, no se puede predecir con
+        exactitud. La app usa los datos del IERS del verano de 2026 y, más allá, predicciones a largo plazo, así que
+        los eclipses más lejanos son menos seguros. Además, el limbo de la Luna se trata como un círculo. Sus
+        montañas y valles pueden mover un contacto un segundo o así bien dentro de la franja, y mucho más en su mismo
+        borde.</p>
+      </details>
+
+      <h2 id="screenshots">Capturas de pantalla</h2>
+      <div class="sl-gallery" role="region" aria-roledescription="carousel" aria-label="Loonatic Eclipse Planner capturas de pantalla">
+        <div class="sl-gallery-filter" role="group" aria-label="Mostrar capturas de">
+          <button type="button" data-platform="mac" aria-pressed="false">Mac</button>
+          <button type="button" data-platform="ipad" aria-pressed="false">iPad</button>
+          <button type="button" data-platform="iphone" aria-pressed="false">iPhone</button>
+        </div>
+        <div class="sl-gallery-viewport">
+          <figure class="sl-slide" data-platform="mac">
+            <button type="button" class="sl-zoom" data-full="screenshots/loonatic_mac_main.png" aria-label="Ver a tama&ntilde;o completo: Loonatic Eclipse Planner en el Mac, con la cuenta atrás del eclipse total de Sol del 2 de agosto de 2027 desde Cádiz: la Luna y el Sol dibujados a escala, 2m 53,8s de totalidad, 20% de nubosidad histórica y las horas de los contactos en CEST">
+              <img src="screenshots/loonatic_mac_main.png" alt="Loonatic Eclipse Planner en el Mac, con la cuenta atrás del eclipse total de Sol del 2 de agosto de 2027 desde Cádiz: la Luna y el Sol dibujados a escala, 2m 53,8s de totalidad, 20% de nubosidad histórica y las horas de los contactos en CEST" width="490" height="700" loading="lazy">
+            </button>
+            <figcaption><b>Mac</b>: cuenta atrás del eclipse total del 2 de agosto de 2027 desde C&aacute;diz, Espa&ntilde;a</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="mac">
+            <button type="button" class="sl-zoom" data-full="screenshots/loonatic_mac_track.png" aria-label="Ver a tama&ntilde;o completo: El mapa de la trayectoria en el Mac: el recorrido del eclipse total del 2 de agosto de 2027 por España y Marruecos sobre un mapa de satélite, con la línea central, las líneas de igual duración de 1 a 5 minutos, las líneas del 90% y el 95% del Sol cubierto, la nubosidad histórica sombreada en gris y la leyenda">
+              <img src="screenshots/loonatic_mac_track.png" alt="El mapa de la trayectoria en el Mac: el recorrido del eclipse total del 2 de agosto de 2027 por España y Marruecos sobre un mapa de satélite, con la línea central, las líneas de igual duración de 1 a 5 minutos, las líneas del 90% y el 95% del Sol cubierto, la nubosidad histórica sombreada en gris y la leyenda" width="820" height="557" loading="lazy">
+            </button>
+            <figcaption><b>Mac</b>: el mapa de la trayectoria, con las líneas de igual duración y la nubosidad histórica</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="mac">
+            <button type="button" class="sl-zoom" data-full="screenshots/loonatic_mac_wide.png" aria-label="Ver a tama&ntilde;o completo: Loonatic Eclipse Planner en una ventana ancha del Mac: el eclipse, el lugar y el dibujo del Sol y la Luna a la izquierda, y la cuenta atrás del eclipse total del 2 de agosto de 2027 desde Cádiz en su propia columna a la derecha">
+              <img src="screenshots/loonatic_mac_wide.png" alt="Loonatic Eclipse Planner en una ventana ancha del Mac: el eclipse, el lugar y el dibujo del Sol y la Luna a la izquierda, y la cuenta atrás del eclipse total del 2 de agosto de 2027 desde Cádiz en su propia columna a la derecha" width="700" height="600" loading="lazy">
+            </button>
+            <figcaption><b>Mac</b>: una ventana ancha, con la cuenta atrás en su propia columna</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="mac">
+            <button type="button" class="sl-zoom" data-full="screenshots/loonatic_mac_compare.png" aria-label="Ver a tama&ntilde;o completo: Comparar lugares en el Mac para el eclipse total del 2 de agosto de 2027: Lúxor, 6m 20,4s de totalidad a las 13:02 EEST, el Sol a 82 grados, 0% de nubosidad histórica; Tarifa, 4m 38,8s a las 10:45 CEST, 38 grados, 25%; Granada, parcial, 98,8%, 40 grados, 15%">
+              <img src="screenshots/loonatic_mac_compare.png" alt="Comparar lugares en el Mac para el eclipse total del 2 de agosto de 2027: Lúxor, 6m 20,4s de totalidad a las 13:02 EEST, el Sol a 82 grados, 0% de nubosidad histórica; Tarifa, 4m 38,8s a las 10:45 CEST, 38 grados, 25%; Granada, parcial, 98,8%, 40 grados, 15%" width="700" height="354" loading="lazy">
+            </button>
+            <figcaption><b>Mac</b>: Comparar lugares, ordenados por la duración de la totalidad</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="iphone">
+            <button type="button" class="sl-zoom" data-full="screenshots/loonatic_iphone_main.png" aria-label="Ver a tama&ntilde;o completo: Loonatic Eclipse Planner en el iPhone, con la cuenta atrás del eclipse total del 2 de agosto de 2027 desde Cádiz">
+              <img src="screenshots/loonatic_iphone_main.png" alt="Loonatic Eclipse Planner en el iPhone, con la cuenta atrás del eclipse total del 2 de agosto de 2027 desde Cádiz" width="322" height="700" loading="lazy">
+            </button>
+            <figcaption><b>iPhone</b>: la cuenta atrás para C&aacute;diz, Espa&ntilde;a</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="iphone">
+            <button type="button" class="sl-zoom" data-full="screenshots/loonatic_iphone_place_menu.png" aria-label="Ver a tama&ntilde;o completo: El menú del lugar en el iPhone: Usar ubicación actual, Elegir en el mapa de la trayectoria, Editar ubicación, los lugares comparados para este eclipse con lo que se ve desde cada uno, y los recientes">
+              <img src="screenshots/loonatic_iphone_place_menu.png" alt="El menú del lugar en el iPhone: Usar ubicación actual, Elegir en el mapa de la trayectoria, Editar ubicación, los lugares comparados para este eclipse con lo que se ve desde cada uno, y los recientes" width="322" height="700" loading="lazy">
+            </button>
+            <figcaption><b>iPhone</b>: el menú del lugar, con los lugares comparados y los recientes</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="iphone">
+            <button type="button" class="sl-zoom" data-full="screenshots/loonatic_iphone_track_tarifa.png" aria-label="Ver a tama&ntilde;o completo: El mapa de la trayectoria en el iPhone con Tarifa elegida: 4m 38,8s de totalidad, el Sol a 38 grados de altura hacia el este, 25% de nubosidad histórica, con Usar esta ubicación, Añadir a la comparación y Cómo llegar">
+              <img src="screenshots/loonatic_iphone_track_tarifa.png" alt="El mapa de la trayectoria en el iPhone con Tarifa elegida: 4m 38,8s de totalidad, el Sol a 38 grados de altura hacia el este, 25% de nubosidad histórica, con Usar esta ubicación, Añadir a la comparación y Cómo llegar" width="322" height="700" loading="lazy">
+            </button>
+            <figcaption><b>iPhone</b>: el mapa de la trayectoria, con Tarifa elegida</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="iphone">
+            <button type="button" class="sl-zoom" data-full="screenshots/loonatic_iphone_track_luxor.png" aria-label="Ver a tama&ntilde;o completo: El mapa de la trayectoria en el iPhone con Lúxor, Egipto, elegida: 6m 20,4s de totalidad, el Sol a 82 grados de altura hacia el sur, 0% de nubosidad histórica">
+              <img src="screenshots/loonatic_iphone_track_luxor.png" alt="El mapa de la trayectoria en el iPhone con Lúxor, Egipto, elegida: 6m 20,4s de totalidad, el Sol a 82 grados de altura hacia el sur, 0% de nubosidad histórica" width="322" height="700" loading="lazy">
+            </button>
+            <figcaption><b>iPhone</b>: el mapa de la trayectoria, con Lúxor elegida</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="iphone">
+            <button type="button" class="sl-zoom" data-full="screenshots/loonatic_iphone_track_forecast.png" aria-label="Ver a tama&ntilde;o completo: El mapa de la trayectoria en el iPhone con un pronóstico de nubosidad hecho 3 días antes del eclipse: la nubosidad prevista sobre España y Marruecos, sombreada en gris, con Tarifa elegida">
+              <img src="screenshots/loonatic_iphone_track_forecast.png" alt="El mapa de la trayectoria en el iPhone con un pronóstico de nubosidad hecho 3 días antes del eclipse: la nubosidad prevista sobre España y Marruecos, sombreada en gris, con Tarifa elegida" width="322" height="700" loading="lazy">
+            </button>
+            <figcaption><b>iPhone</b>: un pronóstico de nubosidad en el mapa, desde 4 días antes</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="iphone">
+            <button type="button" class="sl-zoom" data-full="screenshots/loonatic_iphone_current_clouds.png" aria-label="Ver a tama&ntilde;o completo: Nubes actuales en el iPhone: una imagen infrarroja de satélite de EUMETSAT con las nubes sobre España y Marruecos, la franja de totalidad, Tarifa marcada y un control para reproducir las últimas 6 horas">
+              <img src="screenshots/loonatic_iphone_current_clouds.png" alt="Nubes actuales en el iPhone: una imagen infrarroja de satélite de EUMETSAT con las nubes sobre España y Marruecos, la franja de totalidad, Tarifa marcada y un control para reproducir las últimas 6 horas" width="322" height="700" loading="lazy">
+            </button>
+            <figcaption><b>iPhone</b>: Nubes actuales, las últimas 6 horas de imágenes de satélite</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="iphone">
+            <button type="button" class="sl-zoom" data-full="screenshots/loonatic_iphone_compare.png" aria-label="Ver a tama&ntilde;o completo: Comparar lugares en el iPhone para el eclipse total del 2 de agosto de 2027: Lúxor, 6m 20,4s de totalidad; Tarifa, 4m 38,8s; Granada, parcial, 98,8%, cada uno con la hora de inicio, la altura del Sol y la nubosidad histórica">
+              <img src="screenshots/loonatic_iphone_compare.png" alt="Comparar lugares en el iPhone para el eclipse total del 2 de agosto de 2027: Lúxor, 6m 20,4s de totalidad; Tarifa, 4m 38,8s; Granada, parcial, 98,8%, cada uno con la hora de inicio, la altura del Sol y la nubosidad histórica" width="322" height="700" loading="lazy">
+            </button>
+            <figcaption><b>iPhone</b>: Comparar lugares</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="iphone">
+            <button type="button" class="sl-zoom" data-full="screenshots/loonatic_iphone_eclipse_list.png" aria-label="Ver a tama&ntilde;o completo: La lista de eclipses en el iPhone, buscando «anular»: los eclipses anulares desde 2020, por décadas, cada uno indicando si se ve desde el lugar elegido">
+              <img src="screenshots/loonatic_iphone_eclipse_list.png" alt="La lista de eclipses en el iPhone, buscando «anular»: los eclipses anulares desde 2020, por décadas, cada uno indicando si se ve desde el lugar elegido" width="322" height="700" loading="lazy">
+            </button>
+            <figcaption><b>iPhone</b>: la lista de eclipses hasta 2100, buscando «anular»</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="ipad">
+            <button type="button" class="sl-zoom" data-full="screenshots/loonatic_ipad_track.png" aria-label="Ver a tama&ntilde;o completo: El mapa de la trayectoria en el iPad con Lúxor, Egipto, elegida: el recorrido del eclipse total del 2 de agosto de 2027 por Egipto, 6m 20,4s de totalidad y la leyenda">
+              <img src="screenshots/loonatic_ipad_track.png" alt="El mapa de la trayectoria en el iPad con Lúxor, Egipto, elegida: el recorrido del eclipse total del 2 de agosto de 2027 por Egipto, 6m 20,4s de totalidad y la leyenda" width="700" height="482" loading="lazy">
+            </button>
+            <figcaption><b>iPad</b>: el mapa de la trayectoria, con Lúxor elegida</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="iphone">
+            <button type="button" class="sl-zoom" data-full="screenshots/loonatic_iphone_live.png" aria-label="Ver a tama&ntilde;o completo: Loonatic Eclipse Planner en el iPhone durante la fase parcial del eclipse total del 12 de agosto de 2026 desde Lodoso: el dibujo, marcado EN DIRECTO, muestra el Sol en ese momento">
+              <img src="screenshots/loonatic_iphone_live.png" alt="Loonatic Eclipse Planner en el iPhone durante la fase parcial del eclipse total del 12 de agosto de 2026 desde Lodoso: el dibujo, marcado EN DIRECTO, muestra el Sol en ese momento" width="322" height="700" loading="lazy">
+            </button>
+            <figcaption><b>iPhone</b>: durante el eclipse, el dibujo muestra el cielo en directo (Lodoso, España)</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="iphone">
+            <button type="button" class="sl-zoom" data-full="screenshots/loonatic_iphone_live_totality.png" aria-label="Ver a tama&ntilde;o completo: Loonatic Eclipse Planner en el iPhone durante la totalidad del 12 de agosto de 2026 desde Lodoso: el dibujo en directo muestra la corona alrededor de la Luna">
+              <img src="screenshots/loonatic_iphone_live_totality.png" alt="Loonatic Eclipse Planner en el iPhone durante la totalidad del 12 de agosto de 2026 desde Lodoso: el dibujo en directo muestra la corona alrededor de la Luna" width="322" height="700" loading="lazy">
+            </button>
+            <figcaption><b>iPhone</b>: el dibujo en directo durante la totalidad</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="iphone">
+            <button type="button" class="sl-zoom" data-full="screenshots/loonatic_iphone_live_activity.png" aria-label="Ver a tama&ntilde;o completo: La actividad en directo de Loonatic Eclipse Planner en la pantalla bloqueada de un iPhone: Totalidad en 1:15, con un dibujo de la corona alrededor de la Luna, la línea Dura 1m 43,5s, la totalidad empieza a las 20:28:18 CEST, y el lugar, Lodoso">
+              <img src="screenshots/loonatic_iphone_live_activity.png" alt="La actividad en directo de Loonatic Eclipse Planner en la pantalla bloqueada de un iPhone: Totalidad en 1:15, con un dibujo de la corona alrededor de la Luna, la línea Dura 1m 43,5s, la totalidad empieza a las 20:28:18 CEST, y el lugar, Lodoso" width="603" height="270" loading="lazy">
+            </button>
+            <figcaption><b>iPhone</b>: la actividad en directo en la pantalla bloqueada cuenta los minutos hasta la totalidad</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="iphone">
+            <button type="button" class="sl-zoom" data-full="screenshots/loonatic_iphone_dynamic_island.png" aria-label="Ver a tama&ntilde;o completo: La actividad en directo de Loonatic Eclipse Planner en la Dynamic Island desplegada de un iPhone: Totalidad en 5:16, con la línea Dura 1m 43,5s, la totalidad empieza a las 20:28:18 CEST">
+              <img src="screenshots/loonatic_iphone_dynamic_island.png" alt="La actividad en directo de Loonatic Eclipse Planner en la Dynamic Island desplegada de un iPhone: Totalidad en 5:16, con la línea Dura 1m 43,5s, la totalidad empieza a las 20:28:18 CEST" width="573" height="220" loading="lazy">
+            </button>
+            <figcaption><b>iPhone</b>: la misma cuenta atrás en la Dynamic Island</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="iphone">
+            <button type="button" class="sl-zoom" data-full="screenshots/loonatic_iphone_animation_partial.png" aria-label="Ver a tama&ntilde;o completo: Simulación del eclipse en el iPhone: el eclipse del 12 de agosto de 2026 desde Lodoso a las 20:14, con el 73,4% del diámetro del Sol cubierto">
+              <img src="screenshots/loonatic_iphone_animation_partial.png" alt="Simulación del eclipse en el iPhone: el eclipse del 12 de agosto de 2026 desde Lodoso a las 20:14, con el 73,4% del diámetro del Sol cubierto" width="322" height="700" loading="lazy">
+            </button>
+            <figcaption><b>iPhone</b>: la simulación del eclipse, fase parcial</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="iphone">
+            <button type="button" class="sl-zoom" data-full="screenshots/loonatic_iphone_animation_ring.png" aria-label="Ver a tama&ntilde;o completo: Simulación del eclipse en el iPhone: el anillo de diamante dos segundos antes de la totalidad, el 12 de agosto de 2026 desde Lodoso">
+              <img src="screenshots/loonatic_iphone_animation_ring.png" alt="Simulación del eclipse en el iPhone: el anillo de diamante dos segundos antes de la totalidad, el 12 de agosto de 2026 desde Lodoso" width="322" height="700" loading="lazy">
+            </button>
+            <figcaption><b>iPhone</b>: la simulación del eclipse, el anillo de diamante</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="iphone">
+            <button type="button" class="sl-zoom" data-full="screenshots/loonatic_iphone_animation_totality.png" aria-label="Ver a tama&ntilde;o completo: Simulación del eclipse en el iPhone: la totalidad del 12 de agosto de 2026 desde Lodoso, con la corona alrededor de la Luna">
+              <img src="screenshots/loonatic_iphone_animation_totality.png" alt="Simulación del eclipse en el iPhone: la totalidad del 12 de agosto de 2026 desde Lodoso, con la corona alrededor de la Luna" width="322" height="700" loading="lazy">
+            </button>
+            <figcaption><b>iPhone</b>: la simulación del eclipse, la totalidad</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="iphone">
+            <button type="button" class="sl-zoom" data-full="screenshots/loonatic_iphone_duo.png" aria-label="Ver a tama&ntilde;o completo: Loonatic Eclipse Planner en un iPhone Duo abierto: el eclipse y el lugar a la izquierda, y la cuenta atrás del eclipse total del 2 de agosto de 2027 desde Cádiz ocupando la derecha">
+              <img src="screenshots/loonatic_iphone_duo.png" alt="Loonatic Eclipse Planner en un iPhone Duo abierto: el eclipse y el lugar a la izquierda, y la cuenta atrás del eclipse total del 2 de agosto de 2027 desde Cádiz ocupando la derecha" width="700" height="492" loading="lazy">
+            </button>
+            <figcaption><b>iPhone Duo</b>: abierto, la cuenta atrás para C&aacute;diz, Espa&ntilde;a ocupa la derecha</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="iphone">
+            <button type="button" class="sl-zoom" data-full="screenshots/loonatic_iphone_duo_animation.png" aria-label="Ver a tama&ntilde;o completo: Simulación del eclipse en un iPhone Duo abierto, junto a la página principal: el anillo de diamante dos segundos antes de la totalidad, el 12 de agosto de 2026 desde Lodoso">
+              <img src="screenshots/loonatic_iphone_duo_animation.png" alt="Simulación del eclipse en un iPhone Duo abierto, junto a la página principal: el anillo de diamante dos segundos antes de la totalidad, el 12 de agosto de 2026 desde Lodoso" width="700" height="492" loading="lazy">
+            </button>
+            <figcaption><b>iPhone Duo</b>: la simulación junto a la página, el anillo de diamante</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="iphone">
+            <button type="button" class="sl-zoom" data-full="screenshots/loonatic_iphone_duo_corona.png" aria-label="Ver a tama&ntilde;o completo: Simulación del eclipse en un iPhone Duo abierto, junto a la página principal: la corona alrededor de la Luna en el eclipse máximo, el 2 de agosto de 2027 desde Cádiz">
+              <img src="screenshots/loonatic_iphone_duo_corona.png" alt="Simulación del eclipse en un iPhone Duo abierto, junto a la página principal: la corona alrededor de la Luna en el eclipse máximo, el 2 de agosto de 2027 desde Cádiz" width="700" height="492" loading="lazy">
+            </button>
+            <figcaption><b>iPhone Duo</b>: la simulación junto a la página, la corona en el eclipse máximo</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="iphone">
+            <button type="button" class="sl-zoom" data-full="screenshots/loonatic_iphone_help.png" aria-label="Ver a tama&ntilde;o completo: La ayuda de Loonatic Eclipse Planner en el iPhone, con lo que hace cada botón de la barra de herramientas y la información de la app debajo">
+              <img src="screenshots/loonatic_iphone_help.png" alt="La ayuda de Loonatic Eclipse Planner en el iPhone, con lo que hace cada botón de la barra de herramientas y la información de la app debajo" width="322" height="700" loading="lazy">
+            </button>
+            <figcaption><b>iPhone</b>: la ayuda, qué hace cada botón, con la información de la app debajo</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="ipad">
+            <button type="button" class="sl-zoom" data-full="screenshots/loonatic_ipad_landscape.png" aria-label="Ver a tama&ntilde;o completo: Loonatic Eclipse Planner en el iPad en horizontal, con la cuenta atrás del eclipse total del 2 de agosto de 2027 desde Cádiz">
+              <img src="screenshots/loonatic_ipad_landscape.png" alt="Loonatic Eclipse Planner en el iPad en horizontal, con la cuenta atrás del eclipse total del 2 de agosto de 2027 desde Cádiz" width="700" height="482" loading="lazy">
+            </button>
+            <figcaption><b>iPad</b>: la cuenta atrás para C&aacute;diz, Espa&ntilde;a (en horizontal)</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="ipad">
+            <button type="button" class="sl-zoom" data-full="screenshots/loonatic_ipad_animation.png" aria-label="Ver a tama&ntilde;o completo: Simulación del eclipse en el iPad en horizontal, junto a la página principal: el eclipse del 12 de agosto de 2026 desde Lodoso a las 20:14, con el 73,4% del diámetro del Sol cubierto">
+              <img src="screenshots/loonatic_ipad_animation.png" alt="Simulación del eclipse en el iPad en horizontal, junto a la página principal: el eclipse del 12 de agosto de 2026 desde Lodoso a las 20:14, con el 73,4% del diámetro del Sol cubierto" width="700" height="482" loading="lazy">
+            </button>
+            <figcaption><b>iPad</b>: la simulación junto a la página, fase parcial</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="mac">
+            <button type="button" class="sl-zoom" data-full="screenshots/loonatic_mac_ortho.png" aria-label="Ver a tama&ntilde;o completo: Una ventana de Loonatic Eclipse Planner con el mapa ortográfico de la NASA de la trayectoria del eclipse total del 2 de agosto de 2027">
+              <img src="screenshots/loonatic_mac_ortho.png" alt="Una ventana de Loonatic Eclipse Planner con el mapa ortográfico de la NASA de la trayectoria del eclipse total del 2 de agosto de 2027" width="540" height="700" loading="lazy">
+            </button>
+            <figcaption><b>Mac</b>: el mapa ortográfico de la NASA, en su propia ventana</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="ipad">
+            <button type="button" class="sl-zoom" data-full="screenshots/loonatic_ipad_portrait.png" aria-label="Ver a tama&ntilde;o completo: Loonatic Eclipse Planner en el iPad en vertical, con la cuenta atrás del eclipse total del 2 de agosto de 2027 desde Cádiz">
+              <img src="screenshots/loonatic_ipad_portrait.png" alt="Loonatic Eclipse Planner en el iPad en vertical, con la cuenta atrás del eclipse total del 2 de agosto de 2027 desde Cádiz" width="482" height="700" loading="lazy">
+            </button>
+            <figcaption><b>iPad</b>: la cuenta atrás para C&aacute;diz, Espa&ntilde;a (en vertical)</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="iphone">
+            <button type="button" class="sl-zoom" data-full="screenshots/loonatic_iphone_ortho.png" aria-label="Ver a tama&ntilde;o completo: Loonatic Eclipse Planner en el iPhone con el mapa ortográfico de la NASA de la trayectoria del eclipse del 2 de agosto de 2027">
+              <img src="screenshots/loonatic_iphone_ortho.png" alt="Loonatic Eclipse Planner en el iPhone con el mapa ortográfico de la NASA de la trayectoria del eclipse del 2 de agosto de 2027" width="322" height="700" loading="lazy">
+            </button>
+            <figcaption><b>iPhone</b>: el mapa ortográfico de la NASA de la trayectoria</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="ipad">
+            <button type="button" class="sl-zoom" data-full="screenshots/loonatic_ipad_ortho.png" aria-label="Ver a tama&ntilde;o completo: Loonatic Eclipse Planner en el iPad con el mapa ortográfico de la NASA de la trayectoria del eclipse del 2 de agosto de 2027">
+              <img src="screenshots/loonatic_ipad_ortho.png" alt="Loonatic Eclipse Planner en el iPad con el mapa ortográfico de la NASA de la trayectoria del eclipse del 2 de agosto de 2027" width="700" height="482" loading="lazy">
+            </button>
+            <figcaption><b>iPad</b>: el mapa ortográfico de la NASA de la trayectoria</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="mac">
+            <button type="button" class="sl-zoom" data-full="screenshots/loonatic_mac_location.png" aria-label="Ver a tama&ntilde;o completo: La hoja Ubicación de observación de Loonatic Eclipse Planner, con Buscar por nombre, Ubicaciones recientes, coordenadas decimales o GMS y la altitud de Cádiz">
+              <img src="screenshots/loonatic_mac_location.png" alt="La hoja Ubicación de observación de Loonatic Eclipse Planner, con Buscar por nombre, Ubicaciones recientes, coordenadas decimales o GMS y la altitud de Cádiz" width="434" height="450" loading="lazy">
+            </button>
+            <figcaption><b>Mac</b>: elegir el lugar de observación</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="iphone">
+            <button type="button" class="sl-zoom" data-full="screenshots/loonatic_iphone_settings.png" aria-label="Ver a tama&ntilde;o completo: Los ajustes de Loonatic Eclipse Planner en el iPhone: el idioma, luego Alertas y avisos (Alertas, Avisos visuales y hablados, Mantener pantalla encendida) y luego Temporizadores">
+              <img src="screenshots/loonatic_iphone_settings.png" alt="Los ajustes de Loonatic Eclipse Planner en el iPhone: el idioma, luego Alertas y avisos (Alertas, Avisos visuales y hablados, Mantener pantalla encendida) y luego Temporizadores" width="322" height="700" loading="lazy">
+            </button>
+            <figcaption><b>iPhone</b>: Ajustes, por temas</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="mac">
+            <button type="button" class="sl-zoom" data-full="screenshots/loonatic_mac_settings.png" aria-label="Ver a tama&ntilde;o completo: Los ajustes de Loonatic Eclipse Planner en el Mac, pestaña Alertas y avisos: idioma (Automático, English, Español), Alertas, Avisos hablados e Impedir el reposo del Mac, con pestañas para Temporizadores, Mapas y Simulación">
+              <img src="screenshots/loonatic_mac_settings.png" alt="Los ajustes de Loonatic Eclipse Planner en el Mac, pestaña Alertas y avisos: idioma (Automático, English, Español), Alertas, Avisos hablados e Impedir el reposo del Mac, con pestañas para Temporizadores, Mapas y Simulación" width="480" height="528" loading="lazy">
+            </button>
+            <figcaption><b>Mac</b>: Ajustes, por temas</figcaption>
+          </figure>
+          <button type="button" class="sl-nav sl-nav-prev" aria-label="Captura anterior">&laquo;</button>
+          <button type="button" class="sl-nav sl-nav-next" aria-label="Captura siguiente">&raquo;</button>
+        </div>
+        <p class="sl-gallery-status" aria-live="polite"></p>
+      </div>
+
+      <h2 id="support">Ayuda y preguntas frecuentes</h2>
+      <p>Para preguntas, errores o sugerencias, escríbeme a <em><script src="../../layout/juan-email.js"></script><noscript>[Para ver esta direcci&oacute;n hace falta un navegador con JavaScript]</noscript></em>. Puedes escribirme en español.
+      Indica la versión de la app (en la ventana Acerca de en el Mac, o al final de Ayuda en el iPhone y el iPad) y,
+      si es un error, el eclipse y el lugar que tenías elegidos. Las capturas de pantalla ayudan mucho.</p>
+
+      <details class="sl-faq">
+        <summary>¿Por qué necesita mi ubicación?</summary>
+        <p>Unos kilómetros de diferencia pueden cambiar las horas de los contactos en varios segundos. Cerca del borde
+        de la franja, pueden marcar la diferencia entre ver la totalidad y no verla.</p>
+      </details>
+      <details class="sl-faq">
+        <summary>¿Funciona sin conexión?</summary>
+        <p>Sí, una vez elegidos el eclipse y el lugar. Si eliges un lugar nuevo sin conexión, revisa la zona horaria
+        que aparece, que entonces se calcula a partir de la longitud.</p>
+      </details>
+      <details class="sl-faq">
+        <summary>¿Por qué se llama «Loonatic»?</summary>
+        <p>«Loonatic» es un juego de palabras con «lunatic», «lunático» en inglés (del latín <em>luna</em>): muy
+        apropiado para quienes viajan para ponerse bajo la sombra de la Luna.</p>
+      </details>
+      <details class="sl-faq">
+        <summary>¿Tiene garantía?</summary>
+        <p>No. Es un proyecto que un profesor universitario hace en su tiempo libre, y se ofrece sin garantía de ningún
+        tipo. No me hago responsable de ninguna pérdida o daño que cause su uso.</p>
+      </details>
+
+      <h2 id="versions">Historial de versiones</h2>
+      <dl class="sl-versions">
+        <dt>1.40 (compilación 96), 29 de diciembre de 2026</dt>
+        <dd><ul>
+          <li>Un mapa de la trayectoria de cada eclipse sobre los mapas de Apple, con la línea central, las líneas de igual duración y la parte del Sol cubierta. Haz clic o toca un lugar para ver su eclipse.</li>
+          <li>Nubosidad histórica en el mapa y en la pantalla principal, para los eclipses hasta 2031.</li>
+          <li>Desde 4 días antes, un pronóstico de nubosidad en el mapa de la trayectoria. Nubes actuales reproduce las imágenes de satélite de las últimas 6 horas.</li>
+          <li>Un mapa integrado de toda la Tierra para cuando no hay conexión.</li>
+          <li>Comparar lugares: hasta 10 lugares lado a lado para cada eclipse.</li>
+          <li>Eclipses hasta 2100, en una lista en la que se puede buscar.</li>
+          <li>Añadir al calendario y Cómo llegar para el lugar elegido.</li>
+          <li>El nombre del lugar es un menú, con los lugares comparados y los recientes.</li>
+          <li>Los ajustes están agrupados por temas.</li>
+        </ul></dd>
+        <dt>1.33 (compilación 78), 22 de diciembre de 2026</dt>
+        <dd><ul>
+          <li>Correcciones de redacción en español y en VoiceOver.</li>
+          <li>VoiceOver lee ahora el número correcto de horas cuando una cuenta atrás abarca un cambio de horario de verano.</li>
+          <li>Agradecimientos revisados y ampliados, para reconocer el mérito de quien corresponde.</li>
+        </ul></dd>
+        <dt>1.32 (compilación 75), 20 de diciembre de 2026</dt>
+        <dd><ul>
+          <li>iPhone y iPad: en las 3 horas anteriores a un eclipse que puedas ver, al abrir la app empieza una actividad en directo, una cuenta atrás en la pantalla bloqueada y en la Dynamic Island.</li>
+        </ul></dd>
+      </dl>
+      <details class="sl-faq">
+        <summary>Versiones anteriores</summary>
+      <dl class="sl-versions">
+        <dt>1.32 (compilación 73), 20 de diciembre de 2026</dt>
+        <dd><ul>
+          <li>iPhone: en horizontal se usan dos columnas en lugar de una.</li>
+          <li>iPhone y iPad: con tamaños de texto grandes, los campos de la ubicación, la simulación, la lista de recientes y las notas de los ajustes caben y se leen bien.</li>
+          <li>iPhone y iPad: Borrar todo, en Recientes, pregunta en una alerta que siempre muestra Cancelar.</li>
+        </ul></dd>
+        <dt>1.31 (compilación 67), 20 de diciembre de 2026</dt>
+        <dd><ul>
+          <li>Buscar actualizaciones usa un nuevo servidor y puede descargar la nueva versión en tu carpeta Descargas.</li>
+          <li>Con Reducir movimiento activado, las animaciones son más tranquilas y el mapa animado espera a que pulses Reproducir.</li>
+          <li>VoiceOver lee cada cuenta atrás como un solo elemento.</li>
+          <li>Enlaces a las páginas de Eclipsophile y de Wikipedia cuando existen.</li>
+          <li>Las cuentas atrás ya pasadas se atenúan, y la siguiente se marca en ámbar.</li>
+          <li>La vista En directo se anima con más fluidez.</li>
+          <li>Un nombre de lugar largo pasa a la línea siguiente junto a la fecha y la hora en la simulación.</li>
+          <li>Mac: notificaciones antes del eclipse, una opción para mantener el Mac despierto durante el eclipse, y Simulación en el menú Ayuda.</li>
+          <li>iPhone: vibraciones más largas a 1 minuto y a 30 segundos.</li>
+        </ul></dd>
+        <dt>1.30 (compilación 58), 15 de diciembre de 2026</dt>
+        <dd><ul>
+          <li>Nueva simulación del eclipse, con la precisión del anillo de diamante comprobada con fotografías que hice de los eclipses totales de abril de 2024 y agosto de 2026.</li>
+          <li>La imagen del máximo del eclipse muestra la posición en el cielo, una corona más realista y el enrojecimiento de la atmósfera.</li>
+          <li>El menú de selección del eclipse muestra cuánto de cada eclipse se ve desde tu ubicación.</li>
+          <li>La Ayuda explica la simulación del eclipse y la vista En directo.</li>
+          <li>En español, los números usan coma decimal.</li>
+          <li>Una simulación reproduce el eclipse total del 12 de agosto de 2026 desde Praia da Barda (España), para probar las cuentas atrás, los avisos y las alertas.</li>
+          <li>iPhone: las vibraciones cuentan hacia el principio y el final de la totalidad o la anularidad.</li>
+          <li>iPhone y iPad: el texto sigue el tamaño de texto que hayas elegido, y en el iPhone los temporizadores van antes que los mapas.</li>
+          <li>iPhone y iPad: las cuentas atrás siguen contando mientras te desplazas.</li>
+        </ul></dd>
+        <dt>1.20 (compilación 46), 13 de diciembre de 2026</dt>
+        <dd><ul>
+          <li>Enlaces a la política de privacidad.</li>
+          <li>Notificaciones antes del eclipse rehechas para que sean más fiables en el iPhone y el iPad.</li>
+        </ul></dd>
+        <dt>1.13 (compilación 45), 9 de diciembre de 2026</dt>
+        <dd><ul>
+          <li>Comprobación con servidores horarios para asegurar que el reloj de la cuenta atrás es exacto.</li>
+          <li>«Copiar horas de los contactos» copia como texto las horas de los contactos de un eclipse en tu ubicación (menú Edición o clic derecho en el Mac, pulsación larga en el iPhone y el iPad).</li>
+          <li>macOS: elemento de menú «Comprobar el reloj ahora», y el reloj también se comprueba cuando el Mac sale del reposo (si se había elegido comprobarlo al abrir la app).</li>
+        </ul></dd>
+        <dt>1.12 (compilación 40), 5 de diciembre de 2026</dt>
+        <dd><ul>
+          <li>Una breve pantalla de bienvenida con el logotipo de Sidereal Loons te recibe la primera vez que abres una versión nueva.</li>
+          <li>Los avisos hablados se oyen aunque el iPhone esté en modo silencio.</li>
+          <li>Mac: en una ventana pequeña, todos los temporizadores se quedan en pantalla.</li>
+          <li>Mac: si cierras la ventana, puedes volver a abrirla con Archivo &gt; Nueva ventana.</li>
+          <li>Mac: los botones de la ubicación y la elección entre claro y oscuro también están en la barra de menús, y el engranaje de los ajustes ha salido de la barra de herramientas (los ajustes están en el menú de la app, donde los buscan los usuarios del Mac).</li>
+          <li>iPhone y iPad: OK, Cancelar y Guardar están ahora arriba en las pantallas de ajustes y de ubicación.</li>
+          <li>iPhone y iPad: los temporizadores de la cuenta atrás crecen para aprovechar todo el ancho disponible.</li>
+          <li>iPad: el botón para volver sobre un mapa está ahora arriba a la izquierda, donde se espera.</li>
+        </ul></dd>
+        <dt>1.11 (compilación 36), 29 de noviembre de 2026</dt>
+        <dd><ul>
+          <li>Renovación visual, menos dura en el modo claro.</li>
+          <li>El icono de la app sigue lo que se espera en el macOS actual.</li>
+          <li>Más fuentes de datos en los agradecimientos.</li>
+        </ul></dd>
+        <dt>1.1 (compilación 32), 28 de noviembre de 2026</dt>
+        <dd><ul>
+          <li>Nuevo nombre: de Eclipse Timer a Loonatic Eclipse Timer.</li>
+          <li>Nuevo diseño, con la Luna y el Sol dibujados a escala y orientados como se ven desde la ubicación.</li>
+          <li>Datos del máximo del eclipse y su duración más claros.</li>
+          <li>Nueva ventana de Ayuda que explica los botones de la barra de herramientas (menú Ayuda en el Mac, botón de información en el iPhone y el iPad).</li>
+          <li>Corregido un caso raro de eclipses justo por debajo del horizonte.</li>
+          <li>En una ventana ancha del Mac, la cuenta atrás pasa a una columna propia y crece para llenarla.</li>
+          <li>Un botón para volver cierra un mapa mostrado junto a la cuenta atrás en el iPad.</li>
+          <li>Los nombres de lugares ya no se autocorrigen al escribirlos.</li>
+          <li>VoiceOver dice dónde está la Luna respecto al Sol en la imagen.</li>
+          <li>Búsqueda de ubicaciones preparada para el futuro.</li>
+          <li>iPad y iPhone Duo desplegado: la cuenta atrás llena el lado derecho de la pantalla.</li>
+        </ul></dd>
+        <dt>1.0 (compilación 23), 22 de noviembre de 2026</dt>
+        <dd><ul><li>Primera versión pública para el Mac.</li></ul></dd>
+      </dl>
+      </details>
+
+      <div class="footer">
+        &copy; 2026 Juan Cabanela for Sidereal Loons<br /><br />
+        <em><script src="../../layout/juan-email.js"></script><noscript>[Para ver esta direcci&oacute;n hace falta un navegador con JavaScript]</noscript></em><br /><br />
+        Este sitio est&aacute; hecho con <a href="https://purecss.io">Pure v3.0.0</a>.
+      </div>
+    </div>
+  </div>
+</body>
+</html>
