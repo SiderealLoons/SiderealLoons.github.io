@@ -842,3 +842,9 @@ dl.sl-versions dd {
 /* Clear Sky Monitor: the dedication under the page title, a centered note. */
 .sl-note.sl-dedication { text-align: center; max-width: 30em; margin: 0.5em auto 1.2em; }
 .sl-note.sl-dedication p { margin: 0; }
+
+/* The platforms under a card's Coming Soon pill. */
+.sl-card .sl-card-stores {
+  margin: 0 0 1em;
+  font-size: 0.85em;
+}
