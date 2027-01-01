@@ -18,16 +18,20 @@
   <div id="layout">
     <div id="menu">
       <div class="pure-menu pure-menu-horizontal">
-        <a href="../index.html" class="pure-menu-heading">
-          <img src="../images/sidereal_loons_logo.svg" alt="" class="sl-menu-logo" width="28" height="28">
-          Sidereal Loons
-        </a>
-        <ul class="pure-menu-list">
+        <div class="sl-menu-bar">
+          <a href="../index.html" class="pure-menu-heading">
+            <img src="../images/sidereal_loons_logo.svg" alt="" class="sl-menu-logo" width="28" height="28">
+            Sidereal Loons
+          </a>
+          <button type="button" class="sl-menu-toggle" aria-expanded="false" aria-controls="sl-menu-list"><span
+            class="sl-menu-toggle-icon" aria-hidden="true">&#9776;</span> Menu</button>
+        </div>
+        <ul class="pure-menu-list" id="sl-menu-list">
           <li class="pure-menu-item"><a href="../clear_sky_monitor/index.html" class="pure-menu-link">Clear Sky Monitor</a></li>
-          <li class="pure-menu-item sl-menu-langs"><a href="../loonatic/index.html" class="pure-menu-link sl-menu-name">Loonatic Eclipse Planner</a><span class="sl-menu-switch">(<a href="../loonatic/index.html" lang="en" hreflang="en" aria-label="Loonatic Eclipse Planner, English">EN</a> / <a href="../loonatic/es/index.html" lang="es" hreflang="es" aria-label="Loonatic Eclipse Planner, espa&ntilde;ol">ES</a>)</span></li>
+          <li class="pure-menu-item"><a href="../loonatic/index.html" class="pure-menu-link" data-href-en="../loonatic/index.html" data-href-es="../loonatic/es/index.html">Loonatic Eclipse Planner</a></li>
           <li class="pure-menu-item sl-current"><a href="../sidereal_clock/index.html" class="pure-menu-link" aria-current="page">Sidereal Clock</a></li>
           <li class="pure-menu-item"><a href="../wail/index.html" class="pure-menu-link">Wail</a></li>
-          <li class="pure-menu-item sl-menu-langs"><a href="../privacy.html" class="pure-menu-link sl-menu-name">Privacy Policy</a><span class="sl-menu-switch">(<a href="../privacy.html" lang="en" hreflang="en" aria-label="Privacy Policy, English">EN</a> / <a href="../privacy_es.html" lang="es" hreflang="es" aria-label="Pol&iacute;tica de privacidad, espa&ntilde;ol">ES</a>)</span></li>
+          <li class="pure-menu-item"><a href="../privacy.html" class="pure-menu-link" data-href-en="../privacy.html" data-href-es="../privacy_es.html">Privacy Policy</a></li>
         </ul>
       </div>
     </div>
@@ -42,10 +46,13 @@
       iPadOS 17 or later). You can also download the Mac version below.</p>
 
       <div class="sl-download" id="download">
-        <p><a class="sl-button" href="../downloads/SiderealClock-1.25-build63.dmg">Download Sidereal Clock 1.25 for Mac</a></p>
-        <p class="sl-meta">Version 1.25 (build 63) &middot; Disk image (DMG), 2.3 MB &middot;
+        <p class="sl-download-title">Get Sidereal Clock</p>
+        <p class="sl-store-soon"><span>Coming Soon to the App Store <span class="sl-soon-aside">(Hopefully)</span></span></p>
+        <p class="sl-download-or">Download the Mac version from this site</p>
+        <p><a class="sl-button" href="../downloads/SiderealClock-1.26-build66.dmg">Download Sidereal Clock 1.26 for Mac</a></p>
+        <p class="sl-meta">Version 1.26 (build 66) &middot; Disk image (DMG), 2.4 MB &middot;
         macOS 14 Sonoma or later &middot; Universal (Apple silicon and Intel)</p>
-        <p class="sl-meta">SHA-256: <code>17568c9b05e57133f41b4fbe7456cb90258dc0b8a5c6945f738480d8be7a2a20</code></p>
+        <p class="sl-meta">SHA-256: <code>af35b0c7aff813cd8e167a59fca12c44863f8cb0ef204e602005b71a8d5c1636</code></p>
         <p class="sl-meta">Open the image and drag the app onto Applications. Then drag the disk image to the Trash to eject it; the app stays in Applications.</p>
       </div>
 
@@ -94,7 +101,7 @@
       label names your time zone.</p>
       <p><strong>Julian Date.</strong> A running count of days, used for variable star observations and light
       curves, with no months or time zones to convert. It is shown to five decimal places, a little under a
-      second.</p>
+      second. In Settings you can show the modified Julian date (MJD) instead, which is JD &minus; 2400000.5.</p>
       <p>On iPhone and iPad, Nightvision Protection shows everything in red on black, and you can keep the
       screen on. To log your times, copy your location and all four times as text.</p>
 
@@ -104,7 +111,9 @@
         details.</p>
         <p>Greenwich mean sidereal time uses the IAU expression in Meeus, <em>Astronomical Algorithms</em>,
         chapter 12, and local sidereal time adds your east longitude. Apparent sidereal time adds the equation
-        of the equinoxes from the short nutation series in chapter 22 (never more than about 1.1&nbsp;s).</p>
+        of the equinoxes from the short nutation series in chapter 22 (never more than about 1.1&nbsp;s).
+        Sidereal time follows the Earth's rotation (UT1), so the difference between UT1 and UTC is added from a
+        table built into the app.</p>
         <p>Against the U.S. Naval Observatory's values at 21 instants from 1999 to 2040, mean local sidereal
         time agrees to within 7&nbsp;ms, and the equation of the equinoxes and apparent local sidereal time
         to within 11&nbsp;ms.</p>
@@ -130,8 +139,8 @@
             <figcaption><b>Mac</b>: the clock, checked against the time servers</figcaption>
           </figure>
           <figure class="sl-slide" data-platform="mac">
-            <button type="button" class="sl-zoom" data-full="screenshots/sc_settings.png" aria-label="View full size: Sidereal Clock Settings, General tab: the apparent sidereal time switch, and the time server check with a choice of Apple, NIST and Cloudflare servers">
-              <img src="screenshots/sc_settings.png" alt="Sidereal Clock Settings, General tab: the apparent sidereal time switch, and the time server check with a choice of Apple, NIST and Cloudflare servers" width="440" height="565" loading="lazy">
+            <button type="button" class="sl-zoom" data-full="screenshots/sc_settings.png" aria-label="View full size: Sidereal Clock Settings, General tab: the apparent sidereal time and modified Julian date switches, and the time server check with a choice of Apple, NIST and Cloudflare servers">
+              <img src="screenshots/sc_settings.png" alt="Sidereal Clock Settings, General tab: the apparent sidereal time and modified Julian date switches, and the time server check with a choice of Apple, NIST and Cloudflare servers" width="437" height="700" loading="lazy">
             </button>
             <figcaption><b>Mac</b>: Settings, with the choice of time servers</figcaption>
           </figure>
@@ -152,6 +161,12 @@
               <img src="screenshots/sc_iphone_red.png" alt="Sidereal Clock on iPhone in Nightvision Protection mode: the same readouts in red on black" width="322" height="700" loading="lazy">
             </button>
             <figcaption><b>iPhone</b>: Nightvision Protection, red on black to protect night vision</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="iphone">
+            <button type="button" class="sl-zoom" data-full="screenshots/sc_iphone_mjd.png" aria-label="View full size: Sidereal Clock on iPhone for Moorhead with the modified Julian date shown in place of the Julian date">
+              <img src="screenshots/sc_iphone_mjd.png" alt="Sidereal Clock on iPhone for Moorhead with the modified Julian date shown in place of the Julian date" width="322" height="700" loading="lazy">
+            </button>
+            <figcaption><b>iPhone</b>: the modified Julian date (MJD), chosen in Settings</figcaption>
           </figure>
           <figure class="sl-slide" data-platform="iphone">
             <button type="button" class="sl-zoom" data-full="screenshots/sc_duo_landscape.png" aria-label="View full size: Sidereal Clock on the open iPhone Duo in landscape for Moorhead, with the four readouts in a two by two grid and the controls at the right">
@@ -207,84 +222,39 @@
 
       <h2 id="versions">Version History</h2>
       <dl class="sl-versions">
-        <dt>1.25 (build 63), 29 December 2026</dt>
+        <dt>1.26, 30 December 2026</dt>
         <dd><ul>
-          <li>Updated the in-app privacy summary to match the revised privacy policy.</li>
+          <li>The Julian date clock can show the modified Julian date (MJD) instead, chosen in Settings.</li>
+          <li>Help is organized in topics, with tips beside the controls.</li>
+          <li>Easier to read and use at large text sizes and with Increase Contrast.</li>
         </ul></dd>
-        <dt>1.24 (build 62), 29 December 2026</dt>
+        <dt>1.24, 29 December 2026</dt>
         <dd><ul>
           <li>The four clocks can be put in any order, in Settings.</li>
-          <li>The clock check line is under the app's name, as in Loonatic Eclipse Planner.</li>
-          <li>Mac: Settings has two tabs, General and Display.</li>
         </ul></dd>
-        <dt>1.23 (build 59), 22 December 2026</dt>
+        <dt>1.13, 12 December 2026</dt>
         <dd><ul>
-          <li>VoiceOver speaks the app's language.</li>
-          <li>The acknowledgements say how closely the sidereal time agrees with the U.S. Naval Observatory.</li>
+          <li>Cloudflare is a third time server, and Settings lets you choose which servers the clock is checked against.</li>
+          <li>Copy Times copies your location and the current times as text.</li>
+          <li>Shows the date beside local time and UTC, which can fall on different days.</li>
         </ul></dd>
-        <dt>1.23 (build 56), 21 December 2026</dt>
+        <dt>1.12, 5 December 2026</dt>
         <dd><ul>
-          <li>iPhone and iPad: on a wide screen, such as the open iPhone Duo, the readouts use a 2 by 2 grid instead of one column with empty sides.</li>
+          <li>With Reduce Motion on, the digits change without rolling.</li>
         </ul></dd>
-      </dl>
-      <details class="sl-faq">
-        <summary>Earlier Versions</summary>
-      <dl class="sl-versions">
-        <dt>1.22 (build 54), 20 December 2026</dt>
+        <dt>1.1, 29 November 2026</dt>
         <dd><ul>
-          <li>iPhone and iPad: at large text sizes, the location editor, the Recents list and the Settings notes now fit and stay readable.</li>
-          <li>iPhone and iPad: Clear All in Recents asks in an alert that always shows Cancel.</li>
+          <li>Adds support for iPhone and iPad.</li>
+          <li>A Nightvision Protection mode on iPhone and iPad, showing everything in red on black.</li>
         </ul></dd>
-        <dt>1.21 (build 51), 20 December 2026</dt>
-        <dd><ul>
-          <li>Check for Updates uses a new server and can download the new version to your Downloads folder.</li>
-          <li>The clock keeps running while a menu is open on the Mac or while you scroll.</li>
-          <li>iPhone and iPad: Help follows your text size setting.</li>
-          <li>iOS 17: buttons take the right color in Light and Dark.</li>
-        </ul></dd>
-        <dt>1.20 (build 47), 13 December 2026</dt>
-        <dd><ul>
-          <li>Final tweaks before submission to App Store including adding links to existing privacy policy.</li>
-        </ul></dd>
-        <dt>1.13 (build 43), 12 December 2026</dt>
-        <dd><ul>
-          <li>Adds Cloudflare (time.cloudflare.com) as a third time server, and Settings now lets you choose which servers the clock is checked against</li>
-          <li>Added 'Copy Times' to copy your location and the current times as text (Edit menu or right-click on a Mac, long press on iPhone and iPad).</li>
-          <li>Shows the date beside local time and UTC, which can fall on different days</li>
-          <li>Help now explains the dot beside local time, which shows whether your device's clock is right</li>
-          <li>macOS: Added 'Check Clock Now' menu item and clock is also checked when Mac wakes (if it was set to check on app launch).</li>
-        </ul></dd>
-        <dt>1.12 (build 35), 5 December 2026</dt>
-        <dd><ul>
-          <li>A short splash screen with the Sidereal Loons logo greets you the first time you open a new version</li>
-          <li>If you've asked your device to reduce motion, the digits now change without rolling (you can still turn the roll back on in Settings, and the clock will check that you mean it)</li>
-          <li>Mac: the location buttons and the light or dark choice are now in the menu bar too, and the Settings gear has left the toolbar</li>
-          <li>iPhone and iPad: Cancel and Save have moved to the top of the location screen</li>
-        </ul></dd>
-        <dt>1.11 (build 34), 29 November 2026</dt>
-        <dd><ul>
-          <li>Visual refresh so not as harsh in light mode</li>
-          <li>Fixed the Light and Dark appearance choices on iPhone and iPad</li>
-          <li>Fixed the app icon to comply with modern macOS expectations</li>
-        </ul></dd>
-        <dt>1.1 (build 31), 29 November 2026</dt>
-        <dd><ul>
-          <li>Adds support for iPhone and iPad (iOS and iPadOS)</li>
-          <li>A Nightvision Protection mode on iPhone and iPad, showing everything in red on black</li>
-          <li>A more avian icon: the swan, Cygnus, now flies behind the clock hands</li>
-          <li>The local time label names the time zone, for example LOCAL TIME (CST)</li>
-          <li>Place names are no longer autocorrected as you type</li>
-          <li>Futureproofing location lookup</li>
-        </ul></dd>
-        <dt>1.01, 22 November 2026</dt>
-        <dd><ul><li>New Help menu item explaining the toolbar buttons</li></ul></dd>
         <dt>1.0, 22 November 2026</dt>
-        <dd><ul><li>First public release</li></ul></dd>
+        <dd><ul>
+          <li>First public release.</li>
+        </ul></dd>
       </dl>
-      </details>
 
       <div class="footer">
-        &copy; 2026 Juan Cabanela for Sidereal Loons<br /><br />
+        &copy; 2026–2027 Juan Cabanela for Sidereal Loons<br /><br />
         <em><script src="../layout/juan-email.js"></script><noscript>siderealloons@<span class="sl-decoy" aria-hidden="true">lists.</span>gmail.com</noscript></em><br /><br />
         This site is built using <a href="https://purecss.io">Pure v3.0.0</a>.
       </div>

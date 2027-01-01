@@ -23,41 +23,62 @@
 }
 
 /* An app with a Spanish page: "Name (EN / ES)" in one menu item, the language being read underlined. */
-#menu .sl-menu-langs {
-  white-space: nowrap;
+/* On Spanish pages, a menu item that leads to a page only in English. */
+#menu .sl-menu-note {
+  font-size: 0.85em;
+  color: #ccc;
 }
 
-#menu .sl-menu-langs .sl-menu-name {
-  display: inline-block;
-  padding-right: 0.3em;
-}
+/* ---- Language switch and suggestion bar (bilingual pages) ------------------ */
 
-#menu .sl-menu-switch {
-  display: inline-block;
-  padding: 0.6em 0.8em 0.6em 0;
-  color: #ddd;
+.sl-lang-switch {
+  text-align: right;
+  font-size: 0.9em;
+  margin: 0 0 0.5em;
 }
 
 /* Padded so each is at least 24 px to tap. */
-#menu .sl-menu-switch a {
+.sl-lang-switch a {
   display: inline-block;
-  min-width: 24px;
-  padding: 0.4em 0.2em;
-  text-align: center;
+  padding: 0.3em 0.2em;
+}
+
+.sl-lang-switch a[aria-current="page"] {
+  color: inherit;
+  font-weight: bold;
   text-decoration: none;
 }
 
-#menu .sl-menu-switch a[aria-current="page"] {
-  text-decoration: underline;
+.sl-lang-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.8em;
+  max-width: 800px;
+  margin: 0 auto 1em;
+  padding: 0.5em 0.6em 0.5em 1em;
+  background: #f5f5f5;
+  border-left: 4px solid #C8102E;
 }
 
-#menu .pure-menu li.sl-current.sl-menu-langs {
-  background: #333;
-  color: #fff;
+.sl-lang-bar p {
+  flex: 1;
+  margin: 0;
 }
 
-#menu .pure-menu li.sl-current.sl-menu-langs a:not(:hover):not(:focus) {
+.sl-lang-bar-close {
+  min-width: 32px;
+  min-height: 32px;
+  border: 0;
   background: transparent;
+  font-size: 1.4em;
+  line-height: 1;
+  cursor: pointer;
+  color: #444;
+}
+
+.sl-lang-bar-close:hover,
+.sl-lang-bar-close:focus {
+  background: #e4e4e4;
 }
 
 /* The decoy inside the no-JavaScript email address (build.py, NO_JS_EMAIL): never shown, never copied. */
@@ -257,6 +278,72 @@ a.sl-button-secondary:focus {
 
 .sl-download p {
   margin: 0.5em 0;
+}
+
+.sl-download .sl-download-title {
+  font-weight: bold;
+  font-size: 1.1em;
+}
+
+/* Sets the Mac download apart from the store, like a divider. */
+.sl-download .sl-download-or {
+  margin-top: 1em;
+  padding-top: 0.9em;
+  border-top: 1px solid #eee;
+  color: #555;
+}
+
+/* An app's icon beside its heading (privacy policy), as a visual reminder. Decorative: alt="". */
+.sl-heading-icon {
+  width: 1.6em;
+  height: 1.6em;
+  vertical-align: middle;
+  margin-right: 0.2em;
+}
+
+/* All four icons in a row under "All the Apps". */
+.sl-heading-icons {
+  margin-top: -0.4em;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.sl-heading-icons .sl-heading-icon {
+  width: 2.5em;
+  height: 2.5em;
+  margin: 0 0.15em;
+}
+
+/* ---- Coming Soon to the App Store ------------------------------------------
+   Where the App Store badge will go. Deliberately unlike Apple's badge. */
+
+.sl-store-soon {
+  margin: 0.8em 0;
+}
+
+.sl-store-soon span {
+  display: inline-block;
+  padding: 0.45em 1.1em;
+  border: 2px dashed #C8102E;
+  border-radius: 999px;
+  background: #FDF1F3;
+  color: #8A0A1F;
+  font-weight: bold;
+  transform: rotate(-2deg);
+}
+
+.sl-store-soon .sl-soon-aside {
+  display: inline;
+  padding: 0;
+  border: 0;
+  background: none;
+  font-weight: normal;
+  font-style: italic;
+  transform: none;
+}
+
+.sl-card .sl-store-soon span {
+  font-size: 0.85em;
 }
 
 .sl-download .sl-meta {
@@ -596,6 +683,34 @@ dl.sl-versions dd {
 @media (prefers-color-scheme: dark) {
   :root {
     color-scheme: light dark;
+  }
+
+  .sl-lang-bar {
+    background: #2a2a2d;
+  }
+
+  .sl-store-soon span {
+    border-color: #ff6b80;
+    background: #3a1f24;
+    color: #ffd0d7;
+  }
+
+  .sl-store-soon .sl-soon-aside {
+    background: none;
+  }
+
+  .sl-download .sl-download-or {
+    border-top-color: #333;
+    color: #b4b4b4;
+  }
+
+  .sl-lang-bar-close {
+    color: #d0d0d0;
+  }
+
+  .sl-lang-bar-close:hover,
+  .sl-lang-bar-close:focus {
+    background: #3a3a3e;
   }
 
   html,

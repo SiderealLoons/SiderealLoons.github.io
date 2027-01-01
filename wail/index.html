@@ -18,16 +18,20 @@
   <div id="layout">
     <div id="menu">
       <div class="pure-menu pure-menu-horizontal">
-        <a href="../index.html" class="pure-menu-heading">
-          <img src="../images/sidereal_loons_logo.svg" alt="" class="sl-menu-logo" width="28" height="28">
-          Sidereal Loons
-        </a>
-        <ul class="pure-menu-list">
+        <div class="sl-menu-bar">
+          <a href="../index.html" class="pure-menu-heading">
+            <img src="../images/sidereal_loons_logo.svg" alt="" class="sl-menu-logo" width="28" height="28">
+            Sidereal Loons
+          </a>
+          <button type="button" class="sl-menu-toggle" aria-expanded="false" aria-controls="sl-menu-list"><span
+            class="sl-menu-toggle-icon" aria-hidden="true">&#9776;</span> Menu</button>
+        </div>
+        <ul class="pure-menu-list" id="sl-menu-list">
           <li class="pure-menu-item"><a href="../clear_sky_monitor/index.html" class="pure-menu-link">Clear Sky Monitor</a></li>
-          <li class="pure-menu-item sl-menu-langs"><a href="../loonatic/index.html" class="pure-menu-link sl-menu-name">Loonatic Eclipse Planner</a><span class="sl-menu-switch">(<a href="../loonatic/index.html" lang="en" hreflang="en" aria-label="Loonatic Eclipse Planner, English">EN</a> / <a href="../loonatic/es/index.html" lang="es" hreflang="es" aria-label="Loonatic Eclipse Planner, espa&ntilde;ol">ES</a>)</span></li>
+          <li class="pure-menu-item"><a href="../loonatic/index.html" class="pure-menu-link" data-href-en="../loonatic/index.html" data-href-es="../loonatic/es/index.html">Loonatic Eclipse Planner</a></li>
           <li class="pure-menu-item"><a href="../sidereal_clock/index.html" class="pure-menu-link">Sidereal Clock</a></li>
           <li class="pure-menu-item sl-current"><a href="../wail/index.html" class="pure-menu-link" aria-current="page">Wail</a></li>
-          <li class="pure-menu-item sl-menu-langs"><a href="../privacy.html" class="pure-menu-link sl-menu-name">Privacy Policy</a><span class="sl-menu-switch">(<a href="../privacy.html" lang="en" hreflang="en" aria-label="Privacy Policy, English">EN</a> / <a href="../privacy_es.html" lang="es" hreflang="es" aria-label="Pol&iacute;tica de privacidad, espa&ntilde;ol">ES</a>)</span></li>
+          <li class="pure-menu-item"><a href="../privacy.html" class="pure-menu-link" data-href-en="../privacy.html" data-href-es="../privacy_es.html">Privacy Policy</a></li>
         </ul>
       </div>
     </div>
@@ -45,10 +49,13 @@
       <p class="sl-platforms">For Mac (macOS 14 or later). The iPhone and iPad version is not yet available.</p>
 
       <div class="sl-download" id="download">
-        <p><a class="sl-button" href="../downloads/Wail-1.01-build19.dmg">Download Wail 1.01 for Mac</a></p>
-        <p class="sl-meta">Version 1.01 (build 19) &middot; Disk image (DMG), 1.6 MB &middot;
+        <p class="sl-download-title">Get Wail</p>
+        <p class="sl-store-soon"><span>Coming Soon to the App Store <span class="sl-soon-aside">(Hopefully)</span></span></p>
+        <p class="sl-download-or">Download the Mac version from this site</p>
+        <p><a class="sl-button" href="../downloads/Wail-1.01-build32.dmg">Download Wail 1.01 for Mac</a></p>
+        <p class="sl-meta">Version 1.01 (build 32) &middot; Disk image (DMG), 1.7 MB &middot;
         macOS 14 Sonoma or later &middot; Universal (Apple silicon and Intel)</p>
-        <p class="sl-meta">SHA-256: <code>760a9cd8a5bc10f3497831a27cb6f3b790fb0a9e82bdaeac40f2199cc275084a</code></p>
+        <p class="sl-meta">SHA-256: <code>2c1509999b71077291eb08d3ebaf2bab66ce369a56798ba9c31e2c9acd6fa6b3</code></p>
         <p class="sl-meta">Open the image and drag the app onto Applications. Then drag the disk image to the Trash to eject it; the app stays in Applications.</p>
       </div>
 
@@ -68,20 +75,22 @@
 
       <h2 id="start">1. As the Exam Starts</h2>
       <div class="sl-trio">
-        <div><img class="sl-shot" src="screenshots/wail_mac_setup.png" alt="Wail window before Start, with the exam set to end at 10:50 AM, four length buttons and the screen to flash" width="320" height="363" style="width:260px" loading="lazy">
+        <div><img class="sl-shot" src="screenshots/wail_mac_setup.png" alt="Wail window before Start, with the exam set to end at 10:50 AM, four length buttons and the screen to flash" width="360" height="363" style="width:260px" loading="lazy">
       <p class="sl-caption">Before Start: the exam is set to end at 10:50 AM.</p></div>
         <div class="sl-trio-text">
           <p>Pick 50, 75, 90 or 120 minutes, type another length, or set the time the exam ends, then press
-          Start. Your window then shows when the exam ends and when the next alert comes.</p>
+          Start. Your window then shows when the exam ends and when the next alert comes. You can put your own
+          lengths on the four buttons in Settings.</p>
           <p>Before your first exam, Help &gt; Try a Fast Demo runs a 46-minute exam in about 90 seconds, so you
           can see every warning.</p>
         </div>
-        <div><img class="sl-shot" src="screenshots/wail_mac_start.png" alt="Wail window showing 48 minutes left, ending at 10:50 AM, with the next alert in 3 minutes" width="320" height="489" style="width:260px" loading="lazy">
+        <div><img class="sl-shot" src="screenshots/wail_mac_start.png" alt="Wail window showing 48 minutes left, ending at 10:50 AM, with the next alert in 3 minutes" width="360" height="489" style="width:260px" loading="lazy">
       <p class="sl-caption">Just after Start, at 10:02 AM.</p></div>
       </div>
       <div class="sl-note">
         <p><strong>Set your displays to extend, not mirror.</strong> A mirrored display shows your students the
-        flashes meant for you.</p>
+        flashes meant for you. With more than one screen, Flash On picks yours; all the others face the
+        students.</p>
       </div>
 
       <h2 id="during">2. During the Exam: Your Screen and Theirs</h2>
@@ -92,7 +101,7 @@
         <div><img class="sl-shot" src="screenshots/wail_mac_you_45.png" alt="Orange border labelled 45 minutes left around a screen with lecture notes open in Pages" width="700" height="394" style="width:400px" loading="lazy">
       <p class="sl-caption"><b>Your screen:</b> an orange border with the minutes left.</p></div>
         <div><img class="sl-shot" src="screenshots/wail_mac_students_45.png" alt="Countdown reading 45 minutes left on a pale orange background, ending at 10:50 AM" width="700" height="394" style="width:400px" loading="lazy">
-      <p class="sl-caption"><b>Your students&rsquo; screen:</b> the background fades slowly to pale orange for a few seconds, then back to white.</p></div>
+      <p class="sl-caption"><b>Your students&rsquo; screen:</b> it stays white; only the minutes change.</p></div>
       </div>
       <h3>10 Minutes Left</h3>
       <div class="sl-pair">
@@ -112,8 +121,9 @@
       <div class="sl-feature sl-text-only">
         <div>
           <h3>Your Students&rsquo; Screen Never Flashes</h3>
-          <p>Every change on it is a slow, two-second fade between soft colors. It never flashes, never moves
-          suddenly and makes no sound. It is designed to be informative without being distracting, so students can
+          <p>Experience has shown me I do not want to distract students during exams. So every change on their
+          screen is slow: the ring shrinks smoothly, each new minute fades in over five seconds, and the background
+          takes 15 seconds to change color. It never flashes, never moves suddenly and makes no sound, so students can
           pace themselves and keep their attention on the exam.</p>
         </div>
       </div>
@@ -128,8 +138,9 @@
           warn can trigger seizures.</p>
           <p>They never take the keyboard or the mouse. You can keep typing, grading or answering email right
           through them, and nothing you type is lost. Apart from the flash, they do not touch your work.</p>
-          <p>While an exam runs, Wail keeps your Mac and its display awake. If you use VoiceOver, it can also
-          announce each warning (in Settings, off by default).</p>
+          <p>While an exam runs, Wail keeps your Mac and its display awake. Its icon in the Dock shows the minutes
+          left. If you use VoiceOver, it can also announce each warning (in Settings, off by default). Use headphones
+          so your students do not hear it. If you use a Focus such as Do Not Disturb, allow Wail in it.</p>
         </div>
       </div>
 
@@ -137,7 +148,9 @@
       <p>In a room without a Mac or a projector, the iPhone and iPad version is still a useful, quiet countdown
       for you. It is only your side of Wail, with no student screen. It gives you the same warnings as silent
       alarms (iOS 26 or later) and vibrations, even when the device is locked, and shows the time left on the Lock
-      Screen and in the Dynamic Island. It is not available yet.</p>
+      Screen and in the Dynamic Island. The alarms get through a Focus such as Do Not Disturb, and if Wail closes
+      during an exam, the warnings still arrive. Keep the Screen On keeps Wail in view. It is not available
+      yet.</p>
       <div class="sl-pair">
         <div><img class="sl-shot" src="screenshots/wail_iphone_running.png" alt="Wail on iPhone at 10:02 AM, showing 48 minutes left, ending at 10:50 AM, next alert at 45 minutes left" width="322" height="700" style="width:230px" loading="lazy"></div>
         <div><img class="sl-shot" src="screenshots/wail_iphone_island.png" alt="Top of an iPhone Home Screen with a loon and 47:41 left in the Dynamic Island" width="603" height="201" style="width:380px" loading="lazy"></div>
@@ -168,13 +181,13 @@
           </figure>
           <figure class="sl-slide" data-platform="mac">
             <button type="button" class="sl-zoom" data-full="screenshots/wail_mac_setup.png" aria-label="View full size: Wail window before Start, with the exam set to end at 10:50 AM, four length buttons and the screen to flash">
-              <img src="screenshots/wail_mac_setup.png" alt="Wail window before Start, with the exam set to end at 10:50 AM, four length buttons and the screen to flash" width="320" height="363" loading="lazy">
+              <img src="screenshots/wail_mac_setup.png" alt="Wail window before Start, with the exam set to end at 10:50 AM, four length buttons and the screen to flash" width="360" height="363" loading="lazy">
             </button>
             <figcaption><b>Mac</b>: set the exam to end at 10:50 AM</figcaption>
           </figure>
           <figure class="sl-slide" data-platform="mac">
             <button type="button" class="sl-zoom" data-full="screenshots/wail_mac_start.png" aria-label="View full size: Wail window showing 48 minutes left, ending at 10:50 AM, with the next alert in 3 minutes">
-              <img src="screenshots/wail_mac_start.png" alt="Wail window showing 48 minutes left, ending at 10:50 AM, with the next alert in 3 minutes" width="320" height="489" loading="lazy">
+              <img src="screenshots/wail_mac_start.png" alt="Wail window showing 48 minutes left, ending at 10:50 AM, with the next alert in 3 minutes" width="360" height="489" loading="lazy">
             </button>
             <figcaption><b>Mac</b>: your window as the exam starts</figcaption>
           </figure>
@@ -253,26 +266,28 @@
 
       <h2 id="versions">Version History</h2>
       <dl class="sl-versions">
-        <dt>1.01 (build 19), 29 December 2026</dt>
+        <dt>1.01, 1 January 2027</dt>
         <dd><ul>
-          <li>Updated the in-app privacy summary to match the revised privacy policy.</li>
+          <li>Your students&rsquo; screen changes more gently: the ring shrinks smoothly, each new minute fades in, and the background takes 15 seconds to change color.</li>
+          <li>Mac: VoiceOver reads each warning even when Wail is in the background, through a silent notification. The window reminds you when VoiceOver is on, and warns you when announcements are on but VoiceOver is off.</li>
+          <li>iPhone and iPad: the exam length changes 1 minute at a time.</li>
+          <li>Help is organized in topics, with tips for your first exam.</li>
+          <li>With the Mac&rsquo;s Dim Flashing Lights setting on, each alert fades in once instead of pulsing twice.</li>
+          <li>iPad: the countdown screen fits without scrolling, in landscape and portrait.</li>
         </ul></dd>
-        <dt>1.00 (build 18), 22 December 2026</dt>
+        <dt>1.00, 22 December 2026</dt>
         <dd><ul>
-          <li>Added an Exam menu with Start and Stop, each with a keyboard shortcut.</li>
+          <li>An Exam menu with Start and Stop, each with a keyboard shortcut.</li>
           <li>VoiceOver can announce the warnings. Turn this on in Settings; it is off by default.</li>
-          <li>Better VoiceOver labels, and Other Length is ready to type when it opens.</li>
         </ul></dd>
-        <dt>1.00 (build 17), 20 December 2026</dt>
+        <dt>1.00, 19 December 2026</dt>
         <dd><ul>
-          <li>Added Check for Updates to the Help menu. It can download a new version to your Downloads folder.</li>
+          <li>First public release.</li>
         </ul></dd>
-        <dt>1.00 (build 16), 19 December 2026</dt>
-        <dd><ul><li>First public release</li></ul></dd>
       </dl>
 
       <div class="footer">
-        &copy; 2026 Juan Cabanela for Sidereal Loons<br /><br />
+        &copy; 2026–2027 Juan Cabanela for Sidereal Loons<br /><br />
         <em><script src="../layout/juan-email.js"></script><noscript>siderealloons@<span class="sl-decoy" aria-hidden="true">lists.</span>gmail.com</noscript></em><br /><br />
         This site is built using <a href="https://purecss.io">Pure v3.0.0</a>.
       </div>

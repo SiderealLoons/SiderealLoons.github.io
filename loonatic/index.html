@@ -21,21 +21,26 @@
   <div id="layout">
     <div id="menu">
       <div class="pure-menu pure-menu-horizontal">
-        <a href="../index.html" class="pure-menu-heading">
-          <img src="../images/sidereal_loons_logo.svg" alt="" class="sl-menu-logo" width="28" height="28">
-          Sidereal Loons
-        </a>
-        <ul class="pure-menu-list">
+        <div class="sl-menu-bar">
+          <a href="../index.html" class="pure-menu-heading">
+            <img src="../images/sidereal_loons_logo.svg" alt="" class="sl-menu-logo" width="28" height="28">
+            Sidereal Loons
+          </a>
+          <button type="button" class="sl-menu-toggle" aria-expanded="false" aria-controls="sl-menu-list"><span
+            class="sl-menu-toggle-icon" aria-hidden="true">&#9776;</span> Menu</button>
+        </div>
+        <ul class="pure-menu-list" id="sl-menu-list">
           <li class="pure-menu-item"><a href="../clear_sky_monitor/index.html" class="pure-menu-link">Clear Sky Monitor</a></li>
-          <li class="pure-menu-item sl-current sl-menu-langs"><a href="../loonatic/index.html" class="pure-menu-link sl-menu-name" aria-current="page">Loonatic Eclipse Planner</a><span class="sl-menu-switch">(<a href="../loonatic/index.html" lang="en" hreflang="en" aria-label="Loonatic Eclipse Planner, English" aria-current="page">EN</a> / <a href="../loonatic/es/index.html" lang="es" hreflang="es" aria-label="Loonatic Eclipse Planner, espa&ntilde;ol">ES</a>)</span></li>
+          <li class="pure-menu-item sl-current"><a href="../loonatic/index.html" class="pure-menu-link" data-href-en="../loonatic/index.html" data-href-es="../loonatic/es/index.html" aria-current="page">Loonatic Eclipse Planner</a></li>
           <li class="pure-menu-item"><a href="../sidereal_clock/index.html" class="pure-menu-link">Sidereal Clock</a></li>
           <li class="pure-menu-item"><a href="../wail/index.html" class="pure-menu-link">Wail</a></li>
-          <li class="pure-menu-item sl-menu-langs"><a href="../privacy.html" class="pure-menu-link sl-menu-name">Privacy Policy</a><span class="sl-menu-switch">(<a href="../privacy.html" lang="en" hreflang="en" aria-label="Privacy Policy, English">EN</a> / <a href="../privacy_es.html" lang="es" hreflang="es" aria-label="Pol&iacute;tica de privacidad, espa&ntilde;ol">ES</a>)</span></li>
+          <li class="pure-menu-item"><a href="../privacy.html" class="pure-menu-link" data-href-en="../privacy.html" data-href-es="../privacy_es.html">Privacy Policy</a></li>
         </ul>
       </div>
     </div>
 
     <div id="main" class="sl-main" tabindex="-1">
+      <nav class="sl-lang-switch" aria-label="Language"><a href="../loonatic/index.html" lang="en" hreflang="en" data-lang="en" aria-current="page">English</a> <span aria-hidden="true">|</span> <a href="../loonatic/es/index.html" lang="es" hreflang="es" data-lang="es">Espa&ntilde;ol</a></nav>
       <div class="sl-header">
         <img class="sl-icon" src="../images/loonatic_icon.png" alt="" width="128" height="128">
         <h1>Loonatic Eclipse Planner</h1>
@@ -49,10 +54,13 @@
       iPadOS 17 or later). You can also download the Mac version below.</p>
 
       <div class="sl-download" id="download">
-        <p><a class="sl-button" href="../downloads/Loonatic-1.42-build98.dmg">Download Loonatic Eclipse Planner 1.42 for Mac</a></p>
-        <p class="sl-meta">Version 1.42 (build 98) &middot; Disk image (DMG), 14.7 MB &middot;
+        <p class="sl-download-title">Get Loonatic Eclipse Planner</p>
+        <p class="sl-store-soon"><span>Coming Soon to the App Store <span class="sl-soon-aside">(Hopefully)</span></span></p>
+        <p class="sl-download-or">Download the Mac version from this site</p>
+        <p><a class="sl-button" href="../downloads/Loonatic-1.43-build105.dmg">Download Loonatic Eclipse Planner 1.43 for Mac</a></p>
+        <p class="sl-meta">Version 1.43 (build 105) &middot; Disk image (DMG), 15.9 MB &middot;
         macOS 14 Sonoma or later &middot; Universal (Apple silicon and Intel)</p>
-        <p class="sl-meta">SHA-256: <code>d9fca34f67fa6dcd4b7ce35fa1e193285109f5dfcc9f58b8a060255de4d78f6b</code></p>
+        <p class="sl-meta">SHA-256: <code>be34d16c8fe8a2969e7f200b19c6177d7c0c19cf422f7b0fdd684a72bee38524</code></p>
         <p class="sl-meta">Open the image and drag the app onto Applications. Then drag the disk image to the Trash to eject it; the app stays in Applications.</p>
       </div>
 
@@ -82,6 +90,7 @@
       <p class="sl-caption">Luxor, Egypt: 6m 20s of totality, the Sun 82&deg; high, 0% historical cloud cover</p></div>
       </div>
       <p>Historical cloud cover is an average from past satellite data, for eclipses through 2031.</p>
+      <p>Compare Places puts up to 10 places side by side, sorted by how long totality lasts.</p>
 
       <h2 id="see">2. See What You'll See</h2>
       <div class="sl-feature">
@@ -157,8 +166,10 @@
           <h3>Watch the Sky, Not the Screen</h3>
           <p>Spoken countdowns in English or Spanish lead up to totality or annularity and warn you before it
           ends.</p>
-          <p>On iPhone and iPad, alerts start 2 hours before, even with the app closed. For the spoken countdown,
-          open the app at the 10 or 5 minute alert and leave it in front.</p>
+          <p>On iPhone and iPad, alerts start 2 hours before, even with the app closed. From 1 hour before, they are
+          alarms that sound even when the phone is locked or in a Focus (iOS 26 or later). For the spoken countdown,
+          open the app at the 10 or 5 minute alert and leave it in front. Keep Screen On stops the screen from
+          locking around totality, so the warnings play on time.</p>
         </div>
         <div><img class="sl-shot" src="screenshots/loonatic_iphone_main.png" alt="Loonatic Eclipse Planner on iPhone, counting down to the 2 August 2027 total solar eclipse from Cadiz, Spain" width="322" height="700" style="width:230px" loading="lazy"></div>
       </div>
@@ -220,6 +231,12 @@
             <figcaption><b>Mac</b>: countdown to the 2 August 2027 total eclipse from C&aacute;diz, Spain</figcaption>
           </figure>
           <figure class="sl-slide" data-platform="mac">
+            <button type="button" class="sl-zoom" data-full="screenshots/loonatic_mac_main_dark.png" aria-label="View full size: Loonatic Eclipse Planner on the Mac in Dark Mode, counting down to the total solar eclipse of 2 August 2027 from Cadiz, Spain">
+              <img src="screenshots/loonatic_mac_main_dark.png" alt="Loonatic Eclipse Planner on the Mac in Dark Mode, counting down to the total solar eclipse of 2 August 2027 from Cadiz, Spain" width="490" height="700" loading="lazy">
+            </button>
+            <figcaption><b>Mac</b>: the same countdown in Dark Mode</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="mac">
             <button type="button" class="sl-zoom" data-full="screenshots/loonatic_mac_track.png" aria-label="View full size: The Loonatic Eclipse Planner track map on the Mac: the path of the 2 August 2027 total solar eclipse across Spain and Morocco on a satellite map, with the center line, lines of equal duration from 1 to 5 minutes, lines for 90% and 95% of the Sun covered, historical cloud cover shaded in gray, and the map key">
               <img src="screenshots/loonatic_mac_track.png" alt="The Loonatic Eclipse Planner track map on the Mac: the path of the 2 August 2027 total solar eclipse across Spain and Morocco on a satellite map, with the center line, lines of equal duration from 1 to 5 minutes, lines for 90% and 95% of the Sun covered, historical cloud cover shaded in gray, and the map key" width="820" height="557" loading="lazy">
             </button>
@@ -272,6 +289,12 @@
               <img src="screenshots/loonatic_iphone_current_clouds.png" alt="Current Clouds on iPhone: an infrared satellite picture from EUMETSAT of clouds over Spain and Morocco, with the path of totality, Tarifa marked, and a slider to play the last 6 hours" width="322" height="700" loading="lazy">
             </button>
             <figcaption><b>iPhone</b>: Current Clouds, the last 6 hours of satellite pictures</figcaption>
+          </figure>
+          <figure class="sl-slide" data-platform="iphone">
+            <button type="button" class="sl-zoom" data-full="screenshots/loonatic_iphone_track_offline.png" aria-label="View full size: The Loonatic Eclipse Planner track map on iPhone with no connection: the app&#x27;s built-in map of Spain and Morocco with the path of the 2 August 2027 eclipse, lines of equal duration and historical cloud cover, and the note &quot;No connection, so this is the built-in map&quot;">
+              <img src="screenshots/loonatic_iphone_track_offline.png" alt="The Loonatic Eclipse Planner track map on iPhone with no connection: the app&#x27;s built-in map of Spain and Morocco with the path of the 2 August 2027 eclipse, lines of equal duration and historical cloud cover, and the note &quot;No connection, so this is the built-in map&quot;" width="322" height="700" loading="lazy">
+            </button>
+            <figcaption><b>iPhone</b>: with no connection, the track map uses its built-in map</figcaption>
           </figure>
           <figure class="sl-slide" data-platform="iphone">
             <button type="button" class="sl-zoom" data-full="screenshots/loonatic_iphone_compare.png" aria-label="View full size: Compare Places on iPhone for the 2 August 2027 total solar eclipse: Luxor, 6m 20.4s of totality; Tarifa, 4m 38.8s; Granada, partial, 98.8%, each with the start time, the Sun&#x27;s altitude and historical cloud cover">
@@ -352,14 +375,14 @@
             <figcaption><b>iPhone Duo</b>: the eclipse simulation beside the page, the corona at maximum eclipse</figcaption>
           </figure>
           <figure class="sl-slide" data-platform="iphone">
-            <button type="button" class="sl-zoom" data-full="screenshots/loonatic_iphone_help.png" aria-label="View full size: Loonatic Eclipse Planner Help on iPhone, listing what each toolbar button does, with the About block below">
-              <img src="screenshots/loonatic_iphone_help.png" alt="Loonatic Eclipse Planner Help on iPhone, listing what each toolbar button does, with the About block below" width="322" height="700" loading="lazy">
+            <button type="button" class="sl-zoom" data-full="screenshots/loonatic_iphone_help.png" aria-label="View full size: Loonatic Eclipse Planner Help on iPhone: a list of topics, from Toolbar buttons and Protect your eyes to Online Resources, Practice Run and Settings, with About last">
+              <img src="screenshots/loonatic_iphone_help.png" alt="Loonatic Eclipse Planner Help on iPhone: a list of topics, from Toolbar buttons and Protect your eyes to Online Resources, Practice Run and Settings, with About last" width="322" height="700" loading="lazy">
             </button>
-            <figcaption><b>iPhone</b>: Help, what the toolbar buttons do, with About below</figcaption>
+            <figcaption><b>iPhone</b>: Help, in topics</figcaption>
           </figure>
           <figure class="sl-slide" data-platform="ipad">
             <button type="button" class="sl-zoom" data-full="screenshots/loonatic_ipad_landscape.png" aria-label="View full size: Loonatic Eclipse Planner on iPad in landscape, counting down to the 2 August 2027 total solar eclipse from Cadiz, Spain">
-              <img src="screenshots/loonatic_ipad_landscape.png" alt="Loonatic Eclipse Planner on iPad in landscape, counting down to the 2 August 2027 total solar eclipse from Cadiz, Spain" width="700" height="486" loading="lazy">
+              <img src="screenshots/loonatic_ipad_landscape.png" alt="Loonatic Eclipse Planner on iPad in landscape, counting down to the 2 August 2027 total solar eclipse from Cadiz, Spain" width="482" height="700" loading="lazy">
             </button>
             <figcaption><b>iPad</b>: the countdown for C&aacute;diz, Spain (landscape)</figcaption>
           </figure>
@@ -369,29 +392,11 @@
             </button>
             <figcaption><b>iPad</b>: the eclipse simulation beside the page, partial phase</figcaption>
           </figure>
-          <figure class="sl-slide" data-platform="mac">
-            <button type="button" class="sl-zoom" data-full="screenshots/loonatic_mac_ortho.png" aria-label="View full size: Loonatic Eclipse Planner map window showing NASA&#x27;s orthographic map of the 2 August 2027 total solar eclipse path">
-              <img src="screenshots/loonatic_mac_ortho.png" alt="Loonatic Eclipse Planner map window showing NASA&#x27;s orthographic map of the 2 August 2027 total solar eclipse path" width="541" height="700" loading="lazy">
-            </button>
-            <figcaption><b>Mac</b>: NASA's orthographic map of the eclipse path, in its own window</figcaption>
-          </figure>
           <figure class="sl-slide" data-platform="ipad">
             <button type="button" class="sl-zoom" data-full="screenshots/loonatic_ipad_portrait.png" aria-label="View full size: Loonatic Eclipse Planner on iPad in portrait, counting down to the 2 August 2027 total solar eclipse from Cadiz, Spain">
-              <img src="screenshots/loonatic_ipad_portrait.png" alt="Loonatic Eclipse Planner on iPad in portrait, counting down to the 2 August 2027 total solar eclipse from Cadiz, Spain" width="486" height="700" loading="lazy">
+              <img src="screenshots/loonatic_ipad_portrait.png" alt="Loonatic Eclipse Planner on iPad in portrait, counting down to the 2 August 2027 total solar eclipse from Cadiz, Spain" width="482" height="700" loading="lazy">
             </button>
             <figcaption><b>iPad</b>: the countdown for C&aacute;diz, Spain (portrait)</figcaption>
-          </figure>
-          <figure class="sl-slide" data-platform="iphone">
-            <button type="button" class="sl-zoom" data-full="screenshots/loonatic_iphone_ortho.png" aria-label="View full size: Loonatic Eclipse Planner on iPhone showing NASA&#x27;s orthographic map of the 2 August 2027 eclipse path">
-              <img src="screenshots/loonatic_iphone_ortho.png" alt="Loonatic Eclipse Planner on iPhone showing NASA&#x27;s orthographic map of the 2 August 2027 eclipse path" width="322" height="700" loading="lazy">
-            </button>
-            <figcaption><b>iPhone</b>: NASA's orthographic map of the eclipse path</figcaption>
-          </figure>
-          <figure class="sl-slide" data-platform="ipad">
-            <button type="button" class="sl-zoom" data-full="screenshots/loonatic_ipad_ortho.png" aria-label="View full size: Loonatic Eclipse Planner on iPad showing NASA&#x27;s orthographic map of the 2 August 2027 eclipse path">
-              <img src="screenshots/loonatic_ipad_ortho.png" alt="Loonatic Eclipse Planner on iPad showing NASA&#x27;s orthographic map of the 2 August 2027 eclipse path" width="700" height="482" loading="lazy">
-            </button>
-            <figcaption><b>iPad</b>: NASA's orthographic map of the eclipse path</figcaption>
           </figure>
           <figure class="sl-slide" data-platform="mac">
             <button type="button" class="sl-zoom" data-full="screenshots/loonatic_mac_location.png" aria-label="View full size: Loonatic Eclipse Planner Observing Location sheet with Find by name, Recent Locations, decimal or DMS coordinates and elevation for Cadiz">
@@ -400,14 +405,20 @@
             <figcaption><b>Mac</b>: setting the observing location</figcaption>
           </figure>
           <figure class="sl-slide" data-platform="iphone">
-            <button type="button" class="sl-zoom" data-full="screenshots/loonatic_iphone_settings.png" aria-label="View full size: Loonatic Eclipse Planner Settings on iPhone: language, then Alerts and Warnings (Alerts, Visual and Spoken Warnings, Keep Screen On), then Timers">
-              <img src="screenshots/loonatic_iphone_settings.png" alt="Loonatic Eclipse Planner Settings on iPhone: language, then Alerts and Warnings (Alerts, Visual and Spoken Warnings, Keep Screen On), then Timers" width="322" height="700" loading="lazy">
+            <button type="button" class="sl-zoom" data-full="screenshots/loonatic_iphone_settings.png" aria-label="View full size: Loonatic Eclipse Planner Settings on iPhone: a list of four groups, Alerts and Warnings, Timers, Maps and Practice Run">
+              <img src="screenshots/loonatic_iphone_settings.png" alt="Loonatic Eclipse Planner Settings on iPhone: a list of four groups, Alerts and Warnings, Timers, Maps and Practice Run" width="322" height="700" loading="lazy">
             </button>
             <figcaption><b>iPhone</b>: Settings, by topic</figcaption>
           </figure>
+          <figure class="sl-slide" data-platform="iphone">
+            <button type="button" class="sl-zoom" data-full="screenshots/loonatic_iphone_settings_alerts.png" aria-label="View full size: The Alerts and Warnings page of Loonatic Eclipse Planner Settings on iPhone: Alerts, Visual and Spoken Warnings and Keep Screen On, each with a note on what it does">
+              <img src="screenshots/loonatic_iphone_settings_alerts.png" alt="The Alerts and Warnings page of Loonatic Eclipse Planner Settings on iPhone: Alerts, Visual and Spoken Warnings and Keep Screen On, each with a note on what it does" width="322" height="700" loading="lazy">
+            </button>
+            <figcaption><b>iPhone</b>: one of the Settings groups, Alerts and Warnings</figcaption>
+          </figure>
           <figure class="sl-slide" data-platform="mac">
-            <button type="button" class="sl-zoom" data-full="screenshots/loonatic_mac_settings.png" aria-label="View full size: Loonatic Eclipse Planner Settings on the Mac, Alerts and Warnings tab: language (Automatic, English, Español), Alerts, Spoken Warnings and Keep Mac Awake, with tabs for Timers, Maps and Practice Run">
-              <img src="screenshots/loonatic_mac_settings.png" alt="Loonatic Eclipse Planner Settings on the Mac, Alerts and Warnings tab: language (Automatic, English, Español), Alerts, Spoken Warnings and Keep Mac Awake, with tabs for Timers, Maps and Practice Run" width="480" height="500" loading="lazy">
+            <button type="button" class="sl-zoom" data-full="screenshots/loonatic_mac_settings.png" aria-label="View full size: Loonatic Eclipse Planner Settings on the Mac, Alerts and Warnings tab: Alerts, Spoken Warnings and Keep Mac Awake, with tabs for Timers, Maps and Practice Run">
+              <img src="screenshots/loonatic_mac_settings.png" alt="Loonatic Eclipse Planner Settings on the Mac, Alerts and Warnings tab: Alerts, Spoken Warnings and Keep Mac Awake, with tabs for Timers, Maps and Practice Run" width="480" height="403" loading="lazy">
             </button>
             <figcaption><b>Mac</b>: Settings, by topic</figcaption>
           </figure>
@@ -445,16 +456,14 @@
 
       <h2 id="versions">Version History</h2>
       <dl class="sl-versions">
-        <dt>1.42 (build 98), 29 December 2026</dt>
+        <dt>1.43, 1 January 2027</dt>
         <dd><ul>
-          <li>Tweaked coronal color when there is no atmospheric extinction.</li>
+          <li>A new EclipseWise Data button opens Fred Espenak&rsquo;s EclipseWise page for the eclipse.</li>
+          <li>Help is much more detailed and organized into topics, with tips that point out features as you go.</li>
+          <li>Directions can open Google Maps instead of Apple Maps, chosen in Settings.</li>
+          <li>Accessibility: darker gray text, stronger colors with Increase Contrast, larger tap areas on iPhone and iPad, and clearer VoiceOver.</li>
         </ul></dd>
-        <dt>1.41 (build 97), 29 December 2026</dt>
-        <dd><ul>
-          <li>Fixed Spanish strings to be consistent with Castilian Spanish conventions.</li>
-          <li>Updated the in-app privacy summary to match the revised privacy policy.</li>
-        </ul></dd>
-        <dt>1.40 (build 96), 29 December 2026</dt>
+        <dt>1.40, 29 December 2026</dt>
         <dd><ul>
           <li>A track map of each eclipse on Apple's maps, with the center line, lines of equal duration and the share of the Sun covered. Click or tap a place to see its eclipse.</li>
           <li>Historical cloud cover on the map and the main page, for eclipses through 2031.</li>
@@ -466,99 +475,34 @@
           <li>The place name is a menu, with the compared places and recents.</li>
           <li>Settings are grouped by topic.</li>
         </ul></dd>
-        <dt>1.33 (build 78), 22 December 2026</dt>
-        <dd><ul>
-          <li>Spanish and VoiceOver wording fixes.</li>
-          <li>VoiceOver now reads the correct number of hours when a countdown spans a daylight saving change.</li>
-          <li>Giving credit where it is due, revisions to and expansion of the acknowledgements.</li>
-        </ul></dd>
-        <dt>1.32 (build 75), 20 December 2026</dt>
+        <dt>1.32, 20 December 2026</dt>
         <dd><ul>
           <li>iPhone and iPad: within 3 hours of an eclipse you can see, opening the app starts a Live Activity, a countdown on the Lock Screen and in the Dynamic Island.</li>
+          <li>Mac: notifications before the eclipse, and an option to keep the Mac awake around it.</li>
         </ul></dd>
-      </dl>
-      <details class="sl-faq">
-        <summary>Earlier Versions</summary>
-      <dl class="sl-versions">
-        <dt>1.32 (build 73), 20 December 2026</dt>
+        <dt>1.30, 15 December 2026</dt>
         <dd><ul>
-          <li>iPhone: Landscape orientation now uses two columns instead of one.</li>
-          <li>iPhone and iPad: at large text sizes, the location fields, the simulation, the Recents list and the Settings notes now fit and stay readable.</li>
-          <li>iPhone and iPad: Clear All in Recents asks in an alert that always shows Cancel.</li>
-        </ul></dd>
-        <dt>1.31 (build 67), 20 December 2026</dt>
-        <dd><ul>
-          <li>Check for Updates uses a new server and can download the new version to your Downloads folder.</li>
-          <li>With Reduce Motion on, animations are calmer and the Animated Map waits for you to press Play.</li>
-          <li>VoiceOver reads each countdown as a single item.</li>
-          <li>Added links to Eclipsophile and Wikipedia pages when available.</li>
-          <li>Passed countdowns fade, and the next one is marked in amber.</li>
-          <li>The Live preview animates more smoothly.</li>
-          <li>A long place name wraps beside the date and time in the simulation.</li>
-          <li>Mac: notifications before the eclipse, an option to keep the Mac awake around the eclipse, and Practice Run in the Help menu.</li>
-          <li>iPhone: longer vibrations at 1 minute and 30 seconds.</li>
-        </ul></dd>
-        <dt>1.30 (build 58), 15 December 2026</dt>
-        <dd><ul>
-          <li>Added eclipse simulation and verified accuracy of diamond ring predictions against April 2024 and August 2026 total eclipse images I took.</li>
-          <li>Updated greatest eclipse image to include sky location and more realistic appearing corona and atmospheric reddening.</li>
-          <li>The eclipse selection menu shows how much of each eclipse can be seen from your location.</li>
-          <li>Help explains the eclipse simulation and the Live view.</li>
-          <li>In Spanish, numbers use a decimal comma.</li>
+          <li>Added the eclipse simulation, with its diamond ring checked against my photos of the April 2024 and August 2026 total eclipses.</li>
           <li>A practice run replays the 12 August 2026 total eclipse from Praia da Barda, Spain, to try the countdowns, warnings and alerts.</li>
           <li>iPhone: vibrations count down to the start and end of totality or annularity.</li>
-          <li>iPhone and iPad: text follows your text size setting, and on iPhone the timers come before the maps.</li>
-          <li>iPhone and iPad: countdowns keep counting while you scroll.</li>
         </ul></dd>
-        <dt>1.20 (build 46), 13 December 2026</dt>
+        <dt>1.13, 9 December 2026</dt>
         <dd><ul>
-          <li>Added links to existing privacy policy.</li>
-          <li>Revamping the pre-eclipse notifications to be more robust on iPhone and iPad.</li>
+          <li>The countdown&rsquo;s clock is checked against time servers.</li>
+          <li>Copy Contact Times copies an eclipse&rsquo;s contact times for your location as text.</li>
         </ul></dd>
-        <dt>1.13 (build 45), 9 December 2026</dt>
+        <dt>1.1, 28 November 2026</dt>
         <dd><ul>
-          <li>Added checking of time servers to ensure accuracy of clock for countdown</li>
-          <li>Added 'Copy Contact Times' to copy an eclipse's contact times for your location as text (Edit menu or right-click on a Mac, long press on iPhone and iPad).</li>
-          <li>macOS: Added 'Check Clock Now' menu item and clock is also checked when Mac wakes (if it was set to check on app launch).</li>
+          <li>Redesigned, with the Moon and Sun drawn to scale and oriented as seen from your location.</li>
         </ul></dd>
-        <dt>1.12 (build 40), 5 December 2026</dt>
+        <dt>1.0, 22 November 2026</dt>
         <dd><ul>
-          <li>A short splash screen with the Sidereal Loons logo greets you the first time you open a new version</li>
-          <li>Spoken warnings can now be heard even with your iPhone in silent mode</li>
-          <li>Mac: In a small window, all the timers now stay on screen</li>
-          <li>Mac: if you close the window, you can bring it back with File &gt; New Window</li>
-          <li>Mac: the location buttons and the light or dark choice are now in the menu bar too, and the Settings gear has left the toolbar (Settings lives in the app menu, where Mac users expect it)</li>
-          <li>iPhone and iPad: Done, Cancel and Save have moved to the top of the Settings and location screens</li>
-          <li>iPhone and iPad: the countdown timers now grow to make the most of the width they have</li>
-          <li>iPad: the back button over a map has moved to the upper left, where you'd look for it</li>
+          <li>First public release for the Mac.</li>
         </ul></dd>
-        <dt>1.11 (build 36), 29 November 2026</dt>
-        <dd><ul>
-          <li>Visual refresh so not as harsh in light mode</li>
-          <li>Fixed the app icon to comply with modern macOS expectations</li>
-          <li>Added more data sources to the acknowledgements</li>
-        </ul></dd>
-        <dt>1.1 (build 32), 28 November 2026</dt>
-        <dd><ul>
-          <li>Renamed from Eclipse Timer to Loonatic Eclipse Timer</li>
-          <li>Redesign to include Moon and Sun drawn to scale, oriented as seen from the location</li>
-          <li>Clearer display of the maximum eclipse properties and duration</li>
-          <li>New Help window explaining the toolbar buttons (Help menu on the Mac, info button on iPhone and iPad)</li>
-          <li>Fixed a rare edge case for eclipses just below the horizon</li>
-          <li>In a wide Mac window, the countdown moves to a column of its own and grows to fit</li>
-          <li>A back button closes a map shown beside the countdown on iPad</li>
-          <li>Place names are no longer autocorrected as you type</li>
-          <li>VoiceOver says where the Moon is against the Sun in the picture</li>
-          <li>Futureproofing location lookup</li>
-          <li>iPad and an unfolded iPhone Duo: the countdown fills the right side of the screen</li>
-        </ul></dd>
-        <dt>1.0 (build 23), 22 November 2026</dt>
-        <dd><ul><li>First public release for the Mac</li></ul></dd>
       </dl>
-      </details>
 
       <div class="footer">
-        &copy; 2026 Juan Cabanela for Sidereal Loons<br /><br />
+        &copy; 2026–2027 Juan Cabanela for Sidereal Loons<br /><br />
         <em><script src="../layout/juan-email.js"></script><noscript>siderealloons@<span class="sl-decoy" aria-hidden="true">lists.</span>gmail.com</noscript></em><br /><br />
         This site is built using <a href="https://purecss.io">Pure v3.0.0</a>.
       </div>

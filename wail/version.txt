@@ -1,6 +1,6 @@
 # Latest published version of Wail, read by its Help > Check for Updates.
 # Written by the website's build script from releases.py. Change it only when the download changes.
 version: 1.01
-build: 19
-download: https://siderealloons.com/downloads/Wail-1.01-build19.dmg
-sha256: 760a9cd8a5bc10f3497831a27cb6f3b790fb0a9e82bdaeac40f2199cc275084a
+build: 32
+download: https://siderealloons.com/downloads/Wail-1.01-build32.dmg
+sha256: 2c1509999b71077291eb08d3ebaf2bab66ce369a56798ba9c31e2c9acd6fa6b3

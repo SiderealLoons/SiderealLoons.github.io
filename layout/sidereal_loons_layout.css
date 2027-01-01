@@ -75,9 +75,11 @@ a:visited {
 }
 
 /* ---- Top menu bar -----------------------------------------------------------
-   A horizontal Pure CSS menu: the Sidereal Loons wordmark on the left, the three
-   apps on the right. With only four links total, it wraps to a centered, stacked
-   list on narrow screens instead of needing a hamburger toggle. */
+   A horizontal Pure CSS menu: the Sidereal Loons wordmark on the left, then the
+   apps and the privacy policy. On narrow screens the links fold behind a Menu
+   button at the top right (sidereal_loons.js sets html.sl-js and toggles
+   #menu.sl-menu-open). Without JavaScript the button is hidden and the links
+   show as a stacked list. */
 
 #menu {
   background: #1A1A1A;
@@ -108,6 +110,36 @@ a:visited {
   text-decoration: none;
 }
 
+#menu .sl-menu-bar {
+  display: inline-flex;
+  align-items: center;
+}
+
+/* Shown only on narrow screens with JavaScript (below). */
+#menu .sl-menu-toggle {
+  display: none;
+  margin-left: auto;
+  min-height: 36px;
+  padding: 0.3em 0.8em;
+  border: 1px solid #777;
+  border-radius: 6px;
+  background: transparent;
+  color: #eee;
+  font: inherit;
+  cursor: pointer;
+}
+
+#menu .sl-menu-toggle:hover,
+#menu .sl-menu-toggle:focus {
+  background: #333;
+  color: #fff;
+}
+
+#menu .sl-menu-toggle-icon {
+  font-size: 1.15em;
+  line-height: 1;
+}
+
 #menu .sl-menu-logo {
   display: inline-block;
   vertical-align: middle;
@@ -126,19 +158,36 @@ a:visited {
   color: #fff;
 }
 
-@media (max-width: 42em) {
+@media (max-width: 48em) {
   #menu .pure-menu-horizontal {
     white-space: normal;
-    text-align: center;
   }
 
-  #menu .pure-menu-heading,
+  #menu .sl-menu-bar {
+    display: flex;
+  }
+
   #menu .pure-menu-list,
   #menu .pure-menu-item {
     display: block;
   }
 
-  #menu .pure-menu-heading {
-    justify-content: center;
+  #menu .pure-menu-link {
+    padding: 0.7em 0.8em;
+    border-top: 1px solid #333;
+  }
+
+  .sl-js #menu .sl-menu-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4em;
+  }
+
+  .sl-js #menu .pure-menu-list {
+    display: none;
+  }
+
+  .sl-js #menu.sl-menu-open .pure-menu-list {
+    display: block;
   }
 }

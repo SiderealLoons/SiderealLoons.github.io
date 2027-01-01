@@ -18,16 +18,20 @@
   <div id="layout">
     <div id="menu">
       <div class="pure-menu pure-menu-horizontal">
-        <a href="../index.html" class="pure-menu-heading">
-          <img src="../images/sidereal_loons_logo.svg" alt="" class="sl-menu-logo" width="28" height="28">
-          Sidereal Loons
-        </a>
-        <ul class="pure-menu-list">
+        <div class="sl-menu-bar">
+          <a href="../index.html" class="pure-menu-heading">
+            <img src="../images/sidereal_loons_logo.svg" alt="" class="sl-menu-logo" width="28" height="28">
+            Sidereal Loons
+          </a>
+          <button type="button" class="sl-menu-toggle" aria-expanded="false" aria-controls="sl-menu-list"><span
+            class="sl-menu-toggle-icon" aria-hidden="true">&#9776;</span> Menu</button>
+        </div>
+        <ul class="pure-menu-list" id="sl-menu-list">
           <li class="pure-menu-item sl-current"><a href="../clear_sky_monitor/index.html" class="pure-menu-link" aria-current="page">Clear Sky Monitor</a></li>
-          <li class="pure-menu-item sl-menu-langs"><a href="../loonatic/index.html" class="pure-menu-link sl-menu-name">Loonatic Eclipse Planner</a><span class="sl-menu-switch">(<a href="../loonatic/index.html" lang="en" hreflang="en" aria-label="Loonatic Eclipse Planner, English">EN</a> / <a href="../loonatic/es/index.html" lang="es" hreflang="es" aria-label="Loonatic Eclipse Planner, espa&ntilde;ol">ES</a>)</span></li>
+          <li class="pure-menu-item"><a href="../loonatic/index.html" class="pure-menu-link" data-href-en="../loonatic/index.html" data-href-es="../loonatic/es/index.html">Loonatic Eclipse Planner</a></li>
           <li class="pure-menu-item"><a href="../sidereal_clock/index.html" class="pure-menu-link">Sidereal Clock</a></li>
           <li class="pure-menu-item"><a href="../wail/index.html" class="pure-menu-link">Wail</a></li>
-          <li class="pure-menu-item sl-menu-langs"><a href="../privacy.html" class="pure-menu-link sl-menu-name">Privacy Policy</a><span class="sl-menu-switch">(<a href="../privacy.html" lang="en" hreflang="en" aria-label="Privacy Policy, English">EN</a> / <a href="../privacy_es.html" lang="es" hreflang="es" aria-label="Pol&iacute;tica de privacidad, espa&ntilde;ol">ES</a>)</span></li>
+          <li class="pure-menu-item"><a href="../privacy.html" class="pure-menu-link" data-href-en="../privacy.html" data-href-es="../privacy_es.html">Privacy Policy</a></li>
         </ul>
       </div>
     </div>
@@ -46,10 +50,13 @@
       below.</p>
 
       <div class="sl-download" id="download">
-        <p><a class="sl-button" href="../downloads/ClearSkyMonitor-2.13-build38.dmg">Download Clear Sky Monitor 2.13 for Mac</a></p>
-        <p class="sl-meta">Version 2.13 (build 38) &middot; Disk image (DMG), 2.5 MB &middot;
+        <p class="sl-download-title">Get Clear Sky Monitor</p>
+        <p class="sl-store-soon"><span>Coming Soon to the App Store <span class="sl-soon-aside">(Hopefully)</span></span></p>
+        <p class="sl-download-or">Download the Mac version from this site</p>
+        <p><a class="sl-button" href="../downloads/ClearSkyMonitor-2.14-build42.dmg">Download Clear Sky Monitor 2.14 for Mac</a></p>
+        <p class="sl-meta">Version 2.14 (build 42) &middot; Disk image (DMG), 2.6 MB &middot;
         macOS 14 Sonoma or later &middot; Universal (Apple silicon and Intel)</p>
-        <p class="sl-meta">SHA-256: <code>c9aa3e1faa55aca6818c93ffcb301bd860e62ae44bb1399697c152e7a2a16c76</code></p>
+        <p class="sl-meta">SHA-256: <code>4dc3c152a447400e03128eaf3dcede8b5c952a5749fcee3ffc487369d1005246</code></p>
         <p class="sl-meta">Open the image and drag the app onto Applications. Then drag the disk image to the Trash to eject it; the app stays in Applications.</p>
       </div>
 
@@ -57,7 +64,7 @@
         <li>No ads</li><li>No tracking</li>
       </ul>
 
-      <img class="sl-shot" src="screenshots/csm_chart.png" alt="Clear Sky Monitor window showing the Clear Sky Chart for the Paul P. Feder Observatory, Minnesota" width="900" height="249" loading="lazy">
+      <img class="sl-shot" src="screenshots/csm_chart.png" alt="Clear Sky Monitor window showing the Clear Sky Chart for the Paul P. Feder Observatory, Minnesota" width="900" height="268" loading="lazy">
       <p class="sl-caption">The Paul P. Feder Observatory, Minnesota State University Moorhead's observatory near
       Glyndon, Minnesota.</p>
 
@@ -84,8 +91,9 @@
       <h2 id="desktop">2. Keep It on Your Desktop</h2>
       <p>Keep the chart in a window, or put the extra-large widget on your desktop so the forecast is there
       whenever you glance at it. It refreshes itself every 24 hours, or every 12 if you choose, and whenever you
-      press Reload. If a refresh fails, the last chart stays up.</p>
-      <img class="sl-shot" src="screenshots/csm_widget_desktop.png" alt="The Clear Sky Monitor desktop widget, in muted colors with the night sky showing through, with the Clear Sky Chart and color key for the Paul P. Feder Observatory" width="816" height="456" loading="lazy">
+      press Reload. The time of the last update is shown under the site name. If a refresh fails, the last chart
+      stays up.</p>
+      <img class="sl-shot" src="screenshots/csm_widget_desktop.png" alt="The Clear Sky Monitor desktop widget, in muted colors with the night sky showing through, with the Clear Sky Chart and Chart Key for the Paul P. Feder Observatory" width="816" height="456" loading="lazy">
       <p class="sl-caption">When another app is in front, macOS shows the widget muted and see-through.</p>
 
       <h2 id="tonight">3. Decide Whether to Observe Tonight</h2>
@@ -93,9 +101,10 @@
       and temperature, one square per hour. In the Sky rows, look for a column of dark blue blocks: dark blue is
       clear, and black in the Darkness row is a dark sky. The Clear Sky Chart site explains
       <a href="https://www.cleardarksky.com/c/Ottawakey.html">how to read a chart</a> in full.</p>
-      <p>Show the color key under the chart when you need it, in Fahrenheit or Celsius. To share the forecast,
-      copy the chart as a picture, with or without the key.</p>
-      <img class="sl-shot" src="screenshots/csm_chart_key.png" alt="Clear Sky Monitor window with the chart color key shown below the Paul P. Feder Observatory chart" width="900" height="399" loading="lazy">
+      <p>Show the Chart Key under the chart when you need it, in the units of the site's country, or always
+      imperial or metric. Details opens the site's own page on cleardarksky.com. To share the forecast, copy the
+      chart as a picture, with or without the key.</p>
+      <img class="sl-shot" src="screenshots/csm_chart_key.png" alt="Clear Sky Monitor window with the Chart Key shown below the Paul P. Feder Observatory chart" width="900" height="416" loading="lazy">
 
       <h2 id="credits">Credits and Permission</h2>
       <p>The Clear Sky Chart was created by the late <strong>Attilla Danko</strong>, and the app is
@@ -135,48 +144,36 @@
 
       <h2 id="versions">Version History</h2>
       <dl class="sl-versions">
-        <dt>2.13 (build 38), 29 December 2026</dt>
+        <dt>2.14, 30 December 2026</dt>
         <dd><ul>
-          <li>Updated the in-app privacy summary to match the revised privacy policy.</li>
+          <li>Help is organized in topics, with tips.</li>
+          <li>The Chart Key is easier to read.</li>
+          <li>The buttons in the Recents window have clearer names for VoiceOver.</li>
         </ul></dd>
-        <dt>2.12 (build 37), 29 December 2026</dt>
+        <dt>2.12, 29 December 2026</dt>
         <dd><ul>
-          <li>The site list matches the Clear Sky Chart site as of 29 December 2026: 5 new charts, 2 removed, and 29 renamed.</li>
+          <li>The site list matches the Clear Sky Chart site as of 29 December 2026.</li>
         </ul></dd>
-        <dt>2.11 (build 36), 22 December 2026</dt>
+        <dt>2.10, 20 December 2026</dt>
         <dd><ul>
-          <li>VoiceOver speaks the app's language.</li>
-          <li>Spanish wording fixes in the time check.</li>
-          <li>Mac: Return now closes the 'Location unavailable' message.</li>
+          <li>Recently downloaded charts are kept for up to a day after you quit, so they aren&rsquo;t downloaded again until due.</li>
         </ul></dd>
-        <dt>2.10 (build 34), 20 December 2026</dt>
+        <dt>2.01, 9 December 2026</dt>
         <dd><ul>
-          <li>Recently downloaded charts are kept for up to a day after you quit, so they aren't downloaded again until due.</li>
-          <li>Fixed a chart that could stay on 'Loading chart' in a new window.</li>
-          <li>Check for Updates uses a new server and can download the new version to your Downloads folder.</li>
-          <li>Final tweaks before submission to App Store including adding links to existing privacy policy.</li>
+          <li>Copy Chart and Copy Chart with Key copy the chart as a picture, with or without the color key.</li>
         </ul></dd>
-      </dl>
-      <details class="sl-faq">
-        <summary>Earlier Versions</summary>
-      <dl class="sl-versions">
-        <dt>2.01 (build 27), 9 December 2026</dt>
+        <dt>2.01, December 2026</dt>
         <dd><ul>
-          <li>Added 'Copy Chart' and 'Copy Chart with Key' to copy the chart as a picture, with or without the color key (Edit menu or right-click).</li>
-        </ul></dd>
-        <dt>2.01 (build 26), December 2026</dt>
-        <dd><ul>
-          <li>A new native app and desktop widget for current macOS, replacing the old Dashboard widget</li>
-          <li>Caching made more robust to avoid needlessly hitting the Clear Sky Chart website</li>
-          <li>Menus tidied up to feel more at home on the Mac</li>
+          <li>A new native app and desktop widget for current macOS, replacing the old Dashboard widget.</li>
         </ul></dd>
         <dt>1.0 (2008) to 1.6 (2017)</dt>
-        <dd><ul><li>The original "Clear Sky Clock," a Mac OS X Dashboard widget (no longer available, ran on macOS 10.4 to 10.14)</li></ul></dd>
+        <dd><ul>
+          <li>The original "Clear Sky Clock," a Mac OS X Dashboard widget (no longer available, ran on macOS 10.4 to 10.14)</li>
+        </ul></dd>
       </dl>
-      </details>
 
       <div class="footer">
-        &copy; 2026 Juan Cabanela for Sidereal Loons<br /><br />
+        &copy; 2026–2027 Juan Cabanela for Sidereal Loons<br /><br />
         <em><script src="../layout/juan-email.js"></script><noscript>siderealloons@<span class="sl-decoy" aria-hidden="true">lists.</span>gmail.com</noscript></em><br /><br />
         This site is built using <a href="https://purecss.io">Pure v3.0.0</a>.
       </div>

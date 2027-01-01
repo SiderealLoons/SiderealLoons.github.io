@@ -21,21 +21,26 @@
   <div id="layout">
     <div id="menu">
       <div class="pure-menu pure-menu-horizontal">
-        <a href="index.html" class="pure-menu-heading">
-          <img src="images/sidereal_loons_logo.svg" alt="" class="sl-menu-logo" width="28" height="28">
-          Sidereal Loons
-        </a>
-        <ul class="pure-menu-list">
+        <div class="sl-menu-bar">
+          <a href="index.html" class="pure-menu-heading">
+            <img src="images/sidereal_loons_logo.svg" alt="" class="sl-menu-logo" width="28" height="28">
+            Sidereal Loons
+          </a>
+          <button type="button" class="sl-menu-toggle" aria-expanded="false" aria-controls="sl-menu-list"><span
+            class="sl-menu-toggle-icon" aria-hidden="true">&#9776;</span> Menu</button>
+        </div>
+        <ul class="pure-menu-list" id="sl-menu-list">
           <li class="pure-menu-item"><a href="clear_sky_monitor/index.html" class="pure-menu-link">Clear Sky Monitor</a></li>
-          <li class="pure-menu-item sl-menu-langs"><a href="loonatic/index.html" class="pure-menu-link sl-menu-name">Loonatic Eclipse Planner</a><span class="sl-menu-switch">(<a href="loonatic/index.html" lang="en" hreflang="en" aria-label="Loonatic Eclipse Planner, English">EN</a> / <a href="loonatic/es/index.html" lang="es" hreflang="es" aria-label="Loonatic Eclipse Planner, espa&ntilde;ol">ES</a>)</span></li>
+          <li class="pure-menu-item"><a href="loonatic/index.html" class="pure-menu-link" data-href-en="loonatic/index.html" data-href-es="loonatic/es/index.html">Loonatic Eclipse Planner</a></li>
           <li class="pure-menu-item"><a href="sidereal_clock/index.html" class="pure-menu-link">Sidereal Clock</a></li>
           <li class="pure-menu-item"><a href="wail/index.html" class="pure-menu-link">Wail</a></li>
-          <li class="pure-menu-item sl-current sl-menu-langs"><a href="privacy.html" class="pure-menu-link sl-menu-name" aria-current="page">Privacy Policy</a><span class="sl-menu-switch">(<a href="privacy.html" lang="en" hreflang="en" aria-label="Privacy Policy, English" aria-current="page">EN</a> / <a href="privacy_es.html" lang="es" hreflang="es" aria-label="Pol&iacute;tica de privacidad, espa&ntilde;ol">ES</a>)</span></li>
+          <li class="pure-menu-item sl-current"><a href="privacy.html" class="pure-menu-link" data-href-en="privacy.html" data-href-es="privacy_es.html" aria-current="page">Privacy Policy</a></li>
         </ul>
       </div>
     </div>
 
     <div id="main" class="sl-main" tabindex="-1">
+      <nav class="sl-lang-switch" aria-label="Language"><a href="privacy.html" lang="en" hreflang="en" data-lang="en" aria-current="page">English</a> <span aria-hidden="true">|</span> <a href="privacy_es.html" lang="es" hreflang="es" data-lang="es">Espa&ntilde;ol</a></nav>
       <div class="sl-header">
         <h1>Sidereal Loons Privacy Policy</h1>
       </div>
@@ -43,8 +48,16 @@
       <p><strong>Short version:</strong> The apps send me no personal data. This website&rsquo;s host sees visitors&rsquo;
       IP addresses, and if you email me, I have your email. The apps have no accounts, ads, analytics, crash reporting or
       tracking. Some features send information to other services, listed below.</p>
+      <p>Jump to: <a href="#all">All the Apps</a> &middot;
+        <a href="#clear_sky_monitor">Clear Sky Monitor</a> &middot;
+        <a href="#loonatic">Loonatic Eclipse Planner</a> &middot;
+        <a href="#sidereal_clock">Sidereal Clock</a> &middot;
+        <a href="#wail">Wail</a></p>
 
-      <h2 id="links">What Reaches Me</h2>
+      <h2 id="all">All the Apps</h2>
+      <p class="sl-heading-icons"><img class="sl-heading-icon" src="images/clear_sky_monitor_icon.png" alt="" width="40" height="40"><img class="sl-heading-icon" src="images/loonatic_icon.png" alt="" width="40" height="40"><img class="sl-heading-icon" src="images/sidereal_clock_icon.png" alt="" width="40" height="40"><img class="sl-heading-icon" src="images/wail_icon.png" alt="" width="40" height="40"></p>
+
+      <h3 id="links">What Reaches Me</h3>
       <p><strong>The apps send me nothing.</strong> They never check for updates on their own, because every copy
       would then contact my web page on a schedule, leaving a record of your IP address and when you used the
       app.</p>
@@ -58,25 +71,56 @@
       <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a>, and keeps those records according to its own policy. I run no
       analytics or logging of my own and have no access to GitHub&rsquo;s records, so I can&rsquo;t see your visits or
       update checks.</p>
+      <p>If you choose a language with the switch at the top of a page, or close the language suggestion, your browser
+      remembers it on your device. It is never sent to me or anyone else.</p>
 
-      <h2 id="app_store">App Store</h2>
+      <h3 id="app_store">App Store</h3>
       <p>Copies from the App Store come from Apple, which handles downloads and payment (Loonatic Eclipse Planner is
       paid, the other apps are free). Apple gives me totals of downloads and sales, not who got the app. See
       <a href="https://www.apple.com/legal/privacy/">Apple&rsquo;s privacy policy</a>.</p>
 
-      <h2>What Other Services Receive</h2>
-      <h3 id="clear_sky_monitor">Clear Sky Monitor</h3>
+      <h3>What Other Services Receive</h3>
+      <p>Your device&rsquo;s position comes from Apple&rsquo;s Location Services (on a Mac, usually from nearby
+      Wi-Fi networks). The time servers are time.apple.com, time.nist.gov and time.cloudflare.com (NTP, UDP port
+      123). Any service an app contacts sees your IP address, and each has its own privacy policy:
+      <a href="https://www.apple.com/legal/privacy/">Apple</a>,
+      <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>,
+      <a href="https://www.nist.gov/privacy-policy">NIST</a>,
+      <a href="https://www.nasa.gov/privacy/">NASA</a>,
+      <a href="https://www.eumetsat.int/privacy-policy">EUMETSAT</a>,
+      <a href="https://policies.google.com/privacy">Google</a>,
+      <a href="https://aws.amazon.com/privacy/">Amazon Web Services</a>,
+      <a href="https://open-elevation.com/privacy.html">Open-Elevation</a> and
+      <a href="https://www.cleardarksky.com/csk/admin.html#Privacy">Clear Sky Chart</a>. None of these requests
+      carries an account, device or advertising identifier. Most of these services, and this site&rsquo;s host, are
+      based in the United States, and your device contacts them directly.</p>
+
+      <h3>Data Stored on Your Device</h3>
+      <p>Your settings and saved places are kept in the app&rsquo;s own storage on your device. They are not synced
+      to iCloud or any server, and I cannot see them. On iPhone and iPad they are removed when you delete the app.
+      On a Mac, deleting the app can leave them behind in your Library folder.</p>
+      <p>To stop sharing your location with the app, turn off its location access in System Settings (Settings on
+      iPhone and iPad). You can still choose or type a place. The apps send me nothing about anyone, including children.</p>
+
+      <h2 id="clear_sky_monitor"><img class="sl-heading-icon" src="images/clear_sky_monitor_icon.png" alt="" width="40" height="40"> Clear Sky Monitor</h2>
+      <p><em>Effective 1 January 2027.</em></p>
+      <h3>What Other Services Receive</h3>
       <div class="sl-table-wrap">
         <table class="pure-table pure-table-horizontal sl-net">
           <thead><tr><th scope="col">Who Receives It</th><th scope="col">What Is Sent</th><th scope="col">When</th></tr></thead>
           <tbody>
             <tr><td>cleardarksky.com</td><td>Which chart you chose, which shows roughly the area you are interested in</td><td><span class="sl-tag sl-tag-auto">Automatic</span><br>When a window or widget needs a chart, then every 24 hours, or 12 if you choose.<br><span class="sl-tag sl-tag-ask">Only when you ask</span><br>Reload, or Try Again on a widget.</td></tr>
-            <tr><td>Apple (Location Services)</td><td>Nothing from the app: your position is used once, on your Mac, to find the nearest chart, and is not stored</td><td><span class="sl-tag sl-tag-ask">Only when you ask</span><br>When you press <em>Use My Location</em>.</td></tr>
+            <tr><td>Apple (Location Services)</td><td>What macOS sends to find your Mac&rsquo;s position. The app uses that position once, on your Mac, to find the nearest chart, and does not store it</td><td><span class="sl-tag sl-tag-ask">Only when you ask</span><br>When you press <em>Use My Location</em>.</td></tr>
           </tbody>
         </table>
       </div>
       <p>The <em>Details</em> link opens the chart&rsquo;s page on cleardarksky.com in your browser.</p>
-      <h3 id="loonatic">Loonatic Eclipse Planner</h3>
+      <h3>Data Stored on Your Device</h3>
+      <p>Clear Sky Monitor stores the site each window shows, your Recents, your default site and your settings, shared between the app and its widget through an app group on your Mac. The app also keeps recently downloaded charts there for up to a day.</p>
+
+      <h2 id="loonatic"><img class="sl-heading-icon" src="images/loonatic_icon.png" alt="" width="40" height="40"> Loonatic Eclipse Planner</h2>
+      <p><em>Effective 1 January 2027.</em></p>
+      <h3>What Other Services Receive</h3>
       <div class="sl-table-wrap">
         <table class="pure-table pure-table-horizontal sl-net">
           <thead><tr><th scope="col">Who Receives It</th><th scope="col">What Is Sent</th><th scope="col">When</th></tr></thead>
@@ -94,8 +138,13 @@
           </tbody>
         </table>
       </div>
-      <p>The <em>Interactive Eclipse Map</em>, <em>Eclipsophile Weather</em> and <em>Wikipedia Article</em> buttons open Xavier Jubier&rsquo;s site, Jay Anderson&rsquo;s Eclipsophile and Wikipedia in your browser, respectively. Those pages are reached only when you choose a button, and the app loads and keeps none of them. <em>Directions</em> opens Apple&rsquo;s Maps app with the coordinates of the location.</p>
-      <h3 id="sidereal_clock">Sidereal Clock</h3>
+      <p>The <em>Interactive Eclipse Map</em>, <em>EclipseWise Data</em>, <em>Eclipsophile Weather</em> and <em>Wikipedia Article</em> buttons open Xavier Jubier&rsquo;s site, Fred Espenak&rsquo;s EclipseWise, Jay Anderson&rsquo;s Eclipsophile and Wikipedia in your browser, respectively. Those pages are reached only when you choose a button, and the app loads and keeps none of them. The links on the <em>Protect your eyes</em> page of Help open the eclipse safety pages of the American Astronomical Society and NASA in your browser in the same way. <em>Directions</em> opens Apple&rsquo;s Maps app with the coordinates of the location. If you choose Google Maps in Settings, it opens Google Maps instead, in its app or in your browser, which sends those coordinates to Google.</p>
+      <h3>Data Stored on Your Device</h3>
+      <p>Loonatic Eclipse Planner stores your selected eclipse, your observing location and Recents, the places you compare for each eclipse, your settings, and the result of the last time check. It also keeps the eclipse maps, cloud forecasts and satellite pictures it has downloaded, until you empty the image cache in Settings. An eclipse you add to your calendar is kept by your calendar app.</p>
+
+      <h2 id="sidereal_clock"><img class="sl-heading-icon" src="images/sidereal_clock_icon.png" alt="" width="40" height="40"> Sidereal Clock</h2>
+      <p><em>Effective 1 January 2027.</em></p>
+      <h3>What Other Services Receive</h3>
       <div class="sl-table-wrap">
         <table class="pure-table pure-table-horizontal sl-net">
           <thead><tr><th scope="col">Who Receives It</th><th scope="col">What Is Sent</th><th scope="col">When</th></tr></thead>
@@ -106,37 +155,16 @@
           </tbody>
         </table>
       </div>
-      <h3 id="wail">Wail</h3>
-      <p>No other services. Wail&rsquo;s only requests are the update check and download described above, when you choose them.</p>
-      <p>Your device&rsquo;s position comes from Apple&rsquo;s Location Services (on a Mac, usually from nearby
-      Wi-Fi networks). The time servers are time.apple.com, time.nist.gov and time.cloudflare.com (NTP, UDP port
-      123). Any service an app contacts sees your IP address, and each has its own privacy policy:
-      <a href="https://www.apple.com/legal/privacy/">Apple</a>,
-      <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>,
-      <a href="https://www.nist.gov/privacy-policy">NIST</a>,
-      <a href="https://www.nasa.gov/privacy/">NASA</a>,
-      <a href="https://www.eumetsat.int/privacy-policy">EUMETSAT</a>,
-      <a href="https://policies.google.com/privacy">Google</a>,
-      <a href="https://aws.amazon.com/privacy/">Amazon Web Services</a>,
-      <a href="https://open-elevation.com/privacy.html">Open-Elevation</a> and
-      <a href="https://www.cleardarksky.com/csk/admin.html#Privacy">Clear Sky Chart</a>. None of these requests
-      carries an account, device or advertising identifier. Most of these services, and this site&rsquo;s host, are
-      based in the United States, and your device contacts them directly.</p>
+      <h3>Data Stored on Your Device</h3>
+      <p>Sidereal Clock stores your saved places (Recents), your default location and your settings.</p>
 
-      <h2>Data Stored on Your Device</h2>
-      <p>Your settings and saved places are kept in the app&rsquo;s own storage on your device. They are not synced
-      to iCloud or any server, and I cannot see them. On iPhone and iPad they are removed when you delete the app.
-      On a Mac, deleting the app can leave them behind in your Library folder.</p>
-      <p>To stop sharing your location, turn off location access for the app in System Settings (Settings on iPhone
-      and iPad). You can still choose or type a place. The apps send me nothing about anyone, including children.</p>
-      <h3>Clear Sky Monitor</h3>
-      <p><em>Effective 29 December 2026.</em> Clear Sky Monitor stores the site each window shows, your Recents, your default site and your settings, shared between the app and its widget through an app group on your Mac. The app also keeps recently downloaded charts there for up to a day.</p>
-      <h3>Loonatic Eclipse Planner</h3>
-      <p><em>Effective 29 December 2026.</em> Loonatic Eclipse Planner stores your selected eclipse, your observing location and Recents, the places you compare for each eclipse, your settings, and the result of the last time check. It also keeps the eclipse maps, cloud forecasts and satellite pictures it has downloaded, until you empty the image cache in Settings. An eclipse you add to your calendar is kept by your calendar app.</p>
-      <h3>Sidereal Clock</h3>
-      <p><em>Effective 29 December 2026.</em> Sidereal Clock stores your saved places (Recents), your default location and your settings.</p>
-      <h3>Wail</h3>
-      <p><em>Effective 29 December 2026.</em> Wail stores your settings and any exam in progress.</p>
+      <h2 id="wail"><img class="sl-heading-icon" src="images/wail_icon.png" alt="" width="40" height="40"> Wail</h2>
+      <p><em>Effective 1 January 2027.</em></p>
+      <h3>What Other Services Receive</h3>
+      <p>No other services. Wail&rsquo;s only requests are the update check and download described above, when you choose them.</p>
+      <h3>Data Stored on Your Device</h3>
+      <p>Wail stores your settings and any exam in progress.</p>
+
 
       <h2 id="rights">Your Rights</h2>
       <p>I rely on legitimate interest (GDPR Article 6(1)(f)) to keep this site running and secure, and to answer
@@ -150,14 +178,14 @@
       <a href="https://www.aepd.es/">Agencia Espa&ntilde;ola de Protecci&oacute;n de Datos</a>.</p>
 
       <h2>Who Is Responsible</h2>
-      <p>Juan Cabanela, Minnesota, USA, for Sidereal Loons, a personal project. Questions go to <em><script src="layout/juan-email.js"></script><noscript>siderealloons@<span class="sl-decoy" aria-hidden="true">lists.</span>gmail.com</noscript></em>.</p>
+      <p>Juan Cabanela, Minnesota, USA. Questions go to <em><script src="layout/juan-email.js"></script><noscript>siderealloons@<span class="sl-decoy" aria-hidden="true">lists.</span>gmail.com</noscript></em>.</p>
 
       <h2>Changes</h2>
       <p>A new version of this policy will be posted at this address, with a new effective date for the affected
       app.</p>
 
       <div class="footer">
-        &copy; 2026 Juan Cabanela for Sidereal Loons<br /><br />
+        &copy; 2026–2027 Juan Cabanela for Sidereal Loons<br /><br />
         <em><script src="layout/juan-email.js"></script><noscript>siderealloons@<span class="sl-decoy" aria-hidden="true">lists.</span>gmail.com</noscript></em><br /><br />
         This site is built using <a href="https://purecss.io">Pure v3.0.0</a>.
       </div>

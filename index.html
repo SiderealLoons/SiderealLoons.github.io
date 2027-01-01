@@ -18,16 +18,20 @@
   <div id="layout">
     <div id="menu">
       <div class="pure-menu pure-menu-horizontal">
-        <a href="index.html" class="pure-menu-heading sl-current" aria-current="page">
-          <img src="images/sidereal_loons_logo.svg" alt="" class="sl-menu-logo" width="28" height="28">
-          Sidereal Loons
-        </a>
-        <ul class="pure-menu-list">
+        <div class="sl-menu-bar">
+          <a href="index.html" class="pure-menu-heading sl-current" aria-current="page">
+            <img src="images/sidereal_loons_logo.svg" alt="" class="sl-menu-logo" width="28" height="28">
+            Sidereal Loons
+          </a>
+          <button type="button" class="sl-menu-toggle" aria-expanded="false" aria-controls="sl-menu-list"><span
+            class="sl-menu-toggle-icon" aria-hidden="true">&#9776;</span> Menu</button>
+        </div>
+        <ul class="pure-menu-list" id="sl-menu-list">
           <li class="pure-menu-item"><a href="clear_sky_monitor/index.html" class="pure-menu-link">Clear Sky Monitor</a></li>
-          <li class="pure-menu-item sl-menu-langs"><a href="loonatic/index.html" class="pure-menu-link sl-menu-name">Loonatic Eclipse Planner</a><span class="sl-menu-switch">(<a href="loonatic/index.html" lang="en" hreflang="en" aria-label="Loonatic Eclipse Planner, English">EN</a> / <a href="loonatic/es/index.html" lang="es" hreflang="es" aria-label="Loonatic Eclipse Planner, espa&ntilde;ol">ES</a>)</span></li>
+          <li class="pure-menu-item"><a href="loonatic/index.html" class="pure-menu-link" data-href-en="loonatic/index.html" data-href-es="loonatic/es/index.html">Loonatic Eclipse Planner</a></li>
           <li class="pure-menu-item"><a href="sidereal_clock/index.html" class="pure-menu-link">Sidereal Clock</a></li>
           <li class="pure-menu-item"><a href="wail/index.html" class="pure-menu-link">Wail</a></li>
-          <li class="pure-menu-item sl-menu-langs"><a href="privacy.html" class="pure-menu-link sl-menu-name">Privacy Policy</a><span class="sl-menu-switch">(<a href="privacy.html" lang="en" hreflang="en" aria-label="Privacy Policy, English">EN</a> / <a href="privacy_es.html" lang="es" hreflang="es" aria-label="Pol&iacute;tica de privacidad, espa&ntilde;ol">ES</a>)</span></li>
+          <li class="pure-menu-item"><a href="privacy.html" class="pure-menu-link" data-href-en="privacy.html" data-href-es="privacy_es.html">Privacy Policy</a></li>
         </ul>
       </div>
     </div>
@@ -53,6 +57,9 @@
       <p>I develop them in Swift, Apple's own programming language, so they are fully native Mac,
       iPhone and iPad apps. There is no bundled web browser or cross-platform runtime, which is why
       the downloads are only a few megabytes.</p>
+      <p>Because they are native apps, they work with the accessibility features built into your Mac, iPhone and
+      iPad: VoiceOver, Voice Control, larger text, Increase Contrast and Reduce Motion. I test each app with them
+      myself. If something doesn't work the way you use your device, please tell me.</p>
 
       <h2>The Apps</h2>
       <div class="sl-cards">
@@ -62,8 +69,8 @@
           <p><strong>Your Clear Sky Chart, on your desktop</strong></p>
           <p>Tonight's forecast in a window or widget, for about 6,200 observing sites.</p>
           <p class="sl-card-platforms">macOS 14 or later</p>
-          <p class="sl-card-platforms">Version 2.13 (build 38),<br>updated 29 December 2026</p>
-          <div class="sl-card-actions"><a class="sl-button" href="clear_sky_monitor/index.html#download">Download <span class="sl-nowrap">(2.5 MB)</span></a>
+          <p class="sl-card-platforms">Version 2.14 (build 42),<br>updated 30 December 2026</p>
+          <div class="sl-card-actions"><p class="sl-store-soon"><span>Coming Soon to the App Store <span class="sl-soon-aside">(Hopefully)</span></span></p><a class="sl-button" href="clear_sky_monitor/index.html#download">Download <span class="sl-nowrap">(2.6 MB)</span></a>
           <a class="sl-button-secondary" href="clear_sky_monitor/index.html">Details</a></div>
         </div>
         <div class="sl-card">
@@ -73,8 +80,8 @@
           <p>See where to go, how cloudy it usually is and what you will see, for eclipses from 2020 to 2100, with
           spoken countdowns in English or Spanish.</p>
           <p class="sl-card-platforms">macOS 14 or later &middot; iPhone and iPad soon</p>
-          <p class="sl-card-platforms">Version 1.42 (build 98),<br>updated 29 December 2026</p>
-          <div class="sl-card-actions"><a class="sl-button" href="loonatic/index.html#download">Download <span class="sl-nowrap">(14.7 MB)</span></a>
+          <p class="sl-card-platforms">Version 1.43 (build 105),<br>updated 1 January 2027</p>
+          <div class="sl-card-actions"><p class="sl-store-soon"><span>Coming Soon to the App Store <span class="sl-soon-aside">(Hopefully)</span></span></p><a class="sl-button" href="loonatic/index.html#download">Download <span class="sl-nowrap">(15.9 MB)</span></a>
           <a class="sl-button-secondary" href="loonatic/index.html">Details</a></div>
         </div>
         <div class="sl-card">
@@ -84,8 +91,8 @@
           <p>Local sidereal time, UTC and Julian Date, with your device's clock checked against time
           servers.</p>
           <p class="sl-card-platforms">macOS 14 or later &middot; iPhone and iPad soon</p>
-          <p class="sl-card-platforms">Version 1.25 (build 63),<br>updated 29 December 2026</p>
-          <div class="sl-card-actions"><a class="sl-button" href="sidereal_clock/index.html#download">Download <span class="sl-nowrap">(2.3 MB)</span></a>
+          <p class="sl-card-platforms">Version 1.26 (build 66),<br>updated 30 December 2026</p>
+          <div class="sl-card-actions"><p class="sl-store-soon"><span>Coming Soon to the App Store <span class="sl-soon-aside">(Hopefully)</span></span></p><a class="sl-button" href="sidereal_clock/index.html#download">Download <span class="sl-nowrap">(2.4 MB)</span></a>
           <a class="sl-button-secondary" href="sidereal_clock/index.html">Details</a></div>
         </div>
         <div class="sl-card">
@@ -94,8 +101,8 @@
           <p><strong>A silent exam timer for teachers</strong></p>
           <p>Warns you as time runs out, and can show your students a countdown.</p>
           <p class="sl-card-platforms">macOS 14 or later &middot; iPhone and iPad soon</p>
-          <p class="sl-card-platforms">Version 1.01 (build 19),<br>updated 29 December 2026</p>
-          <div class="sl-card-actions"><a class="sl-button" href="wail/index.html#download">Download <span class="sl-nowrap">(1.6 MB)</span></a>
+          <p class="sl-card-platforms">Version 1.01 (build 32),<br>updated 1 January 2027</p>
+          <div class="sl-card-actions"><p class="sl-store-soon"><span>Coming Soon to the App Store <span class="sl-soon-aside">(Hopefully)</span></span></p><a class="sl-button" href="wail/index.html#download">Download <span class="sl-nowrap">(1.7 MB)</span></a>
           <a class="sl-button-secondary" href="wail/index.html">Details</a></div>
         </div>
       </div>
@@ -127,7 +134,7 @@
       version.</p>
 
       <div class="footer">
-        &copy; 2026 Juan Cabanela for Sidereal Loons<br /><br />
+        &copy; 2026–2027 Juan Cabanela for Sidereal Loons<br /><br />
         <em><script src="layout/juan-email.js"></script><noscript>siderealloons@<span class="sl-decoy" aria-hidden="true">lists.</span>gmail.com</noscript></em><br /><br />
         This site is built using <a href="https://purecss.io">Pure v3.0.0</a>.
       </div>
