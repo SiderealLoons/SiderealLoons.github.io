@@ -1,6 +1,6 @@
 # Latest published version of Clear Sky Monitor, read by its Help > Check for Updates.
 # Written by the website's build script from releases.py. Change it only when the download changes.
 version: 2.14
-build: 42
-download: https://siderealloons.com/downloads/ClearSkyMonitor-2.14-build42.dmg
-sha256: 4dc3c152a447400e03128eaf3dcede8b5c952a5749fcee3ffc487369d1005246
+build: 44
+download: https://siderealloons.com/downloads/ClearSkyMonitor-2.14-build44.dmg
+sha256: ddfe82493fd0131fff81e19b3a6302fa7d8baeb0b0ba1cfd5dc677324d27d79d
